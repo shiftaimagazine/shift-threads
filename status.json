@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:28:21.622Z",
+ "updated": "2026-11-29T11:04:01.662Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 83,
  "followersHistory": [
@@ -245,9 +245,16 @@
   "reels": []
  },
  "comments": {
-  "pending": 0,
-  "items": [],
-  "updated": "2026-11-28T19:09:50.284Z"
+  "pending": 1,
+  "items": [
+   {
+    "user": "40age.start",
+    "text": "메모를 그대로 넣으면 결정 사항이 묻혀서 따로 표시해요",
+    "at": "2026-11-29T03:04:05+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/DgTq-CjmxMo"
+   }
+  ],
+  "updated": "2026-11-29T11:04:01.602Z"
  },
  "replies": {
   "sent": [
