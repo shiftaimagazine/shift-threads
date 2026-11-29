@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:36:17.216Z",
+ "updated": "2026-11-29T01:35:37.926Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 83,
  "followersHistory": [
@@ -138,6 +138,10 @@
   {
    "date": "2026-11-28",
    "followers": 83
+  },
+  {
+   "date": "2026-11-29",
+   "followers": 83
   }
  ],
  "today": {
@@ -149,7 +153,7 @@
     "format": "howto",
     "type": "carousel",
     "hook": "회의 끝나고 회의록 정리, 30분 쓰셨나요? 메모를 그대로 붙여 넣고 아래 프롬프트만 쓰세요.",
-    "status": "scheduled",
+    "status": "waiting",
     "link": null,
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-29-0738-howto/01.png",
@@ -399,15 +403,15 @@
    "ok": 0,
    "failed": 0,
    "expired": 0,
-   "waiting": 0,
-   "scheduled": 2,
+   "waiting": 1,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-11-29T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "waiting",
      "cards": 2
     },
     {
@@ -436,7 +440,7 @@
  "top": [
   {
    "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
-   "views": 1139,
+   "views": 1150,
    "likes": 3,
    "replies": 1,
    "reposts": 0,
@@ -444,17 +448,17 @@
    "at": "2026-11-27T02:25:03+0000"
   },
   {
-   "hook": "퇴근 전, 내일 할 일 순서 고민하다 10분 쓰셨나요?",
-   "views": 521,
-   "likes": 1,
+   "hook": "AI가 쓴 글, 내 말투가 아니라서 매번 고치시나요?",
+   "views": 453,
+   "likes": 0,
    "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgBZXLdGBzZ",
-   "at": "2026-11-21T23:20:23+0000"
+   "reposts": 1,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPG2OjJHC",
+   "at": "2026-11-28T02:58:42+0000"
   },
   {
    "hook": "회의 시간 잡는 메일, 답이 세 번 오가셨나요?",
-   "views": 175,
+   "views": 176,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -471,13 +475,13 @@
    "at": "2026-11-24T09:51:06+0000"
   },
   {
-   "hook": "발표 3분 남았는데 대본이 없나요?",
-   "views": 84,
+   "hook": "부탁을 거절하는 메일, 쓰다 지우다 15분 쓰셨나요?",
+   "views": 85,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgJf66Bjmuo",
-   "at": "2026-11-25T02:51:42+0000"
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPC2sjPlL",
+   "at": "2026-11-28T02:57:59+0000"
   }
  ]
 }
