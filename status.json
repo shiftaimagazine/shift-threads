@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:04:01.662Z",
+ "updated": "2026-11-29T12:26:20.602Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 83,
  "followersHistory": [
@@ -241,7 +241,90 @@
  },
  "tomorrow": {
   "date": "2026-11-30",
-  "posts": [],
+  "posts": [
+   {
+    "id": "2026-11-30-0739-howto",
+    "at": "2026-11-30T07:39:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요? 오류 칸의 수식만 복사해서 아래 프롬프트에 붙이세요.",
+    "status": "scheduled",
+    "link": null,
+    "cards": [],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요?\n\n오류 칸의 수식만 복사해서 아래 프롬프트에 붙이세요.\n왜 났는지, 어떻게 고치는지 쉬운 말로 알려줘요.\n\n저장해 두고 오류 뜰 때 써 보세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "엑셀 오류\n==원인==부터 묻기",
+      "sub": "수식만 붙이면 되는 복붙 프롬프트"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "오류 해석 프롬프트",
+      "body": "이 엑셀 수식에서 #REF! 오류가 나.\n수식: [여기에 붙여넣기]\n① 오류가 난 이유를 쉬운 말로\n② 고친 수식 1개\n③ 같은 실수를 피하는 법 한 줄\n순서대로 알려줘."
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-11-30-1140-howto",
+    "at": "2026-11-30T11:40:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "같은 설명, ChatGPT에 매번 다시 쓰고 계신가요? '프로젝트'를 만들면 지침과 자료를 한 번만 넣어 두고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "같은 설명, ChatGPT에 매번 다시 쓰고 계신가요?\n\n'프로젝트'를 만들면 지침과 자료를 한 번만 넣어 두고\n그 안의 대화마다 계속 불러 써요.\n무료 요금제도 쓸 수 있고, 파일은 5개까지예요.\n\n저장해 두고 써 보세요.",
+     "출처: OpenAI 도움말 https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Free Tool",
+      "title": "반복 설명\n==한 번==만 하기",
+      "sub": "ChatGPT 프로젝트 쓰는 법"
+     },
+     {
+      "kind": "list",
+      "label": "따라 하기",
+      "title": "프로젝트 만들기",
+      "items": [
+       {
+        "h": "사이드바 Projects의 + 누르기",
+        "d": "이름을 정하고 만들기"
+       },
+       {
+        "h": "••• → 프로젝트 설정 → 지침",
+        "d": "말투·역할을 한 번만 적기"
+       },
+       {
+        "h": "자료 파일 올리기",
+        "d": "무료는 프로젝트당 5개까지"
+       }
+      ]
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
   "reels": []
  },
  "comments": {
@@ -259,19 +342,19 @@
  "replies": {
   "sent": [
    {
+    "text": "맞아요, 결정 사항을 따로 표시하면 나중에 찾기 훨씬 편해요. 프롬프트에 \"결정 사항은 맨 위에 굵게\"를 한 줄 더하셔도 좋아요.",
+    "at": "2026-11-29T12:26:12.545Z"
+   },
+   {
     "text": "COUNTIF·XLOOKUP 수식까지 공유해 주셔서 감사해요. 매달 같은 파일을 쓸 땐 조건부 서식까지 걸어 두는 게 특히 편하겠네요. 수식이 낯선 분들께는 AI가 설명을 붙여 주는 점이 도움이 될 것 같아요.",
     "at": "2026-11-21T12:34:24.922Z"
    },
    {
     "text": "맞아요, 사유와 다음 조건을 따로 적으면 짧아도 덜 헷갈려요. \"이번엔 어렵지만 다음 달엔 가능해요\"처럼 한 줄씩 나누는 것도 좋더라고요.",
     "at": "2026-11-19T12:30:45.731Z"
-   },
-   {
-    "text": "항목이 많을 땐 '급한 것 → 쉬운 것 → 오래 걸리는 것' 순으로 번호를 달라고 해 보세요. 마감이 있는 지적을 맨 위로 올리고, 마감을 모르면 상사에게 물을 질문으로 따로 모으는 방식도 좋아요.",
-    "at": "2026-11-19T12:30:28.378Z"
    }
   ],
-  "total": 14
+  "total": 15
  },
  "days": [
   {
@@ -432,15 +515,28 @@
   },
   {
    "date": "2026-11-30",
-   "total": 0,
+   "total": 2,
    "ok": 0,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
-   "needCards": 0,
+   "scheduled": 2,
+   "needCards": 2,
    "cardsReady": 0,
-   "times": [],
+   "times": [
+    {
+     "at": "2026-11-30T07:39:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 0
+    },
+    {
+     "at": "2026-11-30T11:40:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 0
+    }
+   ],
    "reels": []
   }
  ],
