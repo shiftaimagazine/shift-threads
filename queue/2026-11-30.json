@@ -1,15 +1,70 @@
 [
-{"id":"2026-11-30-0739-howto","at":"2026-11-30T07:39:00+09:00","format":"howto","type":"carousel","topic":"AI Threads",
- "commons":"File:Simple budgeting spreadsheet eg.jpg",
- "parts":["엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요?\n\n오류 칸의 수식만 복사해서 아래 프롬프트에 붙이세요.\n왜 났는지, 어떻게 고치는지 쉬운 말로 알려줘요.\n\n저장해 두고 오류 뜰 때 써 보세요."],
- "slides":[{"kind":"cover","tag":"Copy Prompt","title":"엑셀 오류\n==원인==부터 묻기","sub":"수식만 붙이면 되는 복붙 프롬프트"},
- {"kind":"text","label":"복사해서 쓰기","title":"오류 해석 프롬프트","body":"이 엑셀 수식에서 #REF! 오류가 나.\n수식: [여기에 붙여넣기]\n① 오류가 난 이유를 쉬운 말로\n② 고친 수식 1개\n③ 같은 실수를 피하는 법 한 줄\n순서대로 알려줘."}],
- "sources":[]},
-{"id":"2026-11-30-1140-howto","at":"2026-11-30T11:40:00+09:00","format":"howto","type":"carousel","topic":"AI Threads",
- "shot":{"url":"https://help.openai.com/en/articles/10169521-projects-in-chatgpt","credit":"help.openai.com"},
- "parts":["같은 설명, ChatGPT에 매번 다시 쓰고 계신가요?\n\n'프로젝트'를 만들면 지침과 자료를 한 번만 넣어 두고\n그 안의 대화마다 계속 불러 써요.\n무료 요금제도 쓸 수 있고, 파일은 5개까지예요.\n\n저장해 두고 써 보세요.",
- "출처: OpenAI 도움말 https://help.openai.com/en/articles/10169521-projects-in-chatgpt"],
- "slides":[{"kind":"cover","tag":"Free Tool","title":"반복 설명\n==한 번==만 하기","sub":"ChatGPT 프로젝트 쓰는 법"},
- {"kind":"list","label":"따라 하기","title":"프로젝트 만들기","items":[{"h":"사이드바 Projects의 + 누르기","d":"이름을 정하고 만들기"},{"h":"••• → 프로젝트 설정 → 지침","d":"말투·역할을 한 번만 적기"},{"h":"자료 파일 올리기","d":"무료는 프로젝트당 5개까지"}]}],
- "sources":["https://help.openai.com/en/articles/10169521-projects-in-chatgpt"]}
+ {
+  "id": "2026-11-30-0739-howto",
+  "at": "2026-11-30T07:39:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "commons": "File:Simple budgeting spreadsheet eg.jpg",
+  "parts": [
+   "엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요?\n\n오류 칸의 수식만 복사해서 아래 프롬프트에 붙이세요.\n왜 났는지, 어떻게 고치는지 쉬운 말로 알려줘요.\n\n저장해 두고 오류 뜰 때 써 보세요."
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "엑셀 오류\n==원인==부터 묻기",
+    "sub": "수식만 붙이면 되는 복붙 프롬프트"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "오류 해석 프롬프트",
+    "body": "이 엑셀 수식에서 #REF! 오류가 나.\n수식: [여기에 붙여넣기]\n① 오류가 난 이유를 쉬운 말로\n② 고친 수식 1개\n③ 같은 실수를 피하는 법 한 줄\n순서대로 알려줘."
+   }
+  ],
+  "sources": []
+ },
+ {
+  "id": "2026-11-30-1140-howto",
+  "at": "2026-11-30T11:40:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "parts": [
+   "같은 설명, ChatGPT에 매번 다시 쓰고 계신가요?\n\n'프로젝트'를 만들면 지침과 자료를 한 번만 넣어 두고\n그 안의 대화마다 계속 불러 써요.\n무료 요금제도 쓸 수 있고, 파일은 5개까지예요.\n\n저장해 두고 써 보세요.",
+   "출처: OpenAI 도움말 https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Free Tool",
+    "title": "반복 설명\n==한 번==만 하기",
+    "sub": "ChatGPT 프로젝트 쓰는 법"
+   },
+   {
+    "kind": "list",
+    "label": "따라 하기",
+    "title": "프로젝트 만들기",
+    "items": [
+     {
+      "h": "사이드바 Projects의 + 누르기",
+      "d": "이름을 정하고 만들기"
+     },
+     {
+      "h": "••• → 프로젝트 설정 → 지침",
+      "d": "말투·역할을 한 번만 적기"
+     },
+     {
+      "h": "자료 파일 올리기",
+      "d": "무료는 프로젝트당 5개까지"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
+  ],
+  "commons": "File:ChatGPT logo.svg"
+ }
 ]
