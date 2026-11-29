@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-28T19:08:43.658Z",
+ "updated": "2026-11-29T19:33:48.473Z",
  "sources": [
   {
    "name": "AI타임스",
    "url": "https://www.aitimes.com/rss/allArticle.xml",
    "ok": true,
    "items": 50,
-   "fresh": 50,
+   "fresh": 34,
    "note": ""
   },
   {
@@ -38,7 +38,7 @@
    "url": "https://huggingface.co/blog/feed.xml",
    "ok": true,
    "items": 919,
-   "fresh": 1,
+   "fresh": 0,
    "note": ""
   },
   {
@@ -86,7 +86,7 @@
    "url": "https://news.hada.io/rss/news",
    "ok": true,
    "items": 20,
-   "fresh": 7,
+   "fresh": 10,
    "note": ""
   },
   {
@@ -102,7 +102,7 @@
    "url": "https://byline.network/feed/",
    "ok": true,
    "items": 20,
-   "fresh": 5,
+   "fresh": 1,
    "note": ""
   },
   {
@@ -126,7 +126,7 @@
    "url": "https://www.wired.com/feed/tag/ai/latest/rss",
    "ok": true,
    "items": 10,
-   "fresh": 1,
+   "fresh": 0,
    "note": ""
   },
   {
@@ -134,7 +134,7 @@
    "url": "https://rss.etnews.com/Section902.xml",
    "ok": true,
    "items": 30,
-   "fresh": 12,
+   "fresh": 1,
    "note": ""
   },
   {
@@ -142,16 +142,16 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "ok": true,
    "items": 20,
-   "fresh": 3,
+   "fresh": 4,
    "note": ""
   },
   {
    "name": "해커뉴스 (AI, 100점↑)",
    "url": "https://hnrss.org/newest?q=AI&points=100",
-   "ok": false,
-   "items": 0,
-   "fresh": 0,
-   "note": "fetch failed"
+   "ok": true,
+   "items": 20,
+   "fresh": 2,
+   "note": ""
   }
  ]
 }
