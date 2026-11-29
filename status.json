@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:40:41.902Z",
+ "updated": "2026-11-29T09:28:21.622Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 83,
  "followersHistory": [
@@ -189,7 +189,7 @@
     "format": "howto",
     "type": "carousel",
     "hook": "회사 파일, AI에 올리기 전 이 4가지만 확인하세요. 한 번 올린 내용은 되돌리기 어려워요.",
-    "status": "scheduled",
+    "status": "expired",
     "link": null,
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-29-1138-howto/01.png",
@@ -402,9 +402,9 @@
    "total": 2,
    "ok": 1,
    "failed": 0,
-   "expired": 0,
+   "expired": 1,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -417,7 +417,7 @@
     {
      "at": "2026-11-29T11:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "expired",
      "cards": 2
     }
    ],
