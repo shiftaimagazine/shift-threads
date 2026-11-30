@@ -2,6 +2,7 @@ name: 쓰레드·인스타 키 갱신
 on:
   schedule:
     - cron: '20 0 * * 1'   # 매주 월요일 09:20 (한국)
+    - cron: '20 0 * * 4'   # 목요일 09:20 — GitHub 예약 실행이 빠지는 날이 있어 한 주에 한 번 더 (11/30)
   workflow_dispatch:
 jobs:
   refresh:
@@ -20,3 +21,18 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
+      - name: GH_PAT 만료 확인 (끝나기 3주 전부터 실패 메일로 알림)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          fix="GitHub → Settings → Developer settings → Fine-grained tokens 에서 새 토큰(shift-threads 하나만 · Secrets 읽기·쓰기)을 만들어 저장소 비밀값 GH_PAT 를 바꿔 주세요 (인수인계서 03 4절)"
+          if [ -z "$GH_TOKEN" ]; then echo "::error::GH_PAT 가 없어요 — 새 스레드 키를 저장 못 해 60일 뒤 글 올리기가 멈춰요. $fix"; exit 1; fi
+          hdr=$(gh api -i "repos/$GITHUB_REPOSITORY" 2>&1) || { echo "::error::GH_PAT 가 만료됐거나 잘못됐어요. $fix"; exit 1; }
+          exp=$(printf '%s\n' "$hdr" | tr -d '\r' | sed -n 's/^github-authentication-token-expiration: *//Ip' | head -1)
+          if [ -z "$exp" ]; then echo "GH_PAT 만료일 없음"; exit 0; fi
+          end=$(date -d "$exp" +%s 2>/dev/null) || { echo "GH_PAT 만료일을 못 읽음: $exp"; exit 0; }
+          left=$(( (end - $(date +%s)) / 86400 ))
+          echo "GH_PAT 만료: $exp (${left}일 남음)"
+          if [ "$left" -lt 21 ]; then echo "::error::GH_PAT 가 $exp 에 끝나요(${left}일 남음). 그 뒤로는 새 스레드 키를 저장 못 해요. $fix"; exit 1; fi
+          if [ "$left" -lt 45 ]; then echo "::warning::GH_PAT 가 $exp 에 끝나요(${left}일 남음). $fix"; fi
