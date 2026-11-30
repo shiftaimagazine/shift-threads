@@ -12,7 +12,7 @@ const MODE = process.env.MODE || 'post';
 const DRY = /^(1|true)$/.test(process.env.DRY_RUN || '');
 const REPO = process.env.GITHUB_REPOSITORY || 'shiftaimagazine/shift-threads';
 const MAX_PER_RUN = 2;          // 한 번 실행(1시간)에 최대 2개 — 몰아서 올리지 않기
-const STALE_HOURS = 6;          // 예정 시각보다 6시간 넘게 밀린 글은 건너뜀
+const STALE_HOURS = 12;         // 예정 시각보다 12시간 넘게 밀린 글은 건너뜀 (11/30 6 → 12: GitHub 가 매시 예약을 하루 3번쯤만 돌려 11:40 글이 버려졌음)
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const postedFile = path.join(ROOT, 'posted.json');
 if (!TOKEN) { console.error('THREADS_TOKEN 비밀값이 없습니다.'); process.exit(1); }
