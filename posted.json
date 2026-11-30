@@ -827,5 +827,15 @@
  "2026-11-29-1138-howto": {
   "status": "expired",
   "at": "2026-11-29T09:28:21.575Z"
+ },
+ "2026-11-30-0739-howto": {
+  "status": "ok",
+  "at": "2026-11-30T00:50:14.790Z",
+  "ids": [
+   "18119226266014118"
+  ],
+  "link": "https://www.threads.com/@shift_ai_magazine/post/DgWJ_KXEZSb",
+  "type": "carousel",
+  "topic": "AI Threads"
  }
 }

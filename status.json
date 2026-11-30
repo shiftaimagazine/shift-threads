@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:34:45.268Z",
+ "updated": "2026-11-30T00:50:14.844Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 83,
  "followersHistory": [
@@ -153,8 +153,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요? 오류 칸의 수식만 복사해서 아래 프롬프트에 붙이세요.",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgWJ_KXEZSb",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-30-0739-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-30-0739-howto/02.png"
@@ -432,18 +432,18 @@
   {
    "date": "2026-11-30",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-11-30T07:39:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
