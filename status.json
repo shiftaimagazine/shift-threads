@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-30T00:50:14.844Z",
+ "updated": "2026-11-30T02:11:14.309Z",
  "repo": "shiftaimagazine/shift-threads",
- "followers": 83,
+ "followers": 85,
  "followersHistory": [
   {
    "date": "2026-10-26",
@@ -142,6 +142,10 @@
   {
    "date": "2026-11-29",
    "followers": 83
+  },
+  {
+   "date": "2026-11-30",
+   "followers": 85
   }
  ],
  "today": {
@@ -159,9 +163,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-30-0739-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-30-0739-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 43,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -472,7 +476,7 @@
  "top": [
   {
    "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
-   "views": 1150,
+   "views": 1167,
    "likes": 3,
    "replies": 1,
    "reposts": 0,
@@ -480,8 +484,17 @@
    "at": "2026-11-27T02:25:03+0000"
   },
   {
+   "hook": "회의 끝나고 회의록 정리, 30분 쓰셨나요?",
+   "views": 643,
+   "likes": 4,
+   "replies": 3,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgTq-CjmxMo",
+   "at": "2026-11-29T01:40:38+0000"
+  },
+  {
    "hook": "AI가 쓴 글, 내 말투가 아니라서 매번 고치시나요?",
-   "views": 453,
+   "views": 455,
    "likes": 0,
    "replies": 1,
    "reposts": 1,
@@ -499,21 +512,12 @@
   },
   {
    "hook": "답장 20개 달린 메일, 처음부터 다 읽고 계신가요?",
-   "views": 112,
+   "views": 113,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgHrJPem9sY",
    "at": "2026-11-24T09:51:06+0000"
-  },
-  {
-   "hook": "부탁을 거절하는 메일, 쓰다 지우다 15분 쓰셨나요?",
-   "views": 85,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPC2sjPlL",
-   "at": "2026-11-28T02:57:59+0000"
   }
  ]
 }
