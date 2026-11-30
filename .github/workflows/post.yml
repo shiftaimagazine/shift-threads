@@ -1,7 +1,7 @@
 name: 쓰레드 올리기
 on:
   schedule:
-    - cron: '47 * * * *'     # 매시 47분: 예약 시각이 지난 글을 올림 (올릴 게 없으면 API 를 부르지 않음)
+    - cron: '17,47 * * * *'  # 30분마다(17·47분): 예약 시각이 지난 글을 올림 (올릴 게 없으면 API 를 부르지 않음). 11/30: GitHub 가 매시 예약을 하루 3번쯤만 돌려 기회를 2배로
   workflow_dispatch:
     inputs:
       mode: { description: 'post = 올리기, check = 키 확인만', default: 'post' }
