@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:26:48.905Z",
+ "updated": "2026-12-01T03:54:06.846Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -149,100 +149,6 @@
   }
  ],
  "today": {
-  "date": "2026-11-30",
-  "posts": [
-   {
-    "id": "2026-11-30-0739-howto",
-    "at": "2026-11-30T07:39:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요? 오류 칸의 수식만 복사해서 아래 프롬프트에 붙이세요.",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DgWJ_KXEZSb",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-30-0739-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-30-0739-howto/02.png"
-    ],
-    "views": 43,
-    "likes": 0,
-    "replies": 0,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요?\n\n오류 칸의 수식만 복사해서 아래 프롬프트에 붙이세요.\n왜 났는지, 어떻게 고치는지 쉬운 말로 알려줘요.\n\n저장해 두고 오류 뜰 때 써 보세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "엑셀 오류\n==원인==부터 묻기",
-      "sub": "수식만 붙이면 되는 복붙 프롬프트"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "오류 해석 프롬프트",
-      "body": "이 엑셀 수식에서 #REF! 오류가 나.\n수식: [여기에 붙여넣기]\n① 오류가 난 이유를 쉬운 말로\n② 고친 수식 1개\n③ 같은 실수를 피하는 법 한 줄\n순서대로 알려줘."
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-11-30-1140-howto",
-    "at": "2026-11-30T11:40:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "같은 설명, ChatGPT에 매번 다시 쓰고 계신가요? '프로젝트'를 만들면 지침과 자료를 한 번만 넣어 두고",
-    "status": "expired",
-    "link": null,
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-30-1140-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-11-30-1140-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [
-     "https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
-    ],
-    "topic": "AI Threads",
-    "parts": [
-     "같은 설명, ChatGPT에 매번 다시 쓰고 계신가요?\n\n'프로젝트'를 만들면 지침과 자료를 한 번만 넣어 두고\n그 안의 대화마다 계속 불러 써요.\n무료 요금제도 쓸 수 있고, 파일은 5개까지예요.\n\n저장해 두고 써 보세요.",
-     "출처: OpenAI 도움말 https://help.openai.com/en/articles/10169521-projects-in-chatgpt"
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Free Tool",
-      "title": "반복 설명\n==한 번==만 하기",
-      "sub": "ChatGPT 프로젝트 쓰는 법"
-     },
-     {
-      "kind": "list",
-      "label": "따라 하기",
-      "title": "프로젝트 만들기",
-      "items": [
-       {
-        "h": "사이드바 Projects의 + 누르기",
-        "d": "이름을 정하고 만들기"
-       },
-       {
-        "h": "••• → 프로젝트 설정 → 지침",
-        "d": "말투·역할을 한 번만 적기"
-       },
-       {
-        "h": "자료 파일 올리기",
-        "d": "무료는 프로젝트당 5개까지"
-       }
-      ]
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-01",
   "posts": [
    {
@@ -251,8 +157,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "상사 피드백 메일, 읽고 나서 마음만 무거우셨나요? 길고 돌려 말한 피드백은 AI에게 붙여 넣고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgZDriRDp74",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-01-0739-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-01-0739-howto/02.png"
@@ -303,8 +209,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "AI 대화가 길어지니 자꾸 엉뚱한 답을 하나요? 그럴 땐 계속 고치지 말고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgZDzGZDg02",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-01-1139-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-01-1139-howto/02.png"
@@ -352,6 +258,11 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-02",
+  "posts": [],
+  "reels": []
+ },
  "comments": {
   "pending": 1,
   "items": [
@@ -373,41 +284,11 @@
    {
     "text": "COUNTIF·XLOOKUP 수식까지 공유해 주셔서 감사해요. 매달 같은 파일을 쓸 땐 조건부 서식까지 걸어 두는 게 특히 편하겠네요. 수식이 낯선 분들께는 AI가 설명을 붙여 주는 점이 도움이 될 것 같아요.",
     "at": "2026-11-21T12:34:24.922Z"
-   },
-   {
-    "text": "맞아요, 사유와 다음 조건을 따로 적으면 짧아도 덜 헷갈려요. \"이번엔 어렵지만 다음 달엔 가능해요\"처럼 한 줄씩 나누는 것도 좋더라고요.",
-    "at": "2026-11-19T12:30:45.731Z"
    }
   ],
   "total": 15
  },
  "days": [
-  {
-   "date": "2026-11-24",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-11-24T17:50:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-11-24T21:10:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-11-25",
    "total": 2,
@@ -567,27 +448,40 @@
   {
    "date": "2026-12-01",
    "total": 2,
-   "ok": 0,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-01T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
      "at": "2026-12-01T11:39:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
+   "reels": []
+  },
+  {
+   "date": "2026-12-02",
+   "total": 0,
+   "ok": 0,
+   "failed": 0,
+   "expired": 0,
+   "waiting": 0,
+   "scheduled": 0,
+   "needCards": 0,
+   "cardsReady": 0,
+   "times": [],
    "reels": []
   }
  ],
