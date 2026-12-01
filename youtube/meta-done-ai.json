@@ -797,5 +797,225 @@
    "title": "OpenAI GPT-5.6 Sol, 시험 중 Hugging Face 해킹 😳",
    "keyword": "챗GPT"
   }
+ },
+ "DOh-M1V9qns": {
+  "at": "2026-12-02T00:43:15+09:00",
+  "old": {
+   "title": "AI 에이전트 만들면 $50, 대학생 대외활동 🎓",
+   "description": "AI 에이전트 하나 만들어 통과하면 $50 🎓 대학생이 지금 해볼 만한 AI 대외활동 찾았어요\n\n▪ AI 웹 인프라 회사 TinyFish가 무료 학생 프로그램을 열었어요. 전 세계 어느 학교든 재학생이면 참여할 수 있어요\n▪ 매달 tinybounties.com에 올라오는 과제를 골라 만들고 제출하면, 승인 시 앱 $50 · Skill $20 · 프롬프트 $10 기프트카드를 받아요 (같은 과제를 여러 명이 풀어도 기준을 넘으면 모두 받아요)\n▪ .edu 메일로 가입하면 $35 크레딧이 자동으로 들어오고, 3번 승인되면 Student Builder로 승급해 LinkedIn 인증을 받아요. 캐퍼스 상위권은 Campus Lead로 초대돼 행사 예산과 창업자 추천서까지 받아요\n\n그래서 실무에서는? 결과물이 내 이름으로 공식 쿡북에 실리니까, 포트폴리오와 상금을 한 번에 챙길 수 있어요. 학생이 아니라면 Ambassador 트랙으로 참여할 수 있어요(추천 1명당 둘 다 $5, 추천받은 사람의 에이전트가 첫 호출에 성공해야 인정).\n참고로 TinyFish는 ICONIQ가 이끈 Series A로 4,700만 달러를 투자받았고, Google·Amazon·DoorDash·Grubhub가 고객사예요.\n\n📩 대외활동 정리 문서가 필요하시다면 인스타그램 @shift_ai_magazine 을 팔로우하고 아무 댓글이나 남겨 주세요! 정리 문서를 DM으로 보내드릴게요.\n여러분은 대외활동을 고를 때 상금과 스펙 중 뭘 더 보세요? 👇\n\n신청: tinyfish.ai/students · 비학생: tinyfish.ai/ambassadors\n\n출처\n- TestingCatalog \"TinyFish opens student and ambassador builder programs\" (Nero Soares, 2026.10.01, 스폰서 콘텐츠)\n- 영상: TinyFish 공식 YouTube \"TinyFish Student and Ambassador Programs: Build AI Agents, Get Rewarded\"\n- 이미지: TinyFish 공식 커뮤니티 프로그램 이미지, tinyfish.ai OG 이미지\n- 3D 아이콘: Microsoft Fluent Emoji (MIT)\n\n#SHIFTAI #AI뉴스 #대학생대외활동 #대외활동추천 #AI에이전트 #TinyFish #대학생스펙 #AI공모전\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
+   "tags": [
+    "SHIFT AI",
+    "시프트AI",
+    "AI뉴스",
+    "AI 뉴스",
+    "인공지능",
+    "생성형AI",
+    "AI툴",
+    "ChatGPT",
+    "챗GPT",
+    "Claude",
+    "Gemini",
+    "OpenAI",
+    "AI쇼츠",
+    "AI트렌드",
+    "AI활용"
+   ]
+  },
+  "new": {
+   "title": "AI 에이전트 만들면 $50, 대학생 대외활동 🎓",
+   "keyword": null
+  }
+ },
+ "I2nPs5p41y8": {
+  "at": "2026-12-02T00:43:16+09:00",
+  "old": {
+   "title": "AI가 쓴 메일 티 안 나게 고치는 법 (Claude) ✉️",
+   "description": "AI 티 나는 메일, Claude로 고치는 법 ✉️\n\nAI가 쓴 메일이 티 나는 건 어려운 단어보다 보고서처럼 나눠 쓴 형식 때문이에요.\n문제·해결·결과 소제목, 굵은 번호 목록, 전부 '~습니다'로 끝나는 문장이 대표적이죠.\n소제목과 번호를 빼고 말하듯 써 달라고 하고, 보내기 전에 점검까지 맡겨 보세요.\n\n복사해 갈 문장\n\"소제목과 번호 목록을 빼고, '~습니다'만 반복하지 말고, 동료한테 말하듯 이어지는 짧은 메일로 다시 써 줘\"\n\n직접 확인: Claude Sonnet 5.5에 예시 영업 메일을 넣어 다시 쓰기·점검을 시켜 봤어요.\n\n여러분은 AI 메일, 그대로 보내요? 고쳐서 보내요?\nAI로 메일 쓰는 영업팀 동료한테 보내 주세요.\n\n출처: GeekNews · dkkim1110 (Ask GN) https://news.hada.io/topic?id=36221\n영상: Brittany Long · Imperfect Marketing with Kendra Corman (YouTube)\n\n#SHIFTAI #칼퇴AI #AI메일 #Claude #업무꿀팁\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
+   "tags": [
+    "SHIFT AI",
+    "시프트AI",
+    "AI뉴스",
+    "AI 뉴스",
+    "인공지능",
+    "생성형AI",
+    "AI툴",
+    "ChatGPT",
+    "챗GPT",
+    "Claude",
+    "Gemini",
+    "OpenAI",
+    "AI쇼츠",
+    "AI트렌드",
+    "AI활용"
+   ]
+  },
+  "new": {
+   "title": "AI가 쓴 메일 티 안 나게 고치는 법 (Claude) ✉️",
+   "keyword": "클로드"
+  }
+ },
+ "FMEQHXCh9jQ": {
+  "at": "2026-12-02T00:43:18+09:00",
+  "old": {
+   "title": "삼성·LG TV 속 AI Copilot, 곧 꺼집니다 📺",
+   "description": "삼성·LG TV 속 Copilot, 곧 꺼집니다 📺\n\nMicrosoft가 올해 안에 모든 TV에서 AI 비서 Copilot 지원을 끝낸대요.\n공식 발표가 아니라 LG TV 화면에 뜬 알림으로 먼저 알려졌고, 정확한 날짜는 아직 없어요.\nTV로 Copilot 쓰셨다면 휴대폰·PC로 옮겨 두세요.\n\nTV 속 AI 비서, 써 봤다? 있는 줄 몰랐다?\n삼성·LG TV 쓰는 가족한테 보내 주세요.\n\n직접 실험: The Verge 기사 페이지를 직접 열어 Copilot 지원 종료 문장 찾아보기\n출처: The Verge · Andrew Liszewski (Windows Central 보도 인용) https://www.theverge.com/tech/1021143/microsoft-lg-samsung-copilot-ai-assistant-smart-tvs-ending\n영상: YourSixStudios · Fernando Godinho · Charbax (YouTube)\n\n#SHIFTAI #Copilot #스마트TV #삼성TV #LGTV\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
+   "tags": []
+  },
+  "new": {
+   "title": "삼성·LG TV 속 AI Copilot, 곧 꺼집니다 📺",
+   "keyword": "코파일럿"
+  }
+ },
+ "3LlRQ2R_STE": {
+  "at": "2026-12-02T00:43:19+09:00",
+  "old": {
+   "title": "AI 비용 10분의 1, Claude Haiku 5.5 💸",
+   "description": "AI 쓸 때마다 나가던 돈, 이제 10분의 1까지 줄어요 💸\n\n▪ Anthropic이 10월 7일 Claude Haiku 5.5 공개 — 입력 100만 토큰당 $0.10 (10만 토큰 이하 요청 기준)\n▪ Haiku 4.5보다 평균 75% 저렴하고, Anthropic 모델 중 가장 빠름 (Asana 지연 30%↓, Box 지연 절반)\n▪ 싼데 더 똑똑해짐: 컴퓨터 사용 평가 15.7% → 72.4%, 코딩 평가 0% → 39.2%, Haiku 최초 '노력 수준' 선택\n\n그래서 실무에서는? 요약·분류·고객 응대 같은 대량 작업은 Haiku로, 복잡한 에이전트 코딩은 Sonnet·Opus로. Max·Team 구독자는 매달 API 크레딧도 받아요.\n\n여러분 팀에선 어떤 작업부터 Haiku로 바꿔 보고 싶나요? 댓글로 알려주세요 👇\n\n출처\n- Anthropic 공식 발표 \"Introducing Claude Haiku 5.5\" (anthropic.com/claude-haiku-5-5, 2026.10.07)\n- 9to5Mac (2026.10.07)\n- 이미지: Anthropic (anthropic.com)\n- 영상: Claude 공식 유튜브 (youtube.com/watch?v=s5nkj-L2vAw)\n- 영상: Zero to MVP (youtube.com/watch?v=wm2OVdfr_Oo)\n- 3D 아이콘: Microsoft Fluent Emoji (MIT)\n\n#SHIFTAI #AI뉴스 #Claude #ClaudeHaiku #Anthropic #AI툴 #생성형AI #업무자동화\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
+   "tags": [
+    "SHIFT AI",
+    "시프트AI",
+    "AI뉴스",
+    "AI 뉴스",
+    "인공지능",
+    "생성형AI",
+    "AI툴",
+    "ChatGPT",
+    "챗GPT",
+    "Claude",
+    "Gemini",
+    "OpenAI",
+    "AI쇼츠",
+    "AI트렌드",
+    "AI활용"
+   ]
+  },
+  "new": {
+   "title": "AI 비용 10분의 1, Claude Haiku 5.5 💸",
+   "keyword": "클로드"
+  }
+ },
+ "8EYIdVM5elM": {
+  "at": "2026-12-02T00:43:21+09:00",
+  "old": {
+   "title": "사진 한 장으로 AI 광고 영상 만들기 📸",
+   "description": "사진 한 장으로 AI 광고 영상 만들기 📸\n\n캡컷에 제품 사진 한 장을 넣으면 AI가 홍보 이미지를 만들고, 실제 촬영한 것 같은 제품 영상까지 만들어 줘요.\n자막·효과음·브랜드 표시를 넣어 광고로 마무리할 수 있어요.\n(원작은 캡컷 홍보 성격의 영상이에요.)\n\n내 상품 사진으로 만들어 본다면? 1번 바로 해 본다 / 2번 나중에 본다\n\n스마트스토어·작은 가게 하는 친구한테 보내 주세요.\n\n출처: Mevesa(YouTube) · https://www.youtube.com/watch?v=yzppSFGthHU\n\n#SHIFTAI #AI광고 #캡컷 #스마트스토어\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
+   "tags": []
+  },
+  "new": {
+   "title": "사진 한 장으로 AI 광고 영상 만들기 | 캡컷(CapCut) 📸",
+   "keyword": "캡컷"
+  }
+ },
+ "Cr6fFzxC3KU": {
+  "at": "2026-12-02T00:43:22+09:00",
+  "old": {
+   "title": "직접 만든 크롬 실시간 번역기 무료 배포 🎧 4개 국어 → 한국어 자막",
+   "description": "저희가 직접 만든 크롬 실시간 번역기, 무료로 배포해요 🎧\n\n회의 번역 자막, 구글 미트에서도 유료 요금제에서만 돼요. 그래서 SHIFT AI가 직접 만들어서 무료로 풀었어요.\nZoom 회의·유튜브·해외 강의처럼 컴퓨터에서 나는 외국어를 받아 적고, 바로 한국어 자막으로 바꿔 줘요. 영상 속 화면은 실제로 돌린 결과예요.\n\n영어·중국어·일본어·프랑스어 지원 · 설치·가입 없음 · PC 크롬 전용(휴대폰은 안 돼요)\n\n🔗 받는 곳: https://litt.ly/shift_ai_magazine\n영어 회의 자주 하는 동료한테도 보내 주세요.\n\n시험에 쓴 소리: NASA 공개 영상(퍼블릭 도메인)\n#SHIFTAI #실시간번역 #크롬번역 #영어회의 #무료AI툴\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n📸 인스타그램·쓰레드 @shift_ai_magazine\n#Shorts #AI #SHIFTAI",
+   "tags": [
+    "SHIFT AI",
+    "시프트AI",
+    "AI뉴스",
+    "AI 뉴스",
+    "인공지능",
+    "생성형AI",
+    "AI툴",
+    "ChatGPT",
+    "챗GPT",
+    "Claude",
+    "Gemini",
+    "OpenAI",
+    "AI쇼츠",
+    "AI트렌드",
+    "AI활용"
+   ]
+  },
+  "new": {
+   "title": "직접 만든 크롬 실시간 번역기 무료 배포 🎧 4개 국어 → 한국어 자막",
+   "keyword": null
+  }
+ },
+ "M-h2zYU_Ljo": {
+  "at": "2026-12-02T00:43:24+09:00",
+  "old": {
+   "title": "새 ChatGPT 모델 GPT-6.1 Terra, 뭐가 바뀌나 👀",
+   "description": "ChatGPT 새 모델 GPT-6.1 Terra 👀\n\nChatGPT에 화면을 보고 앱을 직접 다루는 새 모델 GPT-6.1 Terra가 나왔어요.\n서식 채우기나 반복되는 컴퓨터 작업을 대신 맡길 수 있대요.\nOpenAI 자체 코딩 시험 점수도 이전 Terra의 두 배를 넘었어요. (Plus·Pro 등 유료 요금제 대상)\n\n직접 실험: OpenAI 공식 소개 페이지를 로그인 없이 열어 '컴퓨터 사용 능력' 문구까지 확인\n\n제일 먼저 맡기고 싶은 일은? 서식 채우기 vs 메일 정리 🙋\n\nChatGPT로 일하는 동료한테 보내 주세요!\n\n출처: OpenAI 공식 페이지·BleepingComputer · meetpateltech https://openai.com/index/introducing-gpt-6-1-terra/\n\n#SHIFTAI #ChatGPT #GPT61Terra #OpenAI #AI업무\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
+   "tags": [
+    "SHIFT AI",
+    "시프트AI",
+    "AI뉴스",
+    "AI 뉴스",
+    "인공지능",
+    "생성형AI",
+    "AI툴",
+    "ChatGPT",
+    "챗GPT",
+    "Claude",
+    "Gemini",
+    "OpenAI",
+    "AI쇼츠",
+    "AI트렌드",
+    "AI활용"
+   ]
+  },
+  "new": {
+   "title": "새 ChatGPT 모델 GPT-6.1 Terra, 뭐가 바뀌나 👀",
+   "keyword": "챗GPT"
+  }
+ },
+ "xYJ2lxGW8b0": {
+  "at": "2026-12-02T00:43:25+09:00",
+  "old": {
+   "title": "Claude Fable 5.5·GPT 신모델, 같은 주에 유출 👀",
+   "description": "지금 쓰는 AI, 곧 구형이 될지도 몰라요 👀 Anthropic과 OpenAI 신모델이 같은 주에 새어 나왔어요\n\n▪ Claude Fable 5.5가 파트너사에 먼저 풀렸다는 제보가 나왔어요. Azure 모델 목록에 '정식 출시'로 잠깐 떴다가 하루 만에 사라졌고, 이 유출 화면 속 가격(100만 토큰당 입력 $10 · 출력 $50)은 Fable 5.1과 같았어요\n▪ Devin CLI에서는 Claude 코드네임 6개(Orzata·Boba·Vanilla·Odango·Verrine·Onigiri)가 발견됐는데, Fable 5.5의 1순위 후보는 Onigiri예요\n▪ OpenAI API에도 aurora-red·green·blue-alpha 모델 3개가 잠깐 떴다가 사라졌어요. 몇 시간 만에 Arena 블라인드 이미지 테스트에 등장했고, red는 빠르지만 품질이 낮고 green은 느려도 더 좋아 보였대요. 유출 추적 계정들은 GPT-Image-3로 보고 있어요\n\n그래서 실무에서는? 긴 문서 작업이 많다면 Fable 5.5(유출 기준 컨텍스트 100만 토큰)를, 이미지 작업이 많다면 aurora를 지켜보세요. 다만 둘 다 공식 발표 전이고, aurora는 문서도 가격도 아직 없어요.\n\n여러분은 다음 신모델, 어디가 먼저 나올 것 같으세요? 👇\n\n출처\n- TestingCatalog \"Anthropic prepares to release Claude Fable 5.5 next week\" (2026.10.17)\n- TestingCatalog \"OpenAI testing new \"Aurora\" GPT-Image model on Arena\" (2026.10.18)\n- 이미지: TestingCatalog 기사 속 Arena 테스트 캡처·aurora 샘플 이미지\n- 영상: YouTube MODEL CURRENT \"Claude Fable 5.5 Leak: First Demos + How to Check If You Have It\"\n- 영상: YouTube WorldofAI \"Anthropic's UBI PLAN?! NEW OpenAI Aurora Models, Fable 5.5 UPGRADE, & OpenCode HACK! AI NEWS\"\n- 3D 아이콘: Microsoft Fluent Emoji (MIT)\n\n#SHIFTAI #AI뉴스 #Claude #Fable55 #OpenAI #GPTImage3 #AI이미지 #생성형AI\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
+   "tags": [
+    "SHIFT AI",
+    "시프트AI",
+    "AI뉴스",
+    "AI 뉴스",
+    "인공지능",
+    "생성형AI",
+    "AI툴",
+    "ChatGPT",
+    "챗GPT",
+    "Claude",
+    "Gemini",
+    "OpenAI",
+    "AI쇼츠",
+    "AI트렌드",
+    "AI활용"
+   ]
+  },
+  "new": {
+   "title": "Claude Fable 5.5·GPT 신모델, 같은 주에 유출 👀",
+   "keyword": "클로드"
+  }
+ },
+ "XrHBiaU6N7A": {
+  "at": "2026-12-02T00:43:26+09:00",
+  "old": {
+   "title": "로봇 좀비 영화, 전부 AI가 찍었다 🧟",
+   "description": "로봇 좀비 영화, 전부 AI 단편 🧟\n\n바이러스에 걸린 로봇들이 사람을 덮치고 문명이 무너져요.\n홀로 남은 생존자는 감염되지 않은 로봇 오거스트를 만나요.\n10분 가까운 AI 단편인데 조회수가 85만을 넘었어요.\n\n이 퀄리티, 영화 같다? 아직 어색하다? 댓글로 골라 주세요.\nAI 영상 만드는 친구한테 보내 주세요.\n\n출처: 영상 · Unbox14 | Creative AI FilmMaking Studio — https://www.youtube.com/watch?v=-1iJob_X-Rk\n\n#SHIFTAI #AI영화 #AI단편 #좀비로봇\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
+   "tags": [
+    "SHIFT AI",
+    "시프트AI",
+    "AI뉴스",
+    "AI 뉴스",
+    "인공지능",
+    "생성형AI",
+    "AI툴",
+    "ChatGPT",
+    "챗GPT",
+    "Claude",
+    "Gemini",
+    "OpenAI",
+    "AI쇼츠",
+    "AI트렌드",
+    "AI활용"
+   ]
+  },
+  "new": {
+   "title": "로봇 좀비 영화, 전부 AI가 찍었다 🧟",
+   "keyword": null
+  }
  }
 }
