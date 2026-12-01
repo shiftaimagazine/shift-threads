@@ -2,6 +2,9 @@ name: 쓰레드 올리기
 on:
   schedule:
     - cron: '17,47 * * * *'  # 30분마다(17·47분): 예약 시각이 지난 글을 올림 (올릴 게 없으면 API 를 부르지 않음). 11/30: GitHub 가 매시 예약을 하루 3번쯤만 돌려 기회를 2배로
+  # 12/2: 11/24부터 GitHub 가 이 저장소의 예약 실행을 5~13시간 늦게, 하루 1~4번만 돌림 → 11:39 글 4개가 12시간을 넘겨 expired.
+  #   그래서 Claude 예약 작업 'SHIFT AI 스레드 올리기 깨우기'가 매일 07:42·11:42·18:42 에 아래 workflow_dispatch 로 바로 실행시킴.
+  #   위 cron 은 그대로 둠(늦게라도 돌면 밀린 글을 올리는 보조).
   workflow_dispatch:
     inputs:
       mode: { description: 'post = 올리기, check = 키 확인만', default: 'post' }
@@ -17,7 +20,7 @@ jobs:
         with: { node-version: 24 }
       - name: 매거진 링크 붙이기 (출처 답글에 SHIFT AI 매거진 주소)
         run: node scripts/maglink.mjs || true
-      - run: node scripts/post.mjs
+      - run: cp posted.json /tmp/posted.orig.json && node scripts/post.mjs
         env:
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
           MODE: ${{ inputs.mode || 'post' }}
@@ -26,4 +29,20 @@ jobs:
         if: always()
         run: |
           git config user.name "shift-threads-bot"; git config user.email "actions@users.noreply.github.com"
-          node scripts/status.mjs || true; git add posted.json status.json queue; git diff --cached --quiet || (git commit -m "쓰레드 업로드 기록" && git pull --rebase && git push)
+          node scripts/status.mjs || true; git add posted.json status.json queue
+          git diff --cached --quiet && exit 0
+          git commit -q -m "쓰레드 업로드 기록"
+          if git pull -q --rebase && git push -q; then exit 0; fi
+          # 12/2: 다른 작업(카드 이미지 등)이 먼저 올려 status.json 이 충돌하면 기록이 안 남아 같은 글이 또 올라갈 수 있었음
+          #   → 이번 실행에서 바뀐 posted.json 항목만 최신본에 다시 얹어서 저장 (최대 3번)
+          git rebase --abort 2>/dev/null || true
+          cp posted.json /tmp/posted.mine.json
+          for i in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node -e "const fs=require('fs');const r=f=>JSON.parse(fs.readFileSync(f,'utf8'));const o=r('/tmp/posted.orig.json'),m=r('/tmp/posted.mine.json'),b=r('posted.json');for(const k of Object.keys(m))if(JSON.stringify(m[k])!==JSON.stringify(o[k]))b[k]=m[k];fs.writeFileSync('posted.json',JSON.stringify(b,null,1)+'\n')"
+            node scripts/status.mjs || true; git add posted.json status.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "쓰레드 업로드 기록" && git push -q origin HEAD:main && exit 0
+            sleep 7
+          done
+          exit 1
