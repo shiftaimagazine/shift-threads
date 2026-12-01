@@ -40,7 +40,7 @@ const clean = s => String(s || '').replace(/\r/g, '').replace(/\\([#~*_\-\[\]()>
 export const noEmoji = s => String(s || '').replace(EMOJI, '').replace(/\s{2,}/g, ' ').replace(/\s+([,.!?])/g, '$1').trim();
 const hasHangul = s => /[가-힣]/.test(s);
 const norm = s => noEmoji(s).toLowerCase().replace(/\s+/g, '');
-const tokens = s => noEmoji(s).toLowerCase().split(/[^0-9a-z가-힣]+/).filter(t => t.length >= 2);
+const tokens = s => noEmoji(s).toLowerCase().split(/[^0-9a-z가-힣]+/).filter(t => t.length >= 2 && !/^\d+$/.test(t));
 
 // ── 1) 검색어 찾기 ──
 function dictHits(channel, text) {
@@ -52,55 +52,59 @@ function dictHits(channel, text) {
   }
   return out;
 }
-function patternHits(text) {   // 'Mixamo(믹사모)' · '믹사모(Mixamo)' 처럼 영어·한글을 나란히 쓴 이름
+function patternHits(text) {   // 'Mixamo(믹사모)' · '믹사모(Mixamo)' 처럼 영어 이름과 한글 표기를 나란히 쓴 것 (한 낱말끼리만)
   const out = new Map();
   const add = (ko, en, idx) => {
-    ko = ko.trim(); en = en.trim();
-    if (ko.length < 2 || en.length < 2 || /^(확인|포함|팩|예|주의|무료|공식|가정|출처|참고)/.test(ko)) return;
+    if (ko.length < 2 || ko.length > 10 || en.length < 3 || /^[A-Z0-9.+\-]{2,4}$/.test(en) || /^(확인|포함|무료|공식|가정|출처|참고|필터|예시)$/.test(ko)) return;
     const key = ko.toLowerCase();
     const o = out.get(key) || { k: ko, v: [en], parent: null, idx, count: 0, src: 'pattern' };
     o.count++; out.set(key, o);
   };
-  for (const m of text.matchAll(/([A-Z][A-Za-z0-9.+\-]*(?: [A-Z0-9][A-Za-z0-9.+\-]*){0,3})\(([가-힣][가-힣0-9]*(?: [가-힣0-9]+){0,2})\)/g)) add(m[2], m[1], m.index);
-  for (const m of text.matchAll(/([가-힣][가-힣0-9]*(?: [가-힣0-9]+){0,2})\(([A-Z][A-Za-z0-9.+\-]*(?: [A-Za-z0-9.+\-]+){0,3})\)/g)) add(m[1], m[2], m.index);
+  for (const m of text.matchAll(/(?:^|[^A-Za-z])([A-Z][A-Za-z0-9.+\-]{2,}(?: [A-Z][A-Za-z0-9.+\-]+){0,2})\(([가-힣][가-힣0-9]+)\)/g)) add(m[2], m[1], m.index);
+  for (const m of text.matchAll(/(?:^|[^가-힣])([가-힣][가-힣0-9]+)\(([A-Z][a-z][A-Za-z0-9.+\-]*(?: [A-Za-z0-9.+\-]+){0,2})\)/g)) add(m[1], m[2], m.index);
   return [...out.values()];
 }
-function titleLatin(title) {   // 제목 끝의 영어 게임 이름 (예: '… 💨 Fart Together')
-  const t = noEmoji(title);
-  const m = t.match(/([A-Z][A-Za-z0-9'’:&!\-]*(?: [A-Za-z0-9'’:&!\-]+){0,5})\s*$/);
-  if (!m || m[1].length < 4 || /^(OK|AI|PC|TOP\d*)$/i.test(m[1])) return null;
-  return { k: m[1], v: [], parent: null, idx: t.length - m[1].length, count: 1, src: 'title-en' };
+function latinName(text, fromEnd) {   // 영어 게임 이름 (예: 제목 끝 '… 💨 Fart Together', 캡션 첫 문장 'Arctic Drive는 …')
+  const stop = new Set((dict().latin_stop || []).map(x => x.toLowerCase()));
+  const t = noEmoji(text);
+  const re = /([A-Z][A-Za-z0-9'’:&!\-]*(?: [A-Za-z0-9'’:&!\-]+){0,5})/g;
+  const all = [...t.matchAll(re)].map(m => ({ s: m[1].trim(), idx: m.index }))
+    .filter(x => x.s.length >= 4 && !stop.has(x.s.toLowerCase()) && !/^[A-Z0-9]{2,5}$/.test(x.s));
+  const pick = fromEnd ? all.filter(x => noEmoji(t).trimEnd().endsWith(x.s)).pop() : all[0];
+  return pick ? { k: pick.s, v: [], parent: null, idx: pick.idx, count: 1, src: 'latin' } : null;
 }
-export function findKeywords(channel, title, body) {
-  const t = clean(title), all = `${t}\n${clean(body)}`;
-  const inTitle = [...dictHits(channel, t), ...patternHits(t)];
-  const tl = channel === 'play' ? titleLatin(t) : null;
-  if (tl && !inTitle.some(e => norm(e.k) === norm(tl.k))) inTitle.push(tl);
-  const inAll = [...dictHits(channel, all), ...patternHits(all)];
-  // 같은 대상이 사전·괄호 둘 다로 잡히거나('믹사모'), 긴 이름 안에 짧은 이름이 들어 있으면('클로드 코드' ⊃ '클로드') 하나만
+// 대표 검색어 찾기 — 제목, 그다음 본문 첫머리(lead)만 봄 (본문 아래쪽의 '다음 계산 후보'·출처 속 이름은 안 씀)
+export function findKeywords(channel, title, lead) {
+  const t = clean(title), L = clean(lead);
+  const D = dict()[channel] || [];
+  const meta = k => D.find(e => e.k === k) || {};
   const uniq = arr => {
     const out = [];
-    for (const e of [...arr].sort((a, b) => (a.src === 'dict' ? 0 : 1) - (b.src === 'dict' ? 0 : 1))) {
+    for (const e of [...arr].sort((a, b) => (a.src === 'dict' ? 0 : 1) - (b.src === 'dict' ? 0 : 1) || a.idx - b.idx)) {
       if (out.some(x => norm(x.k) === norm(e.k) || x.v.some(v => norm(v) === norm(e.k)) || e.v.some(v => norm(v) === norm(x.k)))) continue;
       out.push(e);
     }
-    return out;
+    return out.sort((a, b) => a.idx - b.idx);
   };
-  let primary = null;
-  const titleHits = uniq(inTitle).sort((a, b) => a.idx - b.idx);
-  if (titleHits.length) {
-    // 제목 안에서는 '망나뇽'(자식)이 '포켓몬'(부모)보다 앞서도록: 자식이 있으면 자식
-    primary = titleHits.find(e => e.parent) || titleHits[0];
-  } else {
-    const bodyHits = uniq(inAll).filter(e => e.src === 'dict' || e.count >= 2).sort((a, b) => b.count - a.count || a.idx - b.idx);
-    primary = bodyHits[0] || null;
+  // 본문은 첫 문장만 (그 영상이 '무엇'에 대한 건지 말하는 문장) — 아래쪽 출처·'다음 계산 후보'·덧붙인 말 속 이름은 안 씀
+  const first = (L.split('\n').find(l => l.trim()) || '').split(/(?<=[.!?])\s|(?<=요\.)/)[0].slice(0, 160);
+  const titleHits = uniq([...dictHits(channel, t), ...patternHits(t), ...(channel === 'play' ? [latinName(t, true)].filter(Boolean) : [])]);
+  const leadHits = uniq([...dictHits(channel, first), ...patternHits(first), ...(channel === 'play' ? [latinName(first, false)].filter(Boolean) : [])]);
+  let primary = null, forTitle = true;
+  const titleable = titleHits.filter(e => meta(e.k).title !== false);
+  if (titleable.length) primary = titleable.find(e => e.parent) || titleable[0];
+  else if (titleHits.length) primary = titleHits[0];
+  else {
+    const cand = leadHits.filter(e => meta(e.k).title !== false);
+    const dictCand = cand.filter(e => e.src === 'dict' && !e.parent);
+    primary = cand.find(e => e.src === 'latin') && !dictCand.length ? cand.find(e => e.src === 'latin') : (cand[0] || leadHits[0] || null);
+    // 본문 첫머리에 서로 다른 도구 이름이 둘 이상이면(예: 'ChatGPT·Claude·Gemini 어디든') 제목에는 안 붙임
+    if (dictCand.length >= 2 || (primary && meta(primary.k).title === false)) forTitle = false;
   }
-  const secondary = uniq(inAll).filter(e => primary && norm(e.k) !== norm(primary.k)).sort((a, b) => a.idx - b.idx);
-  if (primary?.parent && !secondary.some(e => e.k === primary.parent)) {
-    const p = (dict()[channel] || []).find(e => e.k === primary.parent);
-    if (p) secondary.unshift({ k: p.k, v: p.v || [], parent: null, idx: 0, count: 0, src: 'dict' });
-  }
-  return { primary, secondary: secondary.slice(0, 3) };
+  const secondary = [];
+  if (primary?.parent) { const p = D.find(e => e.k === primary.parent); if (p) secondary.push({ k: p.k, v: p.v || [], parent: null, idx: 0, count: 0, src: 'dict' }); }
+  for (const e of [...titleHits, ...leadHits]) if (primary && e.src === 'dict' && norm(e.k) !== norm(primary.k) && !secondary.some(x => norm(x.k) === norm(e.k)) && !primary.v.some(v => norm(v) === norm(e.k))) secondary.push(e);
+  return { primary, secondary: secondary.slice(0, 2), forTitle };
 }
 const variantsOf = e => [e.k, ...(e.v || [])];
 const displayOf = e => {
@@ -110,9 +114,9 @@ const displayOf = e => {
 const inText = (e, s) => variantsOf(e).some(v => norm(s).includes(norm(v)));
 
 // ── 2) 제목 ──
-export function buildTitle(title, primary) {
+export function buildTitle(title, primary, forTitle = true) {
   const t = clean(title).replace(/\s+/g, ' ').trim();
-  if (!primary || inText(primary, t)) return t.slice(0, 100);
+  if (!primary || !forTitle || inText(primary, t)) return t.slice(0, 100);
   const emo = (t.match(/(\s*(?:\p{Extended_Pictographic}|\p{Emoji_Presentation}|️|‍)+)\s*$/u) || [''])[0];
   let core = t.slice(0, t.length - emo.length).trim();
   const tail = ` | ${displayOf(primary)}`;
@@ -155,22 +159,24 @@ export async function build({ channel, title, text, footer, brand, baseTags, str
     if (footerNorm.has(norm(l)) || strip.some(re => re.test(l.trim()))) continue;   // 끝 줄은 아래에서 한 번만
     body.push(l);
   }
-  const { primary, secondary } = findKeywords(channel, title, body.join('\n'));
-  const newTitle = buildTitle(title, primary);
-  // 설명 첫 줄: 원래 첫 줄이 제목과 거의 같으면(인스타 캡션 첫 줄) 바꿈 → 검색어가 들어간 제목 문장
+  // 첫 줄이 제목과 거의 같으면(인스타 캡션 첫 줄) 빼고, 그다음 첫머리 400자로 검색어를 찾음
   while (body.length && !body[0].trim()) body.shift();
-  const firstLine = noEmoji(newTitle);
   if (body.length) {
     const a = new Set(tokens(body[0])), b = new Set(tokens(title));
     const overlap = [...a].filter(x => b.has(x)).length / Math.max(1, Math.min(a.size, b.size));
-    if (overlap >= 0.6 || norm(body[0]) === norm(firstLine)) body.shift();
+    if (overlap >= 0.6) body.shift();
   }
+  const lead = body.filter(l => l.trim() && !/^(출처|※|직접 확인|📌|✅|👉|\d+\.|[①-⑩])/.test(l.trim()) && !/다음 계산|후보/.test(l)).join('\n').slice(0, 400);
+  const { primary, secondary, forTitle } = findKeywords(channel, title, lead);
+  const newTitle = buildTitle(title, primary, forTitle);
+  const firstLine = noEmoji(newTitle);
+  if (body.length && norm(body[0]) === norm(firstLine)) body.shift();
   const desc = [firstLine, '', ...body.join('\n').replace(/\n{3,}/g, '\n\n').trim().split('\n')];
   // 해시태그 (5개 이하, 넓은 말 빼고 구체적인 말부터)
   const drop = new Set(D.drop_hashtags.map(h => h.toLowerCase()));
   const hashtags = [];
-  const addH = h => { if (!h) return; h = '#' + String(h).replace(/^#/, '').replace(/\s+/g, ''); if (h.length < 3 || drop.has(h.toLowerCase())) return; if (!hashtags.some(x => x.toLowerCase() === h.toLowerCase())) hashtags.push(h); };
-  if (primary) { addH(primary.k); const en = primary.v.find(v => !hasHangul(v)); if (en && primary.src === 'dict') addH(en); }
+  const addH = h => { if (!h) return; h = '#' + String(h).replace(/^#/, '').replace(/[^0-9A-Za-z가-힣_]/g, ''); if (h.length < 3 || drop.has(h.toLowerCase())) return; if (!hashtags.some(x => x.toLowerCase() === h.toLowerCase())) hashtags.push(h); };
+  if (primary) { addH(primary.k); const en = primary.v.find(v => !hasHangul(v)); if (en) addH(en); }
   for (const e of secondary.slice(0, 1)) addH(e.k);
   const brandTag = brand || (channel === 'play' ? '#SHIFTPLAY' : '#SHIFTAI');
   const isBrand = h => /^#?(shift ?ai|shift ?play|시프트 ?(ai|플레이))$/i.test(String(h).trim());
@@ -188,11 +194,11 @@ export async function build({ channel, title, text, footer, brand, baseTags, str
     const content = new Set(tokens(`${title}\n${body.join('\n')}\n${capTags.join(' ')}`));
     const base = norm(primary.k);
     const sug = [...await suggest(primary.k), ...(hasHangul(primary.k) ? [] : await suggest(primary.k.toLowerCase()))];
-    suggested = sug.filter(s => {
-      if (norm(s) === base) return false;
+    suggested = [...new Set(sug.map(x => x.toLowerCase()))].filter(s => {
+      if (norm(s) === base || /20\d\d/.test(s)) return false;
       const rest = tokens(s).filter(x => !tokens(primary.k).includes(x));
       return rest.length && rest.some(x => content.has(x) || [...content].some(c => c.length >= 2 && (c.includes(x) || x.includes(c))));
-    }).slice(0, 5);
+    }).slice(0, 3);
     suggested.forEach(addT);
   }
   for (const h of capTags) addT(h);
