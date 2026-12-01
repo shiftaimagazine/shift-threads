@@ -847,5 +847,14 @@
   "link": "https://www.threads.com/@shift_ai_magazine/post/DgZDzGZDg02",
   "type": "carousel",
   "topic": "AI Threads"
+ },
+ "2026-12-02-0738-howto": {
+  "status": "ok",
+  "at": "2026-12-01T23:57:25.026Z",
+  "ids": [],
+  "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "note": "수동 실행(12/2 08:56)으로 올라갔는데 기록 저장 단계가 충돌로 실패해 손으로 적음 — ids 는 로그에 없음"
  }
 }
