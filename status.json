@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:37:53.949Z",
+ "updated": "2026-12-01T23:56:26.126Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -161,7 +161,7 @@
     "format": "howto",
     "type": "carousel",
     "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요? 세게 쓰면 관계가 걱정되고",
-    "status": "scheduled",
+    "status": "waiting",
     "link": null,
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-02-0738-howto/01.png",
@@ -302,9 +302,9 @@
    "total": 2,
    "ok": 1,
    "failed": 0,
-   "expired": 1,
+   "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -315,9 +315,9 @@
      "cards": 2
     },
     {
-     "at": "2026-11-26T11:39:00+09:00",
+     "at": "2026-12-02T18:40:00+09:00",
      "format": "howto",
-     "status": "expired",
+     "status": "scheduled",
      "cards": 2
     }
    ],
@@ -328,9 +328,9 @@
    "total": 2,
    "ok": 1,
    "failed": 0,
-   "expired": 1,
+   "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -341,9 +341,9 @@
      "cards": 2
     },
     {
-     "at": "2026-11-27T11:39:00+09:00",
+     "at": "2026-12-04T18:40:00+09:00",
      "format": "howto",
-     "status": "expired",
+     "status": "scheduled",
      "cards": 2
     }
    ],
@@ -380,9 +380,9 @@
    "total": 2,
    "ok": 1,
    "failed": 0,
-   "expired": 1,
+   "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -393,9 +393,9 @@
      "cards": 2
     },
     {
-     "at": "2026-11-29T11:38:00+09:00",
+     "at": "2026-12-03T18:40:00+09:00",
      "format": "howto",
-     "status": "expired",
+     "status": "scheduled",
      "cards": 2
     }
    ],
@@ -406,9 +406,9 @@
    "total": 2,
    "ok": 1,
    "failed": 0,
-   "expired": 1,
+   "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -419,9 +419,9 @@
      "cards": 2
     },
     {
-     "at": "2026-11-30T11:40:00+09:00",
+     "at": "2026-12-05T18:40:00+09:00",
      "format": "howto",
-     "status": "expired",
+     "status": "scheduled",
      "cards": 2
     }
    ],
@@ -459,15 +459,15 @@
    "ok": 0,
    "failed": 0,
    "expired": 0,
-   "waiting": 0,
-   "scheduled": 2,
+   "waiting": 1,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-02T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "waiting",
      "cards": 2
     },
     {
