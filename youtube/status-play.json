@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T05:33:08+09:00",
- "message": "12-01T05:33 PLAY 쇼츠 1편 예약",
+ "updated": "2026-12-01T18:08:06+09:00",
+ "message": "올릴 PLAY 쇼츠 없음",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -11,15 +11,6 @@
    "status": "scheduled",
    "videoId": "8bel_VPeXdo",
    "playlist": "게임 가계부",
-   "note": null
-  },
-  {
-   "key": "2026-11-29/1800",
-   "title": "망나뇽 타고 인천에서 뉴욕까지 날면, 4시간 반이면 도착해요 🐉",
-   "at": "2026-11-29T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "h3c3VkxoUyA",
-   "playlist": "게임 물리 검증",
    "note": null
   },
   {
