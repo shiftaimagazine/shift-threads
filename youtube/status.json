@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:07:17+09:00",
+ "updated": "2026-12-02T02:59:52+09:00",
  "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-01",
-   "at": "2026-12-01T09:00:00+09:00",
-   "slot": "09:00",
-   "kind": "new",
-   "title": "게임 만든다면, 캐릭터 동작 2천 개 넘게 공짜 · 상업용 OK 🎮",
-   "status": "scheduled",
-   "videoId": "fztfq71F4pM",
-   "note": null
-  }
- ]
+ "items": []
 }
