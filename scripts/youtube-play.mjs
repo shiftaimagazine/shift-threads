@@ -12,8 +12,11 @@
 //   늦은 편: 원래 시각이 지났거나 40분 안이면 12:00 자리 중 다른 편(드라이브에 있는 편 포함)과 겹치지 않는 가장 가까운 미래 자리로.
 //   MODE=check : 채널·재생목록·올릴 목록만 확인 / DRY_RUN=1 : 미리보기
 //   기록: youtube/posted-play.json, youtube/status-play.json
+//   2026-12-01: 제목·설명·해시태그·태그를 scripts/yt-seo.mjs 로 다시 만듦(검색어 사전 youtube/keywords.json + 유튜브 자동완성).
+//     캡션 첫 줄에 게임 이름이 있으면 제목은 그대로, 설명은 인스타 전용 줄을 빼고 유튜브용 끝 줄 + 구체적인 해시태그 5개.
 import fs from 'node:fs';
 import path from 'node:path';
+import { build as seoBuild, enabled as seoOn } from './yt-seo.mjs';   // 2026-12-01 검색어 세팅 (끄기: SEO=0)
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const MODE = process.env.MODE || 'post';
@@ -185,18 +188,20 @@ for (const it of [...onTime, ...late].filter(i => i.at).sort((a, b) => a.at - b.
   if (n >= MAX_PER_RUN) break;
   try {
     const cap = it.capId ? await driveGet(it.capId, true) : '';
-    const c = fromCaption(cap, it.name);
-    const dup = have.get(c.title);
+    const c0 = fromCaption(cap, it.name);
+    const c = seoOn() ? { ...(await seoBuild({ channel: 'play', title: c0.title, text: unesc(cap) })), seo: true } : c0;
+    if (c.seo) console.log(`   검색어: ${c.keyword || '못 찾음'}${c.titleChanged ? ` · 제목 바꿈 (원래: ${c0.title})` : ''} · 해시태그 ${c.hashtags.join(' ')} · 태그 ${c.tags.length}개${c.suggested.length ? ` (자동완성 ${c.suggested.join(', ')})` : ''}`);
+    const dup = have.get(c.title) || have.get(c0.title);
     if (dup) { posted[it.key] = { videoId: dup, title: c.title, at: kstIso(), note: '같은 제목이 이미 채널에 있어 올리지 않음' }; console.log(`건너뜀(이미 있음): ${it.key} → ${dup}`); continue; }
     const pl = playlistFor(c.title, unesc(cap), it.hhmm);
-    const meta = { snippet: { title: c.title, description: c.description, categoryId: '20', defaultLanguage: 'ko', defaultAudioLanguage: 'ko', tags: ['SHIFT PLAY', '게임', 'Shorts', ...c.tags].slice(0, 12) },
+    const meta = { snippet: { title: c.title, description: c.description, categoryId: '20', defaultLanguage: 'ko', defaultAudioLanguage: 'ko', tags: c.seo ? c.tags : ['SHIFT PLAY', '게임', 'Shorts', ...c.tags].slice(0, 12) },
       status: { privacyStatus: 'private', publishAt: new Date(it.at).toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: false } };
     console.log(`── ${it.key} → ${kstIso(new Date(it.at))}${it.at !== it.publishAt ? ' (자리 옮김)' : ''} "${c.title}" · 재생목록 ${pl || '없음'}`);
     if (DRY) { n++; continue; }
     const buf = await driveGet(it.fileId);
     if (buf.length < 50e3) throw new Error(`영상 파일이 너무 작음 (${buf.length} bytes) — 드라이브 동기화 전일 수 있음`);
     const v = await upload(token, buf, meta);
-    posted[it.key] = { videoId: v.id, publishAt: kstIso(new Date(it.at)), title: c.title, at: kstIso() };
+    posted[it.key] = { videoId: v.id, publishAt: kstIso(new Date(it.at)), title: c.title, at: kstIso(), ...(c.seo ? { keyword: c.keyword, captionTitle: c0.title } : {}) };
     have.set(c.title, v.id);
     console.log(`   예약됨: https://youtube.com/shorts/${v.id}`); n++;
     if (it.thumbId) { try { await setThumbnail(token, v.id, await driveGet(it.thumbId)); console.log('   썸네일 설정'); } catch (e) { posted[it.key].note = e.message; console.error(`   ${e.message}`); } }

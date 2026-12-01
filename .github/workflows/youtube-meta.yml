@@ -1,0 +1,58 @@
+name: 유튜브 검색어 세팅 (이미 올린 편 고치기 · 미리보기)
+# 2026-12-01 새로: scripts/youtube-meta.mjs (맨 위 설명). 두 가지로 돌림 —
+#   ① youtube/meta-request.json 을 바꿔 올리면 그 내용대로 실행 (Claude 가 GitHub 화면 없이 돌릴 때)
+#      {"id":"아무 값","channels":["ai","play"],"mode":"preview|apply|rollback","days":30,"only":"","preview_upload":true}
+#      preview_upload=true 면 업로드 두 프로그램도 미리보기(DRY_RUN)로 돌려 다음 편 제목·태그를 youtube/meta-preview-upload.txt 에 남김
+#   ② Actions 화면 Run workflow (아래 입력)
+on:
+  push:
+    branches: [main]
+    paths: ['youtube/meta-request.json']
+  workflow_dispatch:
+    inputs:
+      channels: { description: 'ai,play 중', default: 'ai,play' }
+      mode: { description: 'preview = 미리보기만, apply = 실제로 바꿈, rollback = 되돌림', default: 'preview' }
+      days: { description: '최근 며칠 편', default: '30' }
+permissions: { contents: write }
+concurrency: { group: threads-repo, cancel-in-progress: false }
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24 }
+      - name: 실행
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PLAY_REFRESH_TOKEN: ${{ secrets.YT_PLAY_REFRESH_TOKEN }}
+          DRIVE_API_KEY: ${{ secrets.DRIVE_API_KEY }}
+          IN_CHANNELS: ${{ inputs.channels }}
+          IN_MODE: ${{ inputs.mode }}
+          IN_DAYS: ${{ inputs.days }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            CHANNELS=$(node -e "const r=require('./youtube/meta-request.json');console.log((r.channels||['ai','play']).join(' '))")
+            MODE=$(node -e "console.log(require('./youtube/meta-request.json').mode||'preview')")
+            DAYS=$(node -e "console.log(require('./youtube/meta-request.json').days||30)")
+            ONLY=$(node -e "console.log(require('./youtube/meta-request.json').only||'')")
+            PREV=$(node -e "console.log(require('./youtube/meta-request.json').preview_upload?1:0)")
+          else
+            CHANNELS=$(echo "${IN_CHANNELS:-ai,play}" | tr ',' ' '); MODE="${IN_MODE:-preview}"; DAYS="${IN_DAYS:-30}"; ONLY=""; PREV=0
+          fi
+          for c in $CHANNELS; do
+            echo "=== $c $MODE ==="
+            CHANNEL=$c MODE=$MODE DAYS=$DAYS ONLY="$ONLY" node scripts/youtube-meta.mjs 2>&1 | tee -a youtube/meta-log.txt || true
+          done
+          if [ "$PREV" = "1" ]; then
+            { echo "=== $(date -u +%FT%TZ) 업로드 미리보기 (DRY_RUN) ==="; DRY_RUN=1 DAYS=2 node scripts/youtube.mjs 2>&1; echo; DRY_RUN=1 node scripts/youtube-play.mjs 2>&1; } > youtube/meta-preview-upload.txt || true
+            git checkout -- youtube/status.json youtube/status-play.json 2>/dev/null || true
+          fi
+          tail -c 20000 youtube/meta-log.txt > youtube/meta-log.tmp && mv youtube/meta-log.tmp youtube/meta-log.txt
+      - name: 기록 저장
+        if: always()
+        run: |
+          git config user.name "shift-threads-bot"; git config user.email "actions@users.noreply.github.com"
+          git add youtube; git diff --cached --quiet || (git commit -m "유튜브 검색어 세팅 기록" && git pull --rebase && git push)

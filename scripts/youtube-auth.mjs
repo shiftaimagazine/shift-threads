@@ -6,7 +6,8 @@ import { exec } from 'node:child_process';
 const [id, secret] = process.argv.slice(2);
 if (!id || !secret) { console.error('사용법: node scripts/youtube-auth.mjs <클라이언트 ID> <클라이언트 비밀번호>'); process.exit(1); }
 const PORT = 8765, REDIRECT = `http://127.0.0.1:${PORT}/`;
-const SCOPE = 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly';
+// 2026-12-01: 'youtube' 범위 추가 — 이미 올린 편의 제목·설명·태그 고치기(scripts/youtube-meta.mjs)와 재생목록 넣기에 필요
+const SCOPE = 'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/youtube';
 const url = 'https://accounts.google.com/o/oauth2/v2/auth?' + new URLSearchParams({ client_id: id, redirect_uri: REDIRECT, response_type: 'code', scope: SCOPE, access_type: 'offline', prompt: 'consent' });
 const server = http.createServer(async (req, res) => {
   const code = new URL(req.url, REDIRECT).searchParams.get('code');

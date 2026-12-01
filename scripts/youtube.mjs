@@ -5,8 +5,11 @@
 //           DRIVE_API_KEY (드라이브 공개 폴더 읽기용 API 키)
 //   MODE=check : 채널·드라이브 연결 확인만 / DRY_RUN=1 : 올리지 않고 미리보기
 //   기록: youtube/posted.json (올린 것), youtube/status.json (관제실용 현황)
+//   2026-12-01: 제목·설명·해시태그·태그를 scripts/yt-seo.mjs 로 다시 만듦 — 도구·서비스 이름(검색어)이 제목에 없으면 제목 끝에 붙이고
+//     (예: '… | 믹사모(Mixamo)'), 설명의 인스타 전용 줄(DM·팔로우)을 빼고, #Shorts #AI 대신 도구 이름 해시태그, 태그에 다른 표기·자동완성 검색어.
 import fs from 'node:fs';
 import path from 'node:path';
+import { build as seoBuild, enabled as seoOn } from './yt-seo.mjs';   // 2026-12-01 검색어 세팅 (끄기: SEO=0)
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const MODE = process.env.MODE || 'post';
@@ -151,12 +154,14 @@ const have = await existingTitles(token);
 let n = 0, failed = 0;
 for (const it of todo) {
   if (n >= MAX_PER_RUN) break;
-  const dupId = have.get(String(it.title || '').replace(/[<>]/g, '').slice(0, 100).trim());
+  const s = seoOn() ? await seoBuild({ channel: 'ai', title: it.title, text: it.description }) : null;
+  const dupId = have.get(String(it.title || '').replace(/[<>]/g, '').slice(0, 100).trim()) || (s && have.get(s.title));
   if (dupId) { posted[it.key] = { videoId: dupId, publishAt: it.publishAt, title: it.title, at: kstIso(), note: '같은 제목이 이미 채널에 있어 올리지 않음' }; console.log(`건너뜀(이미 있음): ${it.key} → ${dupId}`); continue; }
   const at = slotFor(it);
   if (!at) { posted[it.key] = { error: '48시간 넘게 밀려 건너뜀', at: kstIso() }; console.log(`건너뜀(너무 늦음): ${it.key}`); continue; }
   const publishAt = new Date(at).toISOString();
-  const meta = { snippet: { title: String(it.title || '').replace(/[<>]/g, '').slice(0, 100), description: String(it.description || '').slice(0, 4900), categoryId: '28', defaultLanguage: 'ko', defaultAudioLanguage: 'ko', tags: ['AI', 'SHIFT AI', 'Shorts'] },
+  if (s) console.log(`   검색어: ${s.keyword || '못 찾음'}${s.titleChanged ? ` · 제목 바꿈 (원래: ${it.title})` : ''} · 해시태그 ${s.hashtags.join(' ')} · 태그 ${s.tags.length}개${s.suggested.length ? ` (자동완성 ${s.suggested.join(', ')})` : ''}`);
+  const meta = { snippet: { title: s ? s.title : String(it.title || '').replace(/[<>]/g, '').slice(0, 100), description: s ? s.description : String(it.description || '').slice(0, 4900), categoryId: '28', defaultLanguage: 'ko', defaultAudioLanguage: 'ko', tags: s ? s.tags : ['AI', 'SHIFT AI', 'Shorts'] },
     status: { privacyStatus: 'private', publishAt, selfDeclaredMadeForKids: false, containsSyntheticMedia: !!it.aiContent } };
   console.log(`── ${it.key} → ${kstIso(new Date(at))} "${meta.snippet.title}"${it.aiContent ? ' (AI 표시)' : ''}`);
   if (DRY) { n++; continue; }
@@ -164,7 +169,7 @@ for (const it of todo) {
     const buf = await driveGet(it.fileId);
     if (buf.length < 50e3) throw new Error(`영상 파일이 너무 작음 (${buf.length} bytes) — 드라이브 동기화 전일 수 있음`);
     const v = await upload(token, buf, meta);
-    posted[it.key] = { videoId: v.id, publishAt: kstIso(new Date(at)), title: meta.snippet.title, at: kstIso() };
+    posted[it.key] = { videoId: v.id, publishAt: kstIso(new Date(at)), title: meta.snippet.title, at: kstIso(), ...(s ? { keyword: s.keyword, sourceTitle: it.title } : {}) };
     have.set(meta.snippet.title, v.id);
     console.log(`   예약됨: https://youtube.com/shorts/${v.id}`); n++;
     if (it.coverId) { try { await setThumbnail(token, v.id, await driveGet(it.coverId)); console.log('   썸네일 설정'); } catch (e) { posted[it.key].note = e.message; console.error(`   ${e.message}`); } }
