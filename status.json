@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:54:06.846Z",
+ "updated": "2026-12-01T09:34:10.828Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -146,6 +146,10 @@
   {
    "date": "2026-11-30",
    "followers": 85
+  },
+  {
+   "date": "2026-12-01",
+   "followers": 85
   }
  ],
  "today": {
@@ -163,9 +167,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-01-0739-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-01-0739-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 10,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://github.com/shiftaimagazine/shift-threads (자체 작성 프롬프트 팁, 외부 사실 없음)"
     ],
@@ -215,9 +219,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-01-1139-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-01-1139-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 40,
+    "likes": 1,
+    "replies": 1,
     "sources": [
      "자체 작성 방법 팁, 외부 사실 없음"
     ],
@@ -488,7 +492,7 @@
  "top": [
   {
    "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
-   "views": 1167,
+   "views": 1185,
    "likes": 3,
    "replies": 1,
    "reposts": 0,
@@ -497,16 +501,16 @@
   },
   {
    "hook": "회의 끝나고 회의록 정리, 30분 쓰셨나요?",
-   "views": 643,
+   "views": 647,
    "likes": 4,
-   "replies": 3,
+   "replies": 5,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgTq-CjmxMo",
    "at": "2026-11-29T01:40:38+0000"
   },
   {
    "hook": "AI가 쓴 글, 내 말투가 아니라서 매번 고치시나요?",
-   "views": 455,
+   "views": 456,
    "likes": 0,
    "replies": 1,
    "reposts": 1,
