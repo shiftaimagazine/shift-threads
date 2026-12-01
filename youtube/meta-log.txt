@@ -54,3 +54,47 @@
 최근 35일 대상 49편
 실패: fztfq71F4pM — videos 403: Request had insufficient authentication scopes.
 바꿀 편 1 · 바꾼 편 0 · 권한 부족 — 이 채널 키는 업로드·읽기 권한만 있음. 키를 다시 발급해야 함(scripts/youtube-auth.mjs, 범위에 youtube 추가)
+키 권한: 수정 가능
+유튜브 채널: 시프트 AI · 모드 apply
+최근 35일 대상 49편
+바꿈: fztfq71F4pM 게임 만든다면, 캐릭터 동작 2천 개 넘게 공짜 · 상업용 OK | 믹사모(Mixamo) 🎮
+바꿈: uiPXGSzUUoU 게임 만든다면, 효과음 200GB가 공짜 · 상업용 OK 🎮
+바꿈: 02I-YtLB8HU 유료였던 제미나이 태스크, 한국에선 이제 무료 · 쓰는 법 🆓
+바꿈: Cgih9hCdvAQ ChatGPT 속 맞춤 GPT, 12월 11일에 사라져요 · 옮기는 법 2가지 ⏰
+바꿈: KA_xLFNHBs8 AI 웹사이트, 이거 모르면 큰일 나요 · 무료 스킬 Hallmark 🎨
+바꿈: Wpbne5jXQpE 게임 무료 에셋 459개 한 사이트 🎮
+바꿈: XF4rkOxCHTQ 유튜브 무료 소스 223개, 수익 OK만 골라 쓰기 🎬
+바꿈: 5t3cTBIQ0HI AI 홍보 영상 장면 150개 공짜, Claude Code로 🎬
+바꿈: 4bn18wEY6UA 픽셀 효과 244개 공짜, Claude Code로 주문 🎮
+바꿈: k2jAZggxSh4 프롬프트 빈칸만 채우면 끝 ✍️
+바꿈: MTLwEzaRU7A AI 영상툴 없이 애니 쇼츠 만들기 | 클로드 코드 🎬
+바꿈: BcLW4RF6_Ts 🔒 Gemini 대화 사람이 읽는다? 끄는 법
+바꿈: ejf9MwH4Bpk 이 사진 AI가 만든 걸까? Gemini로 확인 🔍
+바꿈: bV2qTnC_u9E 긴 PDF 2분 한국어 오디오로 듣기 🎧
+바꿈: pziTj7bH1uo 고객 번호 AI에 올리기 전 개인정보 가리기 🔒
+바꿈: mtv-GhkQhik AI 보고서 숫자, 근거 없으면 지우게 시키는 한 줄 📝
+바꿈: -aTJCZiNehQ 셀카 한 장이 90년대 영화로 📸 Gemini 직접 해 봄
+바꿈: wynZFGZ-1cw 무료 중국 AI가 해킹 코드를 짠다 GLM-5.3 😨
+바꿈: jknM-2ggtn0 AI 답에서 인사말 빼는 스킬 하나 ✂️
+바꿈: l2-SiGpkhFs Claude Code 마케팅 스킬 53개 한 줄 설치 📌
+바꿈: RLIQRITqaOY 포토샵 구독료 안 내는 법, Photopea 💸
+바꿈: qYr6qCQrL4c Claude 무료로 엑셀 파일 만드는 설정 하나 📊
+바꿈: 3-FasOlJSY4 AI로 누구나 게임 만든다? Konami 사장의 답 🎮
+바꿈: xY6yvC1hPrU 낫싱 화면 없는 AI 기기 예고 👀
+바꿈: DL1hc-jZono 엑셀 수식 검색 그만, Claude에 말로 주문 ✍️
+바꿈: T6AKA_lKRoA "기계와 합쳐라" 머스크 발언, 원본 확인해 봤어요 🤖
+바꿈: 42nYgw7PLAM 글 말고 그림으로, Archify 무료 도구 🖼️
+바꿈: yua2zzSgUO0 반려동물 AI 앱 400개에 숨은 딥페이크 기능 😨
+바꿈: n7rfuXdY-Yc AI 4명이 27시간 만에 마인크래프트 엔딩 🐉
+바꿈: OQCXzXyxRfY GPT-6.1 Terra 값은 절반, 점수는 2배 🚀
+바꿈: X_tNmaTvN4g 중국 AI Kimi K3.1 Pro, Claude와 0.7점 차 👀
+바꿈: FZKnVzq8Yjc WhatsApp 도움말 속 AI만 읽는 숨은 글 102개 👀
+바꿈: NBmuSP47tuI Claude Code가 게임 복제를 막았다 🎮
+바꿈: UZRJMJfe6Bc 이번 주 AI 딱 3개, 악성 Claude Code까지 👀
+바꿈: VBuzzmptr2E 이게 되네? Kling 4.0 감독 꿀팁 3개 🎬
+바꿈: -SLWX9k_UCE 회의 끝나면 Claude에 슬라이드 시키기 ⏱
+바꿈: fQXfBnxG3Pg 2020 미국 대선 승자 물으니 구글 AI 딴소리 🤔
+바꿈: nrwBvz4bSmA 수학 천재도 채점 포기, 버클리 AI 숙제 😮
+바꿈: UhlF6BJDatM 교황이 AI를 무장 해제? 🙏 레오 14세 연설
+바꿈: PTsJpKJmIBQ OpenAI GPT-5.6 Sol, 시험 중 Hugging Face 해킹 😳
+바꿀 편 41 · 바꾼 편 40 · 한 번에 40편까지 — 나머지는 다음 실행
