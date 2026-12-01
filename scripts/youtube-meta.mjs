@@ -30,6 +30,15 @@ const tr = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', 
 const tj = await tr.json().catch(() => ({}));
 if (!tj.access_token) { console.error(`키 갱신 실패: ${tj.error_description || tj.error || tr.status}`); process.exit(1); }
 const token = tj.access_token;
+// 2026-12-02: 예약 실행(youtube/meta-pending.json)에서는 키에 '수정' 권한이 생겼을 때만 적용하고, 끝나면 대기 목록에서 뺌
+const PENDING = /^(1|true)$/.test(process.env.PENDING || '');
+const pendingFile = path.join(dir, 'meta-pending.json');
+if (MODE === 'apply') {
+  const ti = await fetch(`https://oauth2.googleapis.com/tokeninfo?access_token=${token}`).then(r => r.json()).catch(() => ({}));
+  const canEdit = /auth\/youtube(\s|$)|youtube\.force-ssl|youtubepartner/.test(ti.scope || '');
+  console.log(`키 권한: ${canEdit ? '수정 가능' : '업로드·읽기만'}`);
+  if (!canEdit && PENDING) { console.log('아직 수정 권한이 없는 키라 기다림 (새 키를 GitHub 비밀값에 넣으면 다음 예약 실행에서 적용)'); process.exit(0); }
+}
 const yt = (p, opt = {}) => fetch(`https://www.googleapis.com/youtube/v3/${p}`, { ...opt, headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json; charset=UTF-8', ...(opt.headers || {}) } })
   .then(async r => { const j = await r.json().catch(() => ({})); if (!r.ok) { const e = new Error(`${p.split('?')[0]} ${r.status}: ${j.error?.message || ''}`); e.status = r.status; e.reason = j.error?.errors?.[0]?.reason; throw e; } return j; });
 
@@ -106,6 +115,12 @@ for (const v of targets) {
   }
 }
 if (MODE === 'apply') fs.writeFileSync(doneFile, JSON.stringify(done, null, 1) + '\n');
+if (MODE === 'apply' && PENDING && !stopped) {   // 다 됐으면 대기 목록에서 이 채널을 뺌
+  const p = readJson(pendingFile, {});
+  p.channels = (p.channels || []).filter(c => c !== CH);
+  if (p.channels.length) fs.writeFileSync(pendingFile, JSON.stringify(p, null, 1) + '\n'); else fs.rmSync(pendingFile, { force: true });
+  console.log(`대기 목록에서 ${CH} 뺌`);
+}
 lines.splice(2, 0, `바꿀 편 ${changed} / 대상 ${targets.length}${MODE === 'apply' ? ` · 실제로 바꾼 편 ${applied}` : ''}${stopped ? ` · 멈춤: ${stopped}` : ''}`, '');
 fs.writeFileSync(previewFile, lines.join('\n') + '\n');
 console.log(`바꿀 편 ${changed} · 바꾼 편 ${applied}${stopped ? ` · ${stopped}` : ''}`);
