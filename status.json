@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:56:26.126Z",
+ "updated": "2026-12-01T23:59:31.351Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -161,8 +161,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요? 세게 쓰면 관계가 걱정되고",
-    "status": "waiting",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-02-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-02-0738-howto/02.png"
@@ -456,10 +456,10 @@
   {
    "date": "2026-12-02",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
-   "waiting": 1,
+   "waiting": 0,
    "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
@@ -467,7 +467,7 @@
     {
      "at": "2026-12-02T07:38:00+09:00",
      "format": "howto",
-     "status": "waiting",
+     "status": "ok",
      "cards": 2
     },
     {
