@@ -98,8 +98,11 @@ export function findKeywords(channel, title, lead) {
     const cand = leadHits.filter(e => meta(e.k).title !== false);
     const dictCand = cand.filter(e => e.src === 'dict' && !e.parent);
     primary = cand.find(e => e.src === 'latin') && !dictCand.length ? cand.find(e => e.src === 'latin') : (cand[0] || leadHits[0] || null);
-    // 본문 첫머리에 서로 다른 도구 이름이 둘 이상이면(예: 'ChatGPT·Claude·Gemini 어디든') 제목에는 안 붙임
-    if (dictCand.length >= 2 || (primary && meta(primary.k).title === false)) forTitle = false;
+    // 제목에 붙이는 건 확실할 때만: 본문 첫 문장 앞부분(40자 안)에 나오는 이름 하나일 때.
+    //   서로 다른 도구가 둘 이상('ChatGPT·Claude·Gemini 어디든')이거나, 제목에 이미 다른 영어 이름(GLM-5.3·Hallmark·Archify 등)이 있으면 안 붙임
+    const stop = new Set((dict().latin_stop || []).map(x => x.toLowerCase()).concat(['ai', 'pdf', 'ok', 'pc', 'ppt', 'gb', 'mb']));
+    const titleHasName = (noEmoji(t).match(/[A-Za-z][A-Za-z0-9.\-]{2,}/g) || []).some(w => !stop.has(w.toLowerCase()));
+    if (dictCand.length >= 2 || !primary || meta(primary.k).title === false || primary.idx > 40 || titleHasName) forTitle = false;
   }
   const secondary = [];
   if (primary?.parent) { const p = D.find(e => e.k === primary.parent); if (p) secondary.push({ k: p.k, v: p.v || [], parent: null, idx: 0, count: 0, src: 'dict' }); }
@@ -175,7 +178,7 @@ export async function build({ channel, title, text, footer, brand, baseTags, str
   // 해시태그 (5개 이하, 넓은 말 빼고 구체적인 말부터)
   const drop = new Set(D.drop_hashtags.map(h => h.toLowerCase()));
   const hashtags = [];
-  const addH = h => { if (!h) return; h = '#' + String(h).replace(/^#/, '').replace(/[^0-9A-Za-z가-힣_]/g, ''); if (h.length < 3 || drop.has(h.toLowerCase())) return; if (!hashtags.some(x => x.toLowerCase() === h.toLowerCase())) hashtags.push(h); };
+  const addH = h => { if (!h) return; h = '#' + String(h).replace(/^#/, '').replace(/[^0-9A-Za-z가-힣_]/g, ''); if (h.length < 2 || drop.has(h.toLowerCase())) return; if (!hashtags.some(x => x.toLowerCase() === h.toLowerCase())) hashtags.push(h); };
   if (primary) { addH(primary.k); const en = primary.v.find(v => !hasHangul(v)); if (en) addH(en); }
   for (const e of secondary.slice(0, 1)) addH(e.k);
   const brandTag = brand || (channel === 'play' ? '#SHIFTPLAY' : '#SHIFTAI');

@@ -63,6 +63,7 @@ for (let i = 0; i < 3; i++) {
   ids.push(...(j.items || []).map(x => x.contentDetails.videoId));
   if (!j.nextPageToken) break; pageToken = j.nextPageToken;
 }
+const uniqIds = [...new Set(ids)]; ids.length = 0; ids.push(...uniqIds);
 const vids = [];
 for (let i = 0; i < ids.length; i += 50) vids.push(...((await yt(`videos?part=snippet,status&id=${ids.slice(i, i + 50).join(',')}`)).items || []));
 const since = Date.now() - DAYS * 864e5;
