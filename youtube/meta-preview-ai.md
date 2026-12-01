@@ -1,6 +1,6 @@
-# 시프트 AI 쇼츠 검색어 세팅 미리보기 (2026-12-01T23:34)
+# 시프트 AI 쇼츠 검색어 세팅 미리보기 (2026-12-01T23:35)
 
-바꿀 편 52 / 대상 52
+바꿀 편 49 / 대상 49
 
 ## 2026-12-01 · https://youtube.com/shorts/fztfq71F4pM
 - 제목: 게임 만든다면, 캐릭터 동작 2천 개 넘게 공짜 · 상업용 OK 🎮
@@ -141,12 +141,11 @@
 - 옛 태그: AI, SHIFT AI, Shorts
 
 ## 2026-11-07 · https://youtube.com/shorts/wynZFGZ-1cw
-- 제목: 무료 중국 AI가 해킹 코드를 짠다 GLM-5.3 😨
-- **새 제목: 무료 중국 AI가 해킹 코드를 짠다 GLM-5.3 | 클로드(Claude) 😨**
+- 제목 그대로: 무료 중국 AI가 해킹 코드를 짠다 GLM-5.3 😨
 - 검색어: 클로드 (dict)
 - 해시태그: #클로드 #Claude #GLM #AI보안 #SHIFTAI
 - 태그(12): 클로드, Claude, 클로드 코드, 클로드 코드 사용법, GLM, AI보안, 해킹, 오늘의AI, SHIFT AI, 시프트 AI, AI 활용, 무료 AI  · 자동완성에서 고른 것: 클로드 코드, 클로드 코드 사용법
-- 설명 첫 줄: 무료 중국 AI가 해킹 코드를 짠다 GLM-5.3 | 클로드(Claude)
+- 설명 첫 줄: 무료 중국 AI가 해킹 코드를 짠다 GLM-5.3
 - 옛 태그: AI, SHIFT AI, Shorts
 
 ## 2026-11-07 · https://youtube.com/shorts/jknM-2ggtn0
@@ -239,15 +238,6 @@
 - 설명 첫 줄: AI 4명이 27시간 만에 마인크래프트 엔딩 | 제미나이(Gemini)
 - 옛 태그: SHIFT AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
 
-## 2026-11-03 · https://youtube.com/shorts/n7rfuXdY-Yc
-- 제목: AI 4명이 27시간 만에 마인크래프트 엔딩 🐉
-- **새 제목: AI 4명이 27시간 만에 마인크래프트 엔딩 | 제미나이(Gemini) 🐉**
-- 검색어: 제미나이 (dict)
-- 해시태그: #제미나이 #Gemini #AI뉴스 #구글딥마인드 #SHIFTAI
-- 태그(25): 제미나이, Gemini, 구글 제미나이, 제미나이 영상 제작, AI뉴스, 구글딥마인드, AI에이전트, 마인크래프트, 멀티에이전트, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, OpenAI, AI쇼츠, AI트렌드, AI활용  · 자동완성에서 고른 것: 제미나이 영상 제작
-- 설명 첫 줄: AI 4명이 27시간 만에 마인크래프트 엔딩 | 제미나이(Gemini)
-- 옛 태그: SHIFT AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
-
 ## 2026-11-03 · https://youtube.com/shorts/OQCXzXyxRfY
 - 제목 그대로: GPT-6.1 Terra 값은 절반, 점수는 2배 🚀
 - 검색어: 챗GPT (dict)
@@ -262,14 +252,6 @@
 - 해시태그: #키미 #Kimi #클로드 #Claude #SHIFTAI
 - 태그(23): 키미, Kimi, 클로드, Claude, 키미 k3, 중국AI, AI뉴스, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용  · 자동완성에서 고른 것: 키미 k3
 - 설명 첫 줄: 중국 AI Kimi K3.1 Pro, Claude와 0.7점 차
-- 옛 태그: SHIFT AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
-
-## 2026-11-02 · https://youtube.com/shorts/FZKnVzq8Yjc
-- 제목 그대로: WhatsApp 도움말 속 AI만 읽는 숨은 글 102개 👀
-- 검색어: 못 찾음
-- 해시태그: #AI뉴스 #AI프롬프트 #WhatsApp #개인정보 #SHIFTAI
-- 태그(24): AI뉴스, AI프롬프트, WhatsApp, 개인정보, AI챗봇, 소비자권리, 프롬프트, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
-- 설명 첫 줄: WhatsApp 도움말 속 AI만 읽는 숨은 글 102개
 - 옛 태그: SHIFT AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
 
 ## 2026-11-02 · https://youtube.com/shorts/FZKnVzq8Yjc
@@ -399,14 +381,6 @@
 - 해시태그: #챗GPT #ChatGPT #GPT61Terra #OpenAI #SHIFTAI
 - 태그(23): 챗GPT, ChatGPT, 챗지피티, GPT, 챗gpt·제미나이·클로드 뭐가 다를까요, GPT61Terra, OpenAI, AI업무, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, Claude, Gemini, AI쇼츠, AI트렌드, AI활용  · 자동완성에서 고른 것: 챗gpt·제미나이·클로드 뭐가 다를까요
 - 설명 첫 줄: 새 ChatGPT 모델 GPT-6.1 Terra, 뭐가 바뀌나
-- 옛 태그: SHIFT AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
-
-## 2026-10-28 · https://youtube.com/shorts/xYJ2lxGW8b0
-- 제목 그대로: Claude Fable 5.5·GPT 신모델, 같은 주에 유출 👀
-- 검색어: 클로드 (dict)
-- 해시태그: #클로드 #Claude #AI뉴스 #Fable55 #SHIFTAI
-- 태그(25): 클로드, Claude, 클로드 코드, 클로드 코드 사용법, 클로드 영상편집, AI뉴스, Fable55, OpenAI, GPTImage3, AI이미지, 생성형AI, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI 뉴스, 인공지능, AI툴, ChatGPT, 챗GPT, Gemini, AI쇼츠, AI트렌드, AI활용  · 자동완성에서 고른 것: 클로드 코드, 클로드 코드 사용법, 클로드 영상편집
-- 설명 첫 줄: Claude Fable 5.5·GPT 신모델, 같은 주에 유출
 - 옛 태그: SHIFT AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
 
 ## 2026-10-28 · https://youtube.com/shorts/xYJ2lxGW8b0
