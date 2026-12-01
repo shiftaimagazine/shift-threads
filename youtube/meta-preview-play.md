@@ -1,4 +1,4 @@
-# 시프트 플레이 쇼츠 검색어 세팅 미리보기 (2026-12-01T23:35)
+# 시프트 플레이 쇼츠 검색어 세팅 미리보기 (2026-12-01T23:37)
 
 바꿀 편 25 / 대상 25
 
@@ -115,11 +115,12 @@
 - 옛 태그: SHIFT PLAY, 시프트플레이, 게임 현실 계산, 게임 쇼츠
 
 ## 2026-11-17 · https://youtube.com/shorts/4KeMxDQwoEc
-- 제목 그대로: 북극 한복판인데, 집은 고물차 한 대 ❄️🚙
-- 검색어: 못 찾음
+- 제목: 북극 한복판인데, 집은 고물차 한 대 ❄️🚙
+- **새 제목: 북극 한복판인데, 집은 고물차 한 대 | Arctic Drive ❄️🚙**
+- 검색어: Arctic Drive (latin)
 - 해시태그: #ArcticDrive #스팀신작 #스팀게임 #생존게임 #SHIFTPLAY
-- 태그(10): ArcticDrive, 스팀신작, 스팀게임, 생존게임, SHIFT PLAY, 시프트 플레이, 게임 계산, 시프트플레이, 게임 현실 계산, 게임 쇼츠
-- 설명 첫 줄: 북극 한복판인데, 집은 고물차 한 대
+- 태그(12): Arctic Drive, arctic driver, ArcticDrive, 스팀신작, 스팀게임, 생존게임, SHIFT PLAY, 시프트 플레이, 게임 계산, 시프트플레이, 게임 현실 계산, 게임 쇼츠  · 자동완성에서 고른 것: arctic driver
+- 설명 첫 줄: 북극 한복판인데, 집은 고물차 한 대 | Arctic Drive
 - 옛 태그: SHIFT PLAY, 시프트플레이, 게임 현실 계산, 게임 쇼츠
 
 ## 2026-11-16 · https://youtube.com/shorts/P7MjM0qKsgc

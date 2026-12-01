@@ -1,4 +1,4 @@
-# 시프트 AI 쇼츠 검색어 세팅 미리보기 (2026-12-01T23:35)
+# 시프트 AI 쇼츠 검색어 세팅 미리보기 (2026-12-01T23:37)
 
 바꿀 편 49 / 대상 49
 
@@ -205,12 +205,11 @@
 - 옛 태그: AI, SHIFT AI, Shorts
 
 ## 2026-11-04 · https://youtube.com/shorts/T6AKA_lKRoA
-- 제목: "기계와 합쳐라" 머스크 발언, 원본 확인해 봤어요 🤖
-- **새 제목: "기계와 합쳐라" 머스크 발언, 원본 확인해 봤어요 | 챗GPT(ChatGPT) 🤖**
-- 검색어: 챗GPT (dict)
-- 해시태그: #챗GPT #ChatGPT #AI뉴스 #팩트체크 #SHIFTAI
-- 태그(26): 챗GPT, ChatGPT, 챗지피티, GPT, 챗gpt 프롬프트 비교, AI뉴스, 팩트체크, ElonMusk, 일론머스크, 디지털지능, AI윤리, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI 뉴스, 인공지능, 생성형AI, AI툴, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용  · 자동완성에서 고른 것: 챗gpt 프롬프트 비교
-- 설명 첫 줄: "기계와 합쳐라" 머스크 발언, 원본 확인해 봤어요 | 챗GPT(ChatGPT)
+- 제목 그대로: "기계와 합쳐라" 머스크 발언, 원본 확인해 봤어요 🤖
+- 검색어: 못 찾음
+- 해시태그: #AI뉴스 #팩트체크 #ElonMusk #일론머스크 #SHIFTAI
+- 태그(23): AI뉴스, 팩트체크, ElonMusk, 일론머스크, 디지털지능, AI윤리, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
+- 설명 첫 줄: "기계와 합쳐라" 머스크 발언, 원본 확인해 봤어요
 - 옛 태그: SHIFT AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
 
 ## 2026-11-04 · https://youtube.com/shorts/42nYgw7PLAM
@@ -230,12 +229,11 @@
 - 옛 태그: AI, SHIFT AI, Shorts
 
 ## 2026-11-03 · https://youtube.com/shorts/n7rfuXdY-Yc
-- 제목: AI 4명이 27시간 만에 마인크래프트 엔딩 🐉
-- **새 제목: AI 4명이 27시간 만에 마인크래프트 엔딩 | 제미나이(Gemini) 🐉**
-- 검색어: 제미나이 (dict)
-- 해시태그: #제미나이 #Gemini #AI뉴스 #구글딥마인드 #SHIFTAI
-- 태그(25): 제미나이, Gemini, 구글 제미나이, 제미나이 영상 제작, AI뉴스, 구글딥마인드, AI에이전트, 마인크래프트, 멀티에이전트, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, OpenAI, AI쇼츠, AI트렌드, AI활용  · 자동완성에서 고른 것: 제미나이 영상 제작
-- 설명 첫 줄: AI 4명이 27시간 만에 마인크래프트 엔딩 | 제미나이(Gemini)
+- 제목 그대로: AI 4명이 27시간 만에 마인크래프트 엔딩 🐉
+- 검색어: 못 찾음
+- 해시태그: #AI뉴스 #Gemini #구글딥마인드 #AI에이전트 #SHIFTAI
+- 태그(22): AI뉴스, Gemini, 구글딥마인드, AI에이전트, 마인크래프트, 멀티에이전트, SHIFT AI, 시프트 AI, AI 활용, 무료 AI, 시프트AI, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, OpenAI, AI쇼츠, AI트렌드, AI활용
+- 설명 첫 줄: AI 4명이 27시간 만에 마인크래프트 엔딩
 - 옛 태그: SHIFT AI, 시프트AI, AI뉴스, AI 뉴스, 인공지능, 생성형AI, AI툴, ChatGPT, 챗GPT, Claude, Gemini, OpenAI, AI쇼츠, AI트렌드, AI활용
 
 ## 2026-11-03 · https://youtube.com/shorts/OQCXzXyxRfY
