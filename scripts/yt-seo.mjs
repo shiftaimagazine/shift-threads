@@ -47,7 +47,7 @@ function dictHits(channel, text) {
   const out = [];
   for (const e of dict()[channel] || []) {
     const re = new RegExp(e.re || [e.k, ...(e.v || [])].map(esc).join('|'), 'giu');
-    const m = [...text.matchAll(re)];
+    const m = [...text.matchAll(re)].filter(x => !/[\/@.]$/.test(text.slice(Math.max(0, x.index - 1), x.index)));   // r/ChatGPT·주소 속 이름은 빼기
     if (m.length) out.push({ k: e.k, v: e.v || [], parent: e.parent || null, idx: m[0].index, count: m.length, src: 'dict' });
   }
   return out;
@@ -89,7 +89,9 @@ export function findKeywords(channel, title, lead) {
   // 본문은 첫 문장만 (그 영상이 '무엇'에 대한 건지 말하는 문장) — 아래쪽 출처·'다음 계산 후보'·덧붙인 말 속 이름은 안 씀
   const first = (L.split('\n').find(l => l.trim()) || '').split(/(?<=[.!?])\s|(?<=요\.)/)[0].slice(0, 160);
   const titleHits = uniq([...dictHits(channel, t), ...patternHits(t), ...(channel === 'play' ? [latinName(t, true)].filter(Boolean) : [])]);
-  const leadHits = uniq([...dictHits(channel, first), ...patternHits(first), ...(channel === 'play' ? [latinName(first, false)].filter(Boolean) : [])]);
+  // PLAY: 첫 문장에 없으면 본문 첫머리에 따옴표로 적은 영어 게임 이름 (예: Steam에서 'Arctic Drive' 검색)
+  const quoted = channel === 'play' ? (L.match(/['‘"“]([A-Z][A-Za-z0-9'’:&!\- ]{2,40})['’"”]/) || [])[1] : null;
+  const leadHits = uniq([...dictHits(channel, first), ...patternHits(first), ...(channel === 'play' ? [latinName(first, false) || (quoted ? { k: quoted.trim(), v: [], parent: null, idx: 0, count: 1, src: 'latin' } : null)].filter(Boolean) : [])]);
   let primary = null, forTitle = true;
   const titleable = titleHits.filter(e => meta(e.k).title !== false);
   if (titleable.length) primary = titleable.find(e => e.parent) || titleable[0];
@@ -154,11 +156,12 @@ export async function build({ channel, title, text, footer, brand, baseTags, str
   const capTags = [];
   const body = [];
   const footerNorm = new Set(footer.map(norm));
-  for (const l of lines) {
+  for (let l of lines) {
     const hs = l.match(/#[^\s#]+/g);
     if (hs && l.replace(/#[^\s#]*/g, '').trim() === '') { for (const h of hs) capTags.push(h.replace(/[.,!?)]+$/, '')); continue; }   // 해시태그만 있는 줄
     if (/^#\s*$/.test(l.trim())) continue;
-    if (igRe.test(l)) continue;                     // 인스타 전용 줄 (DM·프로필 링크·팔로우)
+    if (igRe.test(l)) continue;                     // 인스타 전용 줄 (DM·프로필 링크·'팔로우…'로 시작하는 줄)
+    l = l.replace(/팔로우(하고|하면|해 ?두|해)/g, '구독$1');   // '팔로우하고 댓글로 알려 주세요' → '구독하고 …'
     if (footerNorm.has(norm(l)) || strip.some(re => re.test(l.trim()))) continue;   // 끝 줄은 아래에서 한 번만
     body.push(l);
   }
@@ -167,7 +170,7 @@ export async function build({ channel, title, text, footer, brand, baseTags, str
   if (body.length) {
     const a = new Set(tokens(body[0])), b = new Set(tokens(title));
     const overlap = [...a].filter(x => b.has(x)).length / Math.max(1, Math.min(a.size, b.size));
-    if (overlap >= 0.6) body.shift();
+    if (overlap >= 0.6 && noEmoji(body[0]).length <= noEmoji(title).length + 15) body.shift();   // 긴 첫 문장(정보가 더 있는 것)은 남김
   }
   const lead = body.filter(l => l.trim() && !/^(출처|※|직접 확인|📌|✅|👉|\d+\.|[①-⑩])/.test(l.trim()) && !/다음 계산|후보/.test(l)).join('\n').slice(0, 400);
   const { primary, secondary, forTitle } = findKeywords(channel, title, lead);
