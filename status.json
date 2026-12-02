@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:26:23.306Z",
+ "updated": "2026-12-02T12:30:21.880Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -351,9 +351,7 @@
       "kind": "cover",
       "tag": "Windows Tip",
       "title": "말로 쓰면\n==Win + H== 한 번",
-      "sub": "윈도우 음성 입력으로 AI에 질문하기",
-      "photoFrom": "https://www.microsoft.com/en-us/windows/tips/voice",
-      "photoCredit": "Microsoft"
+      "sub": "윈도우 음성 입력으로 AI에 질문하기"
      },
      {
       "kind": "list",
@@ -379,9 +377,7 @@
       ]
      }
     ],
-    "photoFrom": [
-     "https://www.microsoft.com/en-us/windows/tips/voice"
-    ]
+    "photoFrom": null
    }
   ],
   "reels": []
