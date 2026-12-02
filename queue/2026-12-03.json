@@ -49,10 +49,6 @@
   "format": "howto",
   "type": "carousel",
   "topic": "AI Threads",
-  "photoFrom": [
-   "https://www.microsoft.com/en-us/windows/tips/voice"
-  ],
-  "photoCredit": "Microsoft",
   "parts": [
    "AI에 긴 질문 쓰다가 손목 아프셨나요?\n\n윈도우 PC는 Win + H 를 누르면\n말로 입력하는 음성 입력이 열려요.\n마이크만 있으면 돼요.\n생각나는 대로 말하고, AI가 정리하게 하세요.\n\n저장해 두고 써 보세요. 어디에 먼저 써 보실래요?",
    "출처: Microsoft Windows 팁 https://www.microsoft.com/en-us/windows/tips/voice\n\n※ 사용 가능한 언어·인터넷 연결 여부는 내 PC 설정에서 확인하세요."
@@ -62,9 +58,7 @@
     "kind": "cover",
     "tag": "Windows Tip",
     "title": "말로 쓰면\n==Win + H== 한 번",
-    "sub": "윈도우 음성 입력으로 AI에 질문하기",
-    "photoFrom": "https://www.microsoft.com/en-us/windows/tips/voice",
-    "photoCredit": "Microsoft"
+    "sub": "윈도우 음성 입력으로 AI에 질문하기"
    },
    {
     "kind": "list",
@@ -92,6 +86,10 @@
   ],
   "sources": [
    "https://www.microsoft.com/en-us/windows/tips/voice"
-  ]
+  ],
+  "shot": {
+   "url": "https://www.microsoft.com/en-us/windows/tips/voice",
+   "credit": "microsoft.com"
+  }
  }
 ]
