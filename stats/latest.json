@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-01T09:34:10.771Z",
+ "updated": "2026-12-02T16:24:18.974Z",
  "followers": 85,
  "posts": [
+  {
+   "at": "2026-12-02T09:43:48+0000",
+   "id": "2026-11-26-1139-howto",
+   "format": "howto",
+   "type": "carousel",
+   "hook": "AI에게 일을 시키기 전, 한 줄만 먼저 붙여 보세요.",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgcQpajGzm4",
+   "views": 32,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "score": 125
+  },
+  {
+   "at": "2026-12-02T02:43:44+0000",
+   "id": "2026-12-02-1139-howto",
+   "format": "howto",
+   "type": "carousel",
+   "hook": "AI가 준 숫자, 그대로 보고서에 쓰셨나요?",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgbgkvdHN2T",
+   "views": 30,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "score": 100
+  },
+  {
+   "at": "2026-12-01T23:57:07+0000",
+   "id": null,
+   "format": null,
+   "type": "CAROUSEL_ALBUM",
+   "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요?",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
+   "views": 65,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "score": 46
+  },
   {
    "at": "2026-12-01T03:53:49+0000",
    "id": "2026-12-01-1139-howto",
@@ -9,13 +54,13 @@
    "type": "carousel",
    "hook": "AI 대화가 길어지니 자꾸 엉뚱한 답을 하나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgZDzGZDg02",
-   "views": 40,
+   "views": 45,
    "likes": 1,
-   "replies": 1,
+   "replies": 3,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 100
+   "score": 222
   },
   {
    "at": "2026-12-01T03:52:46+0000",
@@ -24,13 +69,13 @@
    "type": "carousel",
    "hook": "상사 피드백 메일, 읽고 나서 마음만 무거우셨나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgZDriRDp74",
-   "views": 10,
+   "views": 14,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 300
+   "score": 214
   },
   {
    "at": "2026-11-30T00:50:10+0000",
@@ -54,13 +99,13 @@
    "type": "carousel",
    "hook": "회의 끝나고 회의록 정리, 30분 쓰셨나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgTq-CjmxMo",
-   "views": 647,
+   "views": 659,
    "likes": 4,
-   "replies": 5,
+   "replies": 6,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 29
+   "score": 33
   },
   {
    "at": "2026-11-28T03:35:00+0000",
@@ -69,7 +114,7 @@
    "type": "VIDEO",
    "hook": "⏰ ChatGPT 속 맞춤 GPT, 12월 11일에 사라져요",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgRTSpRD2nE",
-   "views": 15,
+   "views": 16,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -114,7 +159,7 @@
    "type": "carousel",
    "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgOme5NDKtc",
-   "views": 1185,
+   "views": 1197,
    "likes": 3,
    "replies": 1,
    "reposts": 0,
@@ -189,13 +234,13 @@
    "type": "carousel",
    "hook": "답장 20개 달린 메일, 처음부터 다 읽고 계신가요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgHrJPem9sY",
-   "views": 113,
+   "views": 114,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 27
+   "score": 26
   },
   {
    "at": "2026-11-22T03:34:40+0000",
@@ -234,7 +279,7 @@
    "type": "carousel",
    "hook": "자료 50개를 올려 두고, 그 안에서만 답하게 할 수 있어요.",
    "link": "https://www.threads.com/@shift_ai_magazine/post/Df_RgeTG0hx",
-   "views": 4004,
+   "views": 4006,
    "likes": 16,
    "replies": 2,
    "reposts": 3,
@@ -279,7 +324,7 @@
    "type": "carousel",
    "hook": "보고 들어가기 전, 임원 질문 대비하셨나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/Df8QhnKFuid",
-   "views": 540,
+   "views": 541,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -316,36 +361,6 @@
    "quotes": 0,
    "shares": 0,
    "score": 40
-  },
-  {
-   "at": "2026-11-18T03:36:54+0000",
-   "id": "2026-11-18-1140-howto",
-   "format": "howto",
-   "type": "carousel",
-   "hook": "부탁 메일 보냈는데 답이 안 오시나요?",
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Df3jiaYAJx-",
-   "views": 181,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "score": 17
-  },
-  {
-   "at": "2026-11-17T23:33:20+0000",
-   "id": "2026-11-18-0740-howto",
-   "format": "howto",
-   "type": "carousel",
-   "hook": "메일 초안, 타자 치다가 20분 쓰셨나요?",
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Df3Hqj8moFn",
-   "views": 475,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 1,
-   "score": 13
   }
  ]
 }
