@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:02:42+09:00",
+ "updated": "2026-12-03T00:50:00+09:00",
  "message": "올릴 PLAY 쇼츠 없음",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
@@ -11,15 +11,6 @@
    "status": "scheduled",
    "videoId": "8bel_VPeXdo",
    "playlist": "게임 가계부",
-   "note": null
-  },
-  {
-   "key": "2026-11-30/1800",
-   "title": "마크 세계 끝까지 넓이 재 보니, 지구 약 7개를 덮어요 🌍",
-   "at": "2026-11-30T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "Ajdat10RmWk",
-   "playlist": null,
    "note": null
   },
   {
