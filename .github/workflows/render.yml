@@ -16,6 +16,5 @@ jobs:
       - run: node scripts/render.mjs
         env: { GEMINI_API_KEY: '${{ secrets.GEMINI_API_KEY }}' }
       - name: 이미지 저장
-        run: |
-          git config user.name "shift-threads-bot"; git config user.email "actions@users.noreply.github.com"
-          node scripts/status.mjs || true; node scripts/drive-index.mjs || true; git add media status.json drive-index.json; git diff --cached --quiet || (git commit -m "카드 이미지" && git pull --rebase && git push)
+        # 12/3: 같은 push 로 깬 '댓글함'과 status.json 이 충돌하면 실패 메일이 왔음 → 충돌하면 이번 이미지만 다시 얹음
+        run: bash scripts/save.sh "카드 이미지" media status.json drive-index.json
