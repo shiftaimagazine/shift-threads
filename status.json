@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:26:41.703Z",
+ "updated": "2026-12-03T12:30:52.656Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -383,9 +383,7 @@
       ]
      }
     ],
-    "photoFrom": [
-     "https://blogs.windows.com/windows-insider/2025/04/15/text-extractor-in-snipping-tool-begins-rolling-out-to-windows-insiders/"
-    ]
+    "photoFrom": null
    }
   ],
   "reels": []

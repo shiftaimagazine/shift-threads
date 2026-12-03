@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:26:41.776Z",
+ "updated": "2026-12-03T12:30:52.718Z",
  "items": [
   {
    "id": "2026-11-26-1139-howto",
@@ -131,7 +131,7 @@
     "02.png"
    ],
    "text": "게시 예정: 2026-12-04 11:41 (쓰레드)\n주제 태그: AI Threads\n\n캡처한 표나 PDF 글자, 일일이 다시 치고 계신가요?\n\n윈도우 11 캡처 도구에는\n이미지 속 글자를 복사하는 '텍스트 추출' 기능이 있어요.\nWin + Shift + S 로 영역을 잡고 '모든 텍스트 복사'를 누르면 끝.\n복사한 글자를 AI에 바로 붙여 넣어 보세요.\n\n저장해 두고 써 보세요. 어디에 먼저 써 보실래요?\n\n── 이어지는 답글 1 ──\n출처: Microsoft Windows Insider 블로그 https://blogs.windows.com/windows-insider/2025/04/15/text-extractor-in-snipping-tool-begins-rolling-out-to-windows-insiders/\n\n※ 캡처 도구 버전·윈도우 업데이트에 따라 보이는 메뉴가 다를 수 있어요. 회사 화면은 보안 규정을 먼저 확인하세요.\n",
-   "sig": "45a28ac34ebf69ac"
+   "sig": "62d83f8c2f43b90d"
   }
  ]
 }
