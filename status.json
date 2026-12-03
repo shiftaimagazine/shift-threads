@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:43:40.888Z",
+ "updated": "2026-12-03T12:26:41.703Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -274,7 +274,120 @@
  },
  "tomorrow": {
   "date": "2026-12-04",
-  "posts": [],
+  "posts": [
+   {
+    "id": "2026-12-04-0736-howto",
+    "at": "2026-12-04T07:36:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "보고 들어가기 전, 상사 질문 뭐가 나올지 걱정되셨나요? 내 자료를 AI에게 주고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-04-0736-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-04-0736-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "보고 들어가기 전, 상사 질문 뭐가 나올지 걱정되셨나요?\n\n내 자료를 AI에게 주고\n'깐깐한 상사라면 뭘 물을지' 5개만 뽑게 하세요.\n답을 못 하는 곳이 미리 보여요.\n\n저장해 두고 써 보세요. 보고 전에 꼭 해 보실래요?",
+     "복붙용 프롬프트 👇\n\n아래 보고 자료를 읽은 깐깐한 상사라고 생각하고, 나올 만한 질문 5개를 뽑아줘.\n- 숫자·근거를 따지는 질문 위주\n- 질문마다 내가 준비할 답의 방향을 한 줄로\n- 자료에 없는 내용은 지어내지 말 것\n\n※ 회사 자료는 보안 규정을 먼저 확인하고, 고객 정보는 가리고 붙여 넣으세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "보고 전에\n==예상 질문== 5개",
+      "sub": "깐깐한 상사 역할을 AI에게 시키기"
+     },
+     {
+      "kind": "list",
+      "label": "복붙 프롬프트",
+      "title": "이렇게 시켜요",
+      "items": [
+       {
+        "h": "깐깐한 상사 역할 주기",
+        "d": "질문이 날카로워져요"
+       },
+       {
+        "h": "숫자·근거 질문 5개 뽑기",
+        "d": "약한 곳이 먼저 보여요"
+       },
+       {
+        "h": "답변 방향을 한 줄씩 받기",
+        "d": "준비 시간이 줄어요"
+       },
+       {
+        "h": "자료에 없는 내용은 금지",
+        "d": "지어낸 질문 방지"
+       }
+      ]
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-04-1141-howto",
+    "at": "2026-12-04T11:41:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "캡처한 표나 PDF 글자, 일일이 다시 치고 계신가요? 윈도우 11 캡처 도구에는",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-04-1141-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-04-1141-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://blogs.windows.com/windows-insider/2025/04/15/text-extractor-in-snipping-tool-begins-rolling-out-to-windows-insiders/"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "캡처한 표나 PDF 글자, 일일이 다시 치고 계신가요?\n\n윈도우 11 캡처 도구에는\n이미지 속 글자를 복사하는 '텍스트 추출' 기능이 있어요.\nWin + Shift + S 로 영역을 잡고 '모든 텍스트 복사'를 누르면 끝.\n복사한 글자를 AI에 바로 붙여 넣어 보세요.\n\n저장해 두고 써 보세요. 어디에 먼저 써 보실래요?",
+     "출처: Microsoft Windows Insider 블로그 https://blogs.windows.com/windows-insider/2025/04/15/text-extractor-in-snipping-tool-begins-rolling-out-to-windows-insiders/\n\n※ 캡처 도구 버전·윈도우 업데이트에 따라 보이는 메뉴가 다를 수 있어요. 회사 화면은 보안 규정을 먼저 확인하세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Windows Tip",
+      "title": "캡처한 글자\n==그대로 복사==",
+      "sub": "윈도우 11 캡처 도구 텍스트 추출"
+     },
+     {
+      "kind": "list",
+      "label": "따라 하기",
+      "title": "이렇게 해요",
+      "items": [
+       {
+        "h": "Win + Shift + S 로 영역 잡기",
+        "d": "글자가 있는 부분을 선택"
+       },
+       {
+        "h": "캡처 도구에서 텍스트 추출 선택",
+        "d": "툴바의 버튼을 눌러요"
+       },
+       {
+        "h": "모든 텍스트 복사 누르기",
+        "d": "줄바꿈 제거 옵션도 있어요"
+       },
+       {
+        "h": "AI 입력 칸에 붙여 넣기",
+        "d": "요약·정리를 바로 시켜요"
+       }
+      ]
+     }
+    ],
+    "photoFrom": [
+     "https://blogs.windows.com/windows-insider/2025/04/15/text-extractor-in-snipping-tool-begins-rolling-out-to-windows-insiders/"
+    ]
+   }
+  ],
   "reels": []
  },
  "comments": {
@@ -482,15 +595,28 @@
   },
   {
    "date": "2026-12-04",
-   "total": 0,
+   "total": 2,
    "ok": 0,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
-   "needCards": 0,
-   "cardsReady": 0,
-   "times": [],
+   "scheduled": 2,
+   "needCards": 2,
+   "cardsReady": 2,
+   "times": [
+    {
+     "at": "2026-12-04T07:36:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    },
+    {
+     "at": "2026-12-04T11:41:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    }
+   ],
    "reels": []
   }
  ],
