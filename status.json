@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:30:52.656Z",
+ "updated": "2026-12-03T19:31:01.513Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -157,122 +157,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-03",
-  "posts": [
-   {
-    "id": "2026-12-03-0738-howto",
-    "at": "2026-12-03T07:38:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "긴 문서 읽다가 중요한 걸 놓치신 적 있나요? 계약서·공지·약관은",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/Dgdp-C7D92B",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-03-0738-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-03-0738-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "긴 문서 읽다가 중요한 걸 놓치신 적 있나요?\n\n계약서·공지·약관은\nAI에게 '요약'보다 '확인할 곳'을 먼저 물어보세요.\n읽어야 할 부분이 3곳으로 좁혀져요.\n\n저장해 두고 써 보세요.",
-     "복붙용 프롬프트 👇\n\n아래 문서에서 내가 꼭 직접 읽어야 할 부분을 3곳만 골라줘.\n- 금액·기한·책임이 나오는 문장\n- 해당 문장을 원문 그대로 인용\n- 왜 중요한지 한 줄\n\n※ 최종 판단은 사람이 해요. 법률 검토가 필요하면 전문가에게 확인하세요. 회사 문서는 보안 규정도 먼저 보세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "긴 문서는\n==3곳만== 먼저 읽기",
-      "sub": "요약 대신 확인할 곳을 묻는 법"
-     },
-     {
-      "kind": "list",
-      "label": "복붙 프롬프트",
-      "title": "이렇게 시켜요",
-      "items": [
-       {
-        "h": "직접 읽을 부분 3곳만 고르기",
-        "d": "전체 요약보다 빨라요"
-       },
-       {
-        "h": "금액·기한·책임 문장 찾기",
-        "d": "놓치면 곤란한 것부터"
-       },
-       {
-        "h": "원문 그대로 인용하게 하기",
-        "d": "바로 찾아 확인할 수 있어요"
-       },
-       {
-        "h": "최종 판단은 내가 하기",
-        "d": "AI 답은 참고용이에요"
-       }
-      ]
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-03-1138-howto",
-    "at": "2026-12-03T11:38:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "AI에 긴 질문 쓰다가 손목 아프셨나요? 윈도우 PC는 Win + H 를 누르면",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DgeFUz4kcJm",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-03-1138-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-03-1138-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [
-     "https://www.microsoft.com/en-us/windows/tips/voice"
-    ],
-    "topic": "AI Threads",
-    "parts": [
-     "AI에 긴 질문 쓰다가 손목 아프셨나요?\n\n윈도우 PC는 Win + H 를 누르면\n말로 입력하는 음성 입력이 열려요.\n마이크만 있으면 돼요.\n생각나는 대로 말하고, AI가 정리하게 하세요.\n\n저장해 두고 써 보세요. 어디에 먼저 써 보실래요?",
-     "출처: Microsoft Windows 팁 https://www.microsoft.com/en-us/windows/tips/voice\n\n※ 사용 가능한 언어·인터넷 연결 여부는 내 PC 설정에서 확인하세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Windows Tip",
-      "title": "말로 쓰면\n==Win + H== 한 번",
-      "sub": "윈도우 음성 입력으로 AI에 질문하기"
-     },
-     {
-      "kind": "list",
-      "label": "따라 하기",
-      "title": "이렇게 해요",
-      "items": [
-       {
-        "h": "입력 칸을 누르고 Win + H",
-        "d": "음성 입력 창이 열려요"
-       },
-       {
-        "h": "마이크가 있는 PC인지 확인",
-        "d": "노트북은 대부분 내장돼 있어요"
-       },
-       {
-        "h": "생각나는 대로 말하기",
-        "d": "정리는 AI에게 맡겨요"
-       },
-       {
-        "h": "AI에게 '핵심만 3줄로 정리해줘'",
-        "d": "말한 내용이 보고서 초안이 돼요"
-       }
-      ]
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-04",
   "posts": [
    {
@@ -388,6 +272,11 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-05",
+  "posts": [],
+  "reels": []
+ },
  "comments": {
   "pending": 0,
   "items": [],
@@ -409,32 +298,6 @@
   "total": 17
  },
  "days": [
-  {
-   "date": "2026-11-27",
-   "total": 2,
-   "ok": 1,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 1,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-11-27T07:39:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-04T18:40:00+09:00",
-     "format": "howto",
-     "status": "scheduled",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-11-28",
    "total": 2,
@@ -615,6 +478,19 @@
      "cards": 2
     }
    ],
+   "reels": []
+  },
+  {
+   "date": "2026-12-05",
+   "total": 0,
+   "ok": 0,
+   "failed": 0,
+   "expired": 0,
+   "waiting": 0,
+   "scheduled": 0,
+   "needCards": 0,
+   "cardsReady": 0,
+   "times": [],
    "reels": []
   }
  ],
