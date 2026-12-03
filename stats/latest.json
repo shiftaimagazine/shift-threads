@@ -1,7 +1,52 @@
 {
- "updated": "2026-12-02T16:24:18.974Z",
- "followers": 85,
+ "updated": "2026-12-03T20:43:15.574Z",
+ "followers": 86,
  "posts": [
+  {
+   "at": "2026-12-03T09:43:37+0000",
+   "id": "2026-11-29-1138-howto",
+   "format": "howto",
+   "type": "carousel",
+   "hook": "회사 파일, AI에 올리기 전 이 4가지만 확인하세요.",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dge1cHjoHZ3",
+   "views": 10,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "score": 0
+  },
+  {
+   "at": "2026-12-03T02:43:21+0000",
+   "id": "2026-12-03-1138-howto",
+   "format": "howto",
+   "type": "carousel",
+   "hook": "AI에 긴 질문 쓰다가 손목 아프셨나요?",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgeFUz4kcJm",
+   "views": 22,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "score": 136
+  },
+  {
+   "at": "2026-12-02T22:44:09+0000",
+   "id": "2026-12-03-0738-howto",
+   "format": "howto",
+   "type": "carousel",
+   "hook": "긴 문서 읽다가 중요한 걸 놓치신 적 있나요?",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dgdp-C7D92B",
+   "views": 412,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "score": 7
+  },
   {
    "at": "2026-12-02T09:43:48+0000",
    "id": "2026-11-26-1139-howto",
@@ -9,13 +54,13 @@
    "type": "carousel",
    "hook": "AI에게 일을 시키기 전, 한 줄만 먼저 붙여 보세요.",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgcQpajGzm4",
-   "views": 32,
+   "views": 37,
    "likes": 1,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 125
+   "score": 108
   },
   {
    "at": "2026-12-02T02:43:44+0000",
@@ -24,13 +69,13 @@
    "type": "carousel",
    "hook": "AI가 준 숫자, 그대로 보고서에 쓰셨나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgbgkvdHN2T",
-   "views": 30,
+   "views": 32,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 100
+   "score": 94
   },
   {
    "at": "2026-12-01T23:57:07+0000",
@@ -39,13 +84,13 @@
    "type": "CAROUSEL_ALBUM",
    "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
-   "views": 65,
+   "views": 66,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 46
+   "score": 45
   },
   {
    "at": "2026-12-01T03:53:49+0000",
@@ -69,13 +114,13 @@
    "type": "carousel",
    "hook": "상사 피드백 메일, 읽고 나서 마음만 무거우셨나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgZDriRDp74",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 214
+   "score": 200
   },
   {
    "at": "2026-11-30T00:50:10+0000",
@@ -99,7 +144,7 @@
    "type": "carousel",
    "hook": "회의 끝나고 회의록 정리, 30분 쓰셨나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgTq-CjmxMo",
-   "views": 659,
+   "views": 661,
    "likes": 4,
    "replies": 6,
    "reposts": 0,
@@ -159,13 +204,13 @@
    "type": "carousel",
    "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgOme5NDKtc",
-   "views": 1197,
+   "views": 1207,
    "likes": 3,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 1,
-   "score": 8
+   "score": 7
   },
   {
    "at": "2026-11-26T00:41:58+0000",
@@ -331,36 +376,6 @@
    "quotes": 0,
    "shares": 0,
    "score": 6
-  },
-  {
-   "at": "2026-11-19T03:37:27+0000",
-   "id": "2026-11-19-1136-howto",
-   "format": "howto",
-   "type": "carousel",
-   "hook": "회의 끝나고 자리 와서 메모, 다시 타자로 치고 계신가요?",
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Df6IZZoFb-6",
-   "views": 258,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "score": 12
-  },
-  {
-   "at": "2026-11-18T23:32:52+0000",
-   "id": "2026-11-19-0738-howto",
-   "format": "howto",
-   "type": "carousel",
-   "hook": "거절 메시지, 쓰다가 몇 번 지우셨나요?",
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Df5sZ5RowzV",
-   "views": 251,
-   "likes": 1,
-   "replies": 3,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "score": 40
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T19:31:01.513Z",
+ "updated": "2026-12-03T20:43:15.630Z",
  "repo": "shiftaimagazine/shift-threads",
- "followers": 85,
+ "followers": 86,
  "followersHistory": [
   {
    "date": "2026-10-26",
@@ -154,6 +154,10 @@
   {
    "date": "2026-12-03",
    "followers": 85
+  },
+  {
+   "date": "2026-12-04",
+   "followers": 86
   }
  ],
  "today": {
@@ -497,7 +501,7 @@
  "top": [
   {
    "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
-   "views": 1197,
+   "views": 1207,
    "likes": 3,
    "replies": 1,
    "reposts": 0,
@@ -506,7 +510,7 @@
   },
   {
    "hook": "회의 끝나고 회의록 정리, 30분 쓰셨나요?",
-   "views": 659,
+   "views": 661,
    "likes": 4,
    "replies": 6,
    "reposts": 0,
@@ -523,6 +527,15 @@
    "at": "2026-11-28T02:58:42+0000"
   },
   {
+   "hook": "긴 문서 읽다가 중요한 걸 놓치신 적 있나요?",
+   "views": 412,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dgdp-C7D92B",
+   "at": "2026-12-02T22:44:09+0000"
+  },
+  {
    "hook": "부탁을 거절하는 메일, 쓰다 지우다 15분 쓰셨나요?",
    "views": 87,
    "likes": 0,
@@ -530,15 +543,6 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPC2sjPlL",
    "at": "2026-11-28T02:57:59+0000"
-  },
-  {
-   "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요?",
-   "views": 65,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
-   "at": "2026-12-01T23:57:07+0000"
   }
  ]
 }
