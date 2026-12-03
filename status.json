@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:44:26.607Z",
+ "updated": "2026-12-03T01:08:08.826Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 85,
  "followersHistory": [
@@ -278,16 +278,9 @@
   "reels": []
  },
  "comments": {
-  "pending": 1,
-  "items": [
-   {
-    "user": "my_lavl",
-    "text": "HTML 도구 수정할 때요. 버전이 몇 개 쌓이면 이미 고친 버튼을 또 고치더라고요. 다음엔 새 대화 첫 줄에 지금 쓰는 파일이랑 확인할 버튼부터 적어봐야겠어요.",
-    "at": "2026-12-01T12:41:14+0000",
-    "post": "https://www.threads.com/@shift_ai_magazine/post/DgZDzGZDg02"
-   }
-  ],
-  "updated": "2026-12-01T19:58:15.386Z"
+  "pending": 0,
+  "items": [],
+  "updated": "2026-12-03T01:08:08.777Z"
  },
  "replies": {
   "sent": [
@@ -530,15 +523,6 @@
    "at": "2026-11-28T02:58:42+0000"
   },
   {
-   "hook": "회의 시간 잡는 메일, 답이 세 번 오가셨나요?",
-   "views": 176,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgL13qyFHt3",
-   "at": "2026-11-26T00:41:58+0000"
-  },
-  {
    "hook": "부탁을 거절하는 메일, 쓰다 지우다 15분 쓰셨나요?",
    "views": 87,
    "likes": 0,
@@ -546,6 +530,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPC2sjPlL",
    "at": "2026-11-28T02:57:59+0000"
+  },
+  {
+   "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요?",
+   "views": 65,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
+   "at": "2026-12-01T23:57:07+0000"
   }
  ]
 }
