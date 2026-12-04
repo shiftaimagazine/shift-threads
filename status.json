@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:44:01.136Z",
+ "updated": "2026-12-04T02:43:49.144Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -223,8 +223,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "캡처한 표나 PDF 글자, 일일이 다시 치고 계신가요? 윈도우 11 캡처 도구에는",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DggqJCTDW2U",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-04-1141-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-04-1141-howto/02.png"
@@ -461,11 +461,11 @@
   {
    "date": "2026-12-04",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -478,7 +478,7 @@
     {
      "at": "2026-12-04T11:41:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
@@ -499,15 +499,6 @@
   }
  ],
  "top": [
-  {
-   "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
-   "views": 1207,
-   "likes": 3,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgOme5NDKtc",
-   "at": "2026-11-27T02:25:03+0000"
-  },
   {
    "hook": "회의 끝나고 회의록 정리, 30분 쓰셨나요?",
    "views": 661,
@@ -543,6 +534,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPC2sjPlL",
    "at": "2026-11-28T02:57:59+0000"
+  },
+  {
+   "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요?",
+   "views": 66,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
+   "at": "2026-12-01T23:57:07+0000"
   }
  ]
 }
