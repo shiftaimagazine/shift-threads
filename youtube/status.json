@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T20:11:56+09:00",
- "message": "12-04T20:11 쇼츠 1편 예약",
+ "updated": "2026-12-05T01:18:41+09:00",
+ "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
   "at": null,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-04",
-   "at": "2026-12-04T21:30:00+09:00",
-   "slot": "20:00",
-   "kind": "new",
-   "title": "캡컷 프로 매달 돈 내세요? 무료 오픈소스 편집기 | 오픈컷(OpenCut) ✂️",
-   "status": "scheduled",
-   "videoId": "vIyhdVSmMTg",
-   "note": null
-  }
- ]
+ "items": []
 }
