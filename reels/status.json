@@ -1,6 +1,6 @@
 {
- "checkedAt": "2026-12-03T21:45:44.207Z",
- "threads": "@shift_ai_magazine",
+ "checkedAt": "2026-12-04T19:52:46.663Z",
+ "threads": "오류: GET /me: Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.",
  "instagram": "자동 게시 꺼짐 (인스타는 사용자가 직접 운영)",
  "igReady": false
 }
