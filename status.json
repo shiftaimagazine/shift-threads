@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:34:09.158Z",
+ "updated": "2026-12-05T22:43:05.195Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -169,7 +169,7 @@
     "format": "howto",
     "type": "carousel",
     "hook": "엑셀 수식, 원하는 걸 말로만 설명해도 만들어 줘요. 'A열 날짜, B열 금액일 때",
-    "status": "scheduled",
+    "status": "waiting",
     "link": null,
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-06-0736-howto/01.png",
@@ -464,15 +464,15 @@
    "ok": 0,
    "failed": 0,
    "expired": 0,
-   "waiting": 0,
-   "scheduled": 2,
+   "waiting": 1,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-06T07:36:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "waiting",
      "cards": 2
     },
     {
