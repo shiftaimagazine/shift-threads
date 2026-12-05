@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:07:07+09:00",
+ "updated": "2026-12-05T18:51:38+09:00",
  "message": "올릴 PLAY 쇼츠 없음",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
@@ -10,6 +10,15 @@
    "at": "2026-11-25T12:00:00+09:00",
    "status": "scheduled",
    "videoId": "8bel_VPeXdo",
+   "playlist": "게임 가계부",
+   "note": null
+  },
+  {
+   "key": "2026-12-05/1800",
+   "title": "GTA6가 첫날 번 돈이면, 서울 아파트 약 3,700채 삽니다 🏙️",
+   "at": "2026-12-05T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "Sbx4XbJfpA4",
    "playlist": "게임 가계부",
    "note": null
   },
