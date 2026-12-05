@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:25:53.510Z",
+ "updated": "2026-12-05T18:58:11.589Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -161,122 +161,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-05",
-  "posts": [
-   {
-    "id": "2026-12-05-0737-howto",
-    "at": "2026-12-05T07:37:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "메신저 답장, 길게 쓰다 보니 읽는 사람이 놓치지 않나요? 긴 내용을 AI에게 붙여 넣고",
-    "status": "waiting",
-    "link": null,
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-05-0737-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-05-0737-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "메신저 답장, 길게 쓰다 보니 읽는 사람이 놓치지 않나요?\n\n긴 내용을 AI에게 붙여 넣고\n'결론 · 부탁 · 기한' 3줄로 줄이게 하세요.\n받는 사람이 한눈에 읽어요.\n\n저장해 두고 써 보세요. 어떤 메시지에 먼저 써 보실래요?",
-     "복붙용 프롬프트 👇\n\n아래 내용을 메신저로 보낼 3줄로 줄여줘.\n1줄: 결론\n2줄: 상대에게 부탁할 일\n3줄: 기한(없으면 '기한 없음')\n- 존댓말, 한 줄 40자 안쪽\n- 원문에 없는 내용은 넣지 말 것\n\n※ 회사 내용은 보안 규정을 먼저 확인하고, 개인정보는 가리고 붙여 넣으세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "긴 메시지\n==3줄==로 줄이기",
-      "sub": "결론·부탁·기한만 남기는 프롬프트"
-     },
-     {
-      "kind": "list",
-      "label": "복붙 프롬프트",
-      "title": "이렇게 시켜요",
-      "items": [
-       {
-        "h": "결론을 첫 줄에 놓기",
-        "d": "읽자마자 요점이 보여요"
-       },
-       {
-        "h": "부탁할 일 한 줄로",
-        "d": "답장이 빨라져요"
-       },
-       {
-        "h": "기한을 따로 적기",
-        "d": "놓치는 일이 줄어요"
-       },
-       {
-        "h": "원문에 없는 내용 금지",
-        "d": "지어낸 말 방지"
-       }
-      ]
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-05-1139-howto",
-    "at": "2026-12-05T11:39:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "ChatGPT에 민감한 걸 물어볼 때, 기록이 남을까 신경 쓰이셨나요? '임시 채팅'으로 시작하면",
-    "status": "waiting",
-    "link": null,
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-05-1139-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-05-1139-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [
-     "https://help.openai.com/en/articles/8914046-temporary-chat-faq"
-    ],
-    "topic": "AI Threads",
-    "parts": [
-     "ChatGPT에 민감한 걸 물어볼 때, 기록이 남을까 신경 쓰이셨나요?\n\n'임시 채팅'으로 시작하면\n대화가 기록에 남지 않고, 내 메모리도 쓰지 않아요.\n화면 위쪽에서 임시 채팅을 고르면 바로 시작돼요.\n\n저장해 두고 써 보세요. 어떤 질문에 써 보실래요?",
-     "출처: OpenAI 도움말 https://help.openai.com/en/articles/8914046-temporary-chat-faq\n\n※ 안전 목적으로 사본이 최대 30일 보관될 수 있어요. 요금제·앱 버전에 따라 메뉴 위치가 다를 수 있고, 회사 정보는 보안 규정을 먼저 확인하세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "ChatGPT Tip",
-      "title": "기록 안 남기고\n==임시 채팅==",
-      "sub": "ChatGPT 임시 채팅 켜는 법"
-     },
-     {
-      "kind": "list",
-      "label": "따라 하기",
-      "title": "이렇게 해요",
-      "items": [
-       {
-        "h": "ChatGPT 화면 위쪽 열기",
-        "d": "버전 이름 근처를 찾아요"
-       },
-       {
-        "h": "임시 채팅 선택하기",
-        "d": "새 대화가 시작돼요"
-       },
-       {
-        "h": "기록·메모리에 안 남아요",
-        "d": "내 기억을 쓰지 않아요"
-       },
-       {
-        "h": "사본은 최대 30일 보관",
-        "d": "안전 목적이라고 해요"
-       }
-      ]
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-06",
   "posts": [
    {
@@ -392,6 +276,11 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-07",
+  "posts": [],
+  "reels": []
+ },
  "comments": {
   "pending": 0,
   "items": [],
@@ -413,32 +302,6 @@
   "total": 17
  },
  "days": [
-  {
-   "date": "2026-11-29",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-11-29T07:38:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-03T18:40:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-11-30",
    "total": 2,
@@ -619,6 +482,19 @@
      "cards": 2
     }
    ],
+   "reels": []
+  },
+  {
+   "date": "2026-12-07",
+   "total": 0,
+   "ok": 0,
+   "failed": 0,
+   "expired": 0,
+   "waiting": 0,
+   "scheduled": 0,
+   "needCards": 0,
+   "cardsReady": 0,
+   "times": [],
    "reels": []
   }
  ],
