@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T22:42:53+09:00",
+ "updated": "2026-12-06T01:30:05+09:00",
  "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-05",
-   "at": "2026-12-05T14:30:00+09:00",
-   "slot": "14:30",
-   "kind": "new",
-   "title": "기말고사 PDF 다시 읽지 마세요, AI한테 예상 문제 내 달라고 하는 법 📚",
-   "status": "scheduled",
-   "videoId": "EJ66Pd4DkgU",
-   "note": null
-  }
- ]
+ "items": []
 }
