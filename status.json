@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:43:09.023Z",
+ "updated": "2026-12-05T09:42:53.672Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -334,8 +334,8 @@
    "ok": 1,
    "failed": 0,
    "expired": 0,
-   "waiting": 0,
-   "scheduled": 1,
+   "waiting": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -348,7 +348,7 @@
     {
      "at": "2026-12-05T18:40:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "waiting",
      "cards": 2
     }
    ],
@@ -509,15 +509,6 @@
    "at": "2026-11-29T01:40:38+0000"
   },
   {
-   "hook": "AI가 쓴 글, 내 말투가 아니라서 매번 고치시나요?",
-   "views": 456,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 1,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPG2OjJHC",
-   "at": "2026-11-28T02:58:42+0000"
-  },
-  {
    "hook": "긴 문서 읽다가 중요한 걸 놓치신 적 있나요?",
    "views": 412,
    "likes": 0,
@@ -527,15 +518,6 @@
    "at": "2026-12-02T22:44:09+0000"
   },
   {
-   "hook": "부탁을 거절하는 메일, 쓰다 지우다 15분 쓰셨나요?",
-   "views": 87,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPC2sjPlL",
-   "at": "2026-11-28T02:57:59+0000"
-  },
-  {
    "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요?",
    "views": 66,
    "likes": 0,
@@ -543,6 +525,24 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
    "at": "2026-12-01T23:57:07+0000"
+  },
+  {
+   "hook": "엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요?",
+   "views": 47,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgWJ_KXEZSb",
+   "at": "2026-11-30T00:50:10+0000"
+  },
+  {
+   "hook": "AI 대화가 길어지니 자꾸 엉뚱한 답을 하나요?",
+   "views": 45,
+   "likes": 1,
+   "replies": 3,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgZDzGZDg02",
+   "at": "2026-12-01T03:53:49+0000"
   }
  ]
 }
