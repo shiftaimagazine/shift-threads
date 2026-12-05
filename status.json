@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:47:56.266Z",
+ "updated": "2026-12-05T02:43:09.023Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -223,7 +223,7 @@
     "format": "howto",
     "type": "carousel",
     "hook": "ChatGPT에 민감한 걸 물어볼 때, 기록이 남을까 신경 쓰이셨나요? '임시 채팅'으로 시작하면",
-    "status": "scheduled",
+    "status": "waiting",
     "link": null,
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-05-1139-howto/01.png",
@@ -464,8 +464,8 @@
    "ok": 0,
    "failed": 0,
    "expired": 0,
-   "waiting": 1,
-   "scheduled": 1,
+   "waiting": 2,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -478,7 +478,7 @@
     {
      "at": "2026-12-05T11:39:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "waiting",
      "cards": 2
     }
    ],
