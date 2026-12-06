@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T19:31:34.388Z",
+ "updated": "2026-12-06T22:43:05.803Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -169,7 +169,7 @@
     "format": "howto",
     "type": "carousel",
     "hook": "부탁을 거절해야 하는데 문장이 안 나올 때, 이 프롬프트를 붙여 보세요.",
-    "status": "scheduled",
+    "status": "waiting",
     "link": null,
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-07-0738-howto/01.png",
@@ -449,15 +449,15 @@
    "ok": 0,
    "failed": 0,
    "expired": 0,
-   "waiting": 0,
-   "scheduled": 2,
+   "waiting": 1,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-07T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "waiting",
      "cards": 2
     },
     {
