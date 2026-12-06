@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T19:30:55.932Z",
- "kstDate": "2026-12-06",
+ "updated": "2026-12-06T19:30:11.028Z",
+ "kstDate": "2026-12-07",
  "windowHours": 48,
  "note": "글쓰기 작업용 뉴스 후보. 쓰기로 한 소식은 반드시 link 원문을 열어 숫자·날짜를 확인할 것. summary 는 피드 요약이라 사실 확인 근거로 쓰지 않음.",
  "items": [
@@ -15,54 +15,144 @@
    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
   },
   {
-   "source": "Google Research",
-   "kind": "official",
+   "source": "더버지 AI",
+   "kind": "media",
    "lang": "en",
-   "official": true,
-   "title": "Commitment tuning: Training reasoning models without annotated rationales",
-   "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
-   "published": "2026-12-04T16:05:12.000Z",
-   "summary": "General Science"
+   "official": false,
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "published": "2026-12-06T19:11:59.000Z",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, ess"
   },
   {
-   "source": "OpenAI",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "Expanding AI access for California’s public servants",
-   "link": "https://openai.com/index/expanding-ai-access-california-government",
-   "published": "2026-12-04T16:00:00.000Z",
-   "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+   "source": "긱뉴스",
+   "kind": "community",
+   "lang": "ko",
+   "official": false,
+   "title": "OpenAI CFO, “광고 매출 연환산 30억 달러”는 단 하루 실적을 연간으로 환산한 수치라고 밝혀",
+   "link": "https://news.hada.io/topic?id=38480&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "published": "2026-12-06T18:34:57.000Z",
+   "summary": "게시물에 따르면 OpenAI CFO 가 광고 매출 연환산 30억 달러를 단 하루 실적 으로 계산했다고 밝힘 연환산 30억 달러 는 실제 연간 매출이 아니라 하루 실적을 연간으로 환산한 값임 기준이 된 날은 사이버 먼데이(Cyber Monday) 였음 이 수치는 WSJ에 전달됐던 수치 임 제공된 본문에는 CFO의 직접 인용문 이나 별도 근거 링크, 구체적인 환산 계산식은 없음 광고 매출 연환산 수치의 기준 게시물에 따르면 OpenAI CFO 가 WSJ에 전달한 광고 매출 연환산 30억 달러 수치가 단 하루 실적을 기준으로 계산됐다고 밝힘 그 하루는 사이버 먼데이 였 …"
   },
   {
-   "source": "Hugging Face",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "Ash: a leading Physical AI model built for the edge",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-   "published": "2026-12-04T15:30:06.000Z",
-   "summary": ""
+   "source": "AI타임스",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218150",
+   "published": "2026-12-06T17:30:09.000Z",
+   "summary": "알리바바가 자체 AI 모델 '큐원(Qwen)'을 기반으로 개발한 과학 연구 시스템 '버뮤다스코프(BermudaScope)'를 전 세계 연구자들에게 개방했다. 최근 오픈AI와 앤트로픽이 잇달아 수학 난제 해결 성과를 공개하는 가운데, 알리바바도 20년 된 수학적 추측에 반례를 제시하는 등 AI의 연구 능력을 과시했다.4일 중국 관영 신화통신과 사우스차이나모닝포스트(SCMP) 등에 따르면, 버뮤다스코프는 장시간 자율적으로 연구를 수행하면서도 연구자가 AI의 추론 과정과 중간 결과를 확인하고 연구 방향을 조정할 수 있도록 설계됐다.저우징"
   },
   {
-   "source": "OpenAI",
-   "kind": "official",
+   "source": "테크크런치 AI",
+   "kind": "media",
    "lang": "en",
-   "official": true,
-   "title": "Sierra completes 3 months of work in 2 days with Codex",
-   "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-   "published": "2026-12-04T00:00:00.000Z",
-   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+   "official": false,
+   "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+   "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+   "published": "2026-12-06T16:32:36.000Z",
+   "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
   },
   {
-   "source": "Hugging Face",
-   "kind": "official",
+   "source": "더버지 AI",
+   "kind": "media",
    "lang": "en",
-   "official": true,
-   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-   "link": "https://huggingface.co/blog/qwen4",
-   "published": "2026-12-04T00:00:00.000Z",
-   "summary": ""
+   "official": false,
+   "title": "YouTube is demonetizing AI music",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "published": "2026-12-06T16:21:15.000Z",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' vo"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "중기중앙회, AX선도모델 구축사업 도입기업 모집…삼성전자·LG CNS·메가존 참여",
+   "link": "https://www.etnews.com/20261206000115",
+   "published": "2026-12-06T13:04:53.000Z",
+   "summary": "중소기업중앙회가 삼성전자, LG CNS, 메가존과 함께 '2027년 상생형 AX선도모델 구축사업'에 참여할 도입기업을 내년 6월까지 모집한다고 밝혔다. 접수는 12월 7일부터 내년 1월 6일까지다. 대기업이 가진 인공지능(AI) 기술과 제조혁신 역량을 중소기업 현장에 이식하는 이번 사업은 기업별 생산환경과 공정 특성에 맞는 AI 활용체계를 구축하고, 데이터 기반의 생산 운영과 공정 관리 체계를 마련하는 데 중점을 둔다. 내년에는 삼성전자 35개"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "경기테크노파크, 경기남부 스마트공장 모집…기업별로 최대 6억원 지원",
+   "link": "https://www.etnews.com/20261206000111",
+   "published": "2026-12-06T12:34:38.000Z",
+   "summary": "경기테크노파크가 경기남부 제조기업의 스마트공장 구축에 최대 6억원을 지원한다. 경기테크노파크(원장 정진수)는 경기남부 21개 시·군 중소·중견 제조기업을 대상으로 '2027년 스마트공장 구축지원사업' 참여기업을 모집한다고 6일 밝혔다. 신청 기간은 오는 7일부터 내년 1월6일 오후까지다. 이 사업은 제조 현장에 디지털 기술과 인공지능(AI)을 도입하도록 지원하는 중소벤처기업부 사업이다. 경기TP는 지역성장 분야 중 지역전략산업 주관기관을 맡아"
+  },
+  {
+   "source": "와이어드 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "published": "2026-12-06T12:00:00.000Z",
+   "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners."
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "이성원 경기도의원, 바이오·AI 예산 삭감에 중장기 투자 확대 촉구",
+   "link": "https://www.etnews.com/20261206000107",
+   "published": "2026-12-06T10:43:30.000Z",
+   "summary": "바이오 교육 대기 수요가 약 2700명인데도 관련 예산이 절반 수준으로 편성됐다는 지적이 나왔다. 경기도의회 기획재정위원회 이성원 의원(더불어민주당, 시흥5)은 지난 3일 예산결산특별위원회의 추경·내년도 본예산안 심사에서 바이오·인공지능(AI) 분야의 중장기 투자 확대를 촉구했다고 6일 밝혔다. 이 의원은 글로벌 바이오 인재양성 관련 사업의 교육 대기 수요가 약 2700명으로 제시됐는데도 예산이 절반 수준으로 줄었다며 전문인력 양성에 차질이 생"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "GIST 한국문화기술연구소, '제2회 AI&CT 융합 연구의 현재와 미래' 포럼 개최",
+   "link": "https://www.etnews.com/20261206000104",
+   "published": "2026-12-06T10:35:40.000Z",
+   "summary": "광주과학기술원(GIST·지스트, 총장 임기철)은 한국문화기술연구소(소장 윤정원)가 2일 서울 강남구 과학기술컨벤션센터에서 '제2회 인공지능(AI)&문화기술(CT) 융합 연구의 현재와 미래' 포럼을 개최했다. 문화체육관광부가 후원한 이번 포럼에는 정·산·학·연 관계자 약 100명이 참석했다. 정준호 국회의원(전남광주 북구갑·문화체육관광위원회)의 환영사와 임기철 GIST 총장의 축사를 시작으로 산·학·연 전문가 11명이 3개 세션에 걸쳐 발표하고"
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+   "published": "2026-12-05T22:46:47.000Z",
+   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival"
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+   "link": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+   "published": "2026-12-05T21:20:56.000Z",
+   "summary": "Article URL: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/ Comments URL: https://news.ycombinator.com/item?id=50777949 Points: 196 # Comments: 86"
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "published": "2026-12-05T20:22:40.000Z",
+   "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies."
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "published": "2026-12-05T19:49:32.000Z",
+   "summary": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and a"
   },
   {
    "source": "테크크런치 AI",
@@ -73,26 +163,6 @@
    "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
    "published": "2026-12-05T18:51:03.000Z",
    "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music."
-  },
-  {
-   "source": "AI타임스",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "구글, 미 정부 암호 보안 경고 후 인증서 교체…내년 3월부터 접속 경고",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=218143",
-   "published": "2026-12-05T18:36:44.000Z",
-   "summary": "미국 정부가 AI 연구에 따른 기존 암호 체계의 보안 위험을 경고하자, 구글과 모질라가 디지털 인증서에 쓰이는 일부 암호 기술의 교체에 나섰다. 크롬은 내년 3월15일부터 특정 인증서를 사용하는 사이트에 보안 경고를 표시할 계획으로, 웹사이트 운영자들은 인증서 점검과 교체를 준비해야 한다.구글은 3일(현지시간) 공식 블로그를 통해 2027년 3월15일부터 ‘P-256’ 기반 전자서명 키를 사용하는 인증기관(CA)에 대한 신뢰를 중단할 계획이라고 밝혔다.해당 인증기관을 거쳐 검증되는 인증서를 사용하는 사이트에 접속하면 크롬에 전체 화"
-  },
-  {
-   "source": "긱뉴스",
-   "kind": "community",
-   "lang": "ko",
-   "official": false,
-   "title": "Show GN: thrift-mode – Claude Code 서브에이전트 잔일을 Haiku·Sonnet에 자동으로 넘기는 플러그인",
-   "link": "https://news.hada.io/topic?id=38428&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "published": "2026-12-05T17:41:20.000Z",
-   "summary": "Claude Code로 혼자 회사를 굴리고 있습니다. 세션 하나가 계획·검토를 맡고, 나머지 세션이 만들고 보고하는 식입니다. 이렇게 쓰다 보니 한도가 빨리 닳았고, 들여다보니 파일 찾기·목록 세기 같은 잔일까지 가장 비싼 모델이 하고 있었습니다. thrift-mode는 서브에이전트 호출을 보고 이렇게 나눕니다. 찾기·목록·세기 → Haiku(읽기 전용) 이동·이름 바꾸기·집계·서식 → Sonnet 판단·설계·검토·구현·글쓰기 → 지금 모델 그대로 판단 낱말이 하나라도 있으면 비싼 쪽에 둡니다. 틀려도 품질 쪽으로 틀리게 했습니다. 모델을 직접 …"
   },
   {
    "source": "테크크런치 AI",
@@ -115,6 +185,16 @@
    "summary": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]"
   },
   {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+   "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+   "published": "2026-12-05T14:23:49.000Z",
+   "summary": "Article URL: https://journals.sagepub.com/doi/10.1177/10949968261487442 Comments URL: https://news.ycombinator.com/item?id=50773867 Points: 148 # Comments: 59"
+  },
+  {
    "source": "와이어드 AI",
    "kind": "media",
    "lang": "en",
@@ -123,36 +203,6 @@
    "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
    "published": "2026-12-05T13:00:00.000Z",
    "summary": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not)."
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
-   "link": "https://www.etnews.com/20261205000119",
-   "published": "2026-12-05T10:48:35.000Z",
-   "summary": "세계 최대 파운드리(반도체 위탁생산) 업체인 대만 TSMC의 주가가 올해 약 50% 상승했지만 외국인 투자자들의 보유 비중은 20년 만에 최저 수준으로 떨어졌다. 인공지능(AI) 반도체 수요 확대에 힘입어 실적 전망은 개선되고 있지만, 미국의 대중국 수출 규제와 글로벌 AI 투자 열기 둔화가 외국인 자금의 추가 유입을 제약하고 있다는 분석이다. 4일(현지시간) 블룸버그통신에 따르면 TSMC의 외국인 보유 지분율은 68%로 집계됐다. 2005년"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가",
-   "link": "https://www.etnews.com/20261205000110",
-   "published": "2026-12-05T09:23:18.000Z",
-   "summary": "국내 개인투자자들이 최근 주가가 급락한 엔비디아 주식을 1조원 넘게 사들였다. 젠슨 황 최고경영자(CEO)를 둘러싼 정치적 논란과 인공지능(AI) 반도체의 중국 우회 수출 의혹으로 주가가 고점 대비 30% 넘게 하락하자 이를 저가 매수 기회로 판단한 것으로 풀이된다. 다만 미국 의회의 추가 조사 가능성이 남아 있어 단기적인 주가 변동성은 이어질 전망이다. 증권가에서는 규제 리스크와 별개로 엔비디아의 수익성과 성장성이 견조하고 주가 밸류에이션도"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122번",
-   "link": "https://www.etnews.com/20261205000109",
-   "published": "2026-12-05T09:06:56.000Z",
-   "summary": "젠슨 황 엔비디아 최고경영자(CEO)가 미국 의회 비공개 청문회에서 '기억나지 않는다'와 '모른다'는 취지의 답변을 260차례 반복한 것으로 나타났다. AI 반도체의 중국 유출 가능성을 둘러싼 의혹이 집중적으로 제기된 가운데 미 의회가 엔비디아에 대한 수출통제 강화를 예고하면서 회사의 대중국 사업을 둘러싼 불확실성이 커지고 있다. 4일(현지시간) 미국 하원 외교위원회와 미중전략경쟁특별위원회(중국특위)가 공개한 253쪽 분량의 청문회 속기록에 따"
   },
   {
    "source": "테크크런치 AI",
@@ -213,286 +263,6 @@
    "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
    "published": "2026-12-04T19:48:39.000Z",
    "summary": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-   "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-   "published": "2026-12-04T18:52:15.000Z",
-   "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-   "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-   "published": "2026-12-04T18:45:03.000Z",
-   "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New "
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "link": "https://an.dywa.ng/ecc.html",
-   "published": "2026-12-04T16:00:11.000Z",
-   "summary": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 971 # Comments: 655"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "DoorDash systems were hacked using ‘automated AI tools’",
-   "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-   "published": "2026-12-04T13:57:34.000Z",
-   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly conta"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-   "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-   "published": "2026-12-04T13:35:38.000Z",
-   "summary": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 610 # Comments: 346"
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "The biggest obstacle to runaway AI is paying for compute",
-   "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-   "published": "2026-12-04T13:00:00.000Z",
-   "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-   "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-   "published": "2026-12-04T12:00:00.000Z",
-   "summary": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]"
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "AI Kids Toys Are Close to Extinction This Christmas",
-   "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-   "published": "2026-12-04T11:00:00.000Z",
-   "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left."
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-   "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-   "published": "2026-12-04T10:30:00.000Z",
-   "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans."
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "정원엔시스, 김태권 대표 선임…AI·로봇 사업 강화",
-   "link": "https://byline.network/2026/12/zungwon-2/",
-   "published": "2026-12-04T09:09:39.000Z",
-   "summary": "정원엔시스가 김태권 이사회 의장을 대표이사로 선임했다고 4일 밝혔다. 정원엔시스는 김 대표 취임을 계기로 인공지능(AI)과 로봇 중심의 성장 전략을 강화할 방침이다. 이에 따라 정원엔시스는 각자 대표 체제로 운영된다. 김 대표는 AI 인프라·솔루션, 피지컬 AI 등 신규 사업과 전사 전략기획을 총괄한다. 한덕희 대표는 서버·스토리지 등 IT 인프라와 시스템 통합(SI), 유지보수 사업을 맡아 안정적인 실적 성장에 주력한다."
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "AI 비용이 몇 배로 늘었는데…CJ대한통운 “AI 더 쓰겠다”",
-   "link": "https://byline.network/2026/12/03_cjlogistics-2/",
-   "published": "2026-12-04T09:00:01.000Z",
-   "summary": "물류기업의 수익성을 개선하는 방법은 크게 두 가지입니다. 물류 서비스를 제공하고 받는 돈을 늘리거나, 서비스를 제공하는 데 드는 비용을 줄이는 것이지요. 그런데 인건비와 유류비는 계속 오르는 반면 이를 서비스 가격에 반영하기는 쉽지 않습니다. CJ대한통운의 주요 사업 중 하나인 택배도 마찬가지입니다. 이런 상황에서 CJ대한통운의 AI 비용은 계획보다 크게 불어났습니다. 내년에도 올해와 같거나 더 많은 돈을 쓸 것으로 보고 있는데요. 그래도 구 담당은 비용보다 효과가 더 크다고 판단합니다. 업무에 필요한 IT 시스템을 빠르게 개발해 쓸 수 있게 됐고, 사무·지원 업무에"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Intellectual Debt After Generative AI",
-   "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "published": "2026-12-04T07:24:44.000Z",
-   "summary": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 666 # Comments: 448"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "AI스페라, AI 기반 취약점 분석 솔루션 ‘크리미널 IP SBOM’ 개발 추진",
-   "link": "https://byline.network/2026/12/4-508/",
-   "published": "2026-12-04T03:18:37.000Z",
-   "summary": "AI스페라(대표 강병탁)가 인공지능(AI)을 활용해 소프트웨어 취약점이 실제 서비스에 미치는 영향을 분석하고 보안 패치 우선순위를 정하는 솔루션을 개발하고 있다. AI스페라(대표 강병탁)는 지난 3일 서울 종로구 KT 광화문빌딩에서 열린 ‘AI 데이터센터(AIDC) 사이버회복력 강화 기술 워크숍’에서 ‘크리미널 IP SBOM(Criminal IP SBOM)’의 개발 방향을 발표했다고 4일 밝혔다."
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "AI 시대, AWS 파트너의 변신",
-   "link": "https://byline.network/2026/12/3-498/",
-   "published": "2026-12-04T02:11:21.000Z",
-   "summary": "AI는 기업의 IT 시스템 구축과 운영 방식을 바꾼다. 이에 IT 서비스 산업의 사업 모델도 근본적인 변화를 맞고 있다. 투입 인력과 시간에 비례해 매출을 창출하던 사업 구조는 결과물과 비즈니스 성과에 기반한 형태로 이동하고 있다. IT 서비스 기업이 축적한 산업별 전문성과 업무 지식은 재사용 가능한 AI 에이전트와 소프트웨어 지식재산(IP)으로 발전하고 있다."
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "I quit big tech to build with AI",
-   "link": "https://drawsolve.com/blog/building-with-ai",
-   "published": "2026-12-04T00:55:48.000Z",
-   "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles "
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-   "published": "2026-12-04T00:35:52.000Z",
-   "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-   "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-   "published": "2026-12-04T00:14:12.000Z",
-   "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Silicon Valley, is this your king?",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
-   "published": "2026-12-03T23:15:00.000Z",
-   "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "“AI 에이전트 고객 서비스의 목표는 응대 아닌 신뢰”",
-   "link": "https://byline.network/2026/12/3-497/",
-   "published": "2026-12-03T23:12:14.000Z",
-   "summary": "“고객 서비스 업계는 오랫동안 고객을 상담원에게 연결하고, 가능한 한 빨리 통화를 끝내거나 다른 곳으로 돌리는 데 집중했다. 이는 좋은 고객 서비스를 제공하는 방법도, 기업에 도움이 되는 방법도 아니다. 고객서비스는 이제 AI를 활용해 더 나은 고객 경험을 훨씬 더 낮은 비용으로 제공할 수 있게 됐다.” -파스칼 드마이오 AWS 아마존 커넥트 커스터머 부사장 겸 총괄"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "AI에 맞춰 클라우드의 모든 것을 재설계하는 AWS",
-   "link": "https://byline.network/2026/12/3-496/",
-   "published": "2026-12-03T23:11:31.000Z",
-   "summary": "AWS는 AI 에이전트 시대에 맞춰 클라우드 인프라 전반을 재설계하고 있다. 데이터센터 건설에 소프트웨어 엔지니어링 방법론을 적용해 인프라 공급 속도를 높였다. 자체 AI 반도체와 AI 모델의 공동 설계로 연산 성능과 비용 효율을 개선했다. 데이터센터 네트워크와 스토리지의 기본 아키텍처도 바꿨다. AI 에이전트의 행동을 통제하고 소프트웨어 공급망을 보호하는 보안 기술도 강화했다."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Rumors of the encryption AI apocalypse keep coming",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-   "published": "2026-12-03T22:59:14.000Z",
-   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech com"
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-   "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-   "published": "2026-12-03T22:22:38.000Z",
-   "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Jensen Huang’s Story Keeps Changing",
-   "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-   "published": "2026-12-03T22:13:08.000Z",
-   "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive."
-  },
-  {
-   "source": "아스테크니카 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-   "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-   "published": "2026-12-03T21:38:30.000Z",
-   "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Redmond WA Police secretly implemented AI mass surveillance",
-   "link": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-   "published": "2026-12-03T20:58:47.000Z",
-   "summary": "Article URL: https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/ Comments URL: https://news.ycombinator.com/item?id=50752383 Points: 263 # Comments: 242"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "published": "2026-12-03T20:22:46.000Z",
-   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights"
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "The most important indicator in AI hasn’t turned red yet",
-   "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-   "published": "2026-12-03T19:59:55.000Z",
-   "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-   "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-   "published": "2026-12-03T19:52:11.000Z",
-   "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
   }
  ]
 }
