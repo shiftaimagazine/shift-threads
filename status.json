@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:25:54.271Z",
+ "updated": "2026-12-06T12:29:53.230Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -320,7 +320,7 @@
     "at": "2026-12-07T11:39:00+09:00",
     "format": "howto",
     "type": "carousel",
-    "hook": "AI가 자료에 없는 말을 지어낼까 걱정되셨나요? NotebookLM은 내가 올린 자료를 바탕으로 답해요.",
+    "hook": "AI가 자료에 없는 말을 지어낼까 걱정되셨나요? Gemini Notebook(옛 NotebookLM)은",
     "status": "scheduled",
     "link": null,
     "cards": [
@@ -331,19 +331,20 @@
     "likes": null,
     "replies": null,
     "sources": [
-     "https://support.google.com/notebooklm/answer/16213268"
+     "https://support.google.com/notebooklm/answer/16213268",
+     "https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/"
     ],
     "topic": "AI Threads",
     "parts": [
-     "AI가 자료에 없는 말을 지어낼까 걱정되셨나요?\n\nNotebookLM은 내가 올린 자료를 바탕으로 답해요.\n무료로 쓸 수 있고, 노트북 하나에\n소스를 50개까지 넣을 수 있어요.\n\n보고서·매뉴얼 묶음에 먼저 써 보세요.",
-     "출처: Google NotebookLM 도움말 https://support.google.com/notebooklm/answer/16213268 (2026.12 기준, 요금제에 따라 한도가 달라요)"
+     "AI가 자료에 없는 말을 지어낼까 걱정되셨나요?\n\nGemini Notebook(옛 NotebookLM)은\n내가 올린 자료를 바탕으로 답해요.\n무료로 쓸 수 있고, 노트북 하나에\n소스를 50개까지 넣을 수 있어요.\n\n보고서·매뉴얼 묶음에 먼저 써 보세요.",
+     "출처: Google 공식 블로그 https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/\n한도: https://support.google.com/notebooklm/answer/16213268 (2026.12 기준, 요금제에 따라 달라요)"
     ],
     "slides": [
      {
       "kind": "cover",
       "tag": "Free Tool",
       "title": "내 자료만 보고\n==답하는== AI",
-      "sub": "Google NotebookLM 무료로 쓰기"
+      "sub": "Gemini Notebook(옛 NotebookLM) 무료"
      },
      {
       "kind": "list",
