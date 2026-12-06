@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T10:18:18+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-06T18:31:35+09:00",
+ "message": "12-06T18:31 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -28,6 +28,15 @@
    "at": "2026-12-05T18:00:00+09:00",
    "status": "scheduled",
    "videoId": "Sbx4XbJfpA4",
+   "playlist": "게임 가계부",
+   "note": null
+  },
+  {
+   "key": "2026-12-07/1800",
+   "title": "마크 철 골렘 한 마리, 고철로 팔면 약 1,134만 원이에요 🪨",
+   "at": "2026-12-07T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "KvBdGe48Dlo",
    "playlist": "게임 가계부",
    "note": null
   }
