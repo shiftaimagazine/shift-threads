@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T12:24:30+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2026-12-06T18:23:15+09:00",
+ "message": "12-06T18:23 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -8,5 +8,16 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": []
+ "items": [
+  {
+   "date": "2026-12-06",
+   "at": "2026-12-06T20:00:00+09:00",
+   "slot": "20:00",
+   "kind": "new",
+   "title": "연말 자기평가서, 업무 메모 붙여 넣고 AI로 성과 3개 뽑는 법 📝",
+   "status": "scheduled",
+   "videoId": "EVFp50StYMY",
+   "note": null
+  }
+ ]
 }
