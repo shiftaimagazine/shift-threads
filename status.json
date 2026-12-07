@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:52:22.012Z",
+ "updated": "2026-12-07T22:43:46.553Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 87,
  "followersHistory": [
@@ -173,8 +173,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요? 사진을 한꺼번에 올리고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/Dgqh36vD_vS",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-08-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-08-0738-howto/02.png"
@@ -427,18 +427,18 @@
   {
    "date": "2026-12-08",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-08T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
