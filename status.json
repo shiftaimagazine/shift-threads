@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:12:36.955Z",
+ "updated": "2026-12-07T02:43:05.299Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -205,7 +205,7 @@
     "format": "howto",
     "type": "carousel",
     "hook": "AI가 자료에 없는 말을 지어낼까 걱정되셨나요? Gemini Notebook(옛 NotebookLM)은",
-    "status": "scheduled",
+    "status": "waiting",
     "link": null,
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-07-1139-howto/01.png",
@@ -449,8 +449,8 @@
    "ok": 0,
    "failed": 0,
    "expired": 0,
-   "waiting": 1,
-   "scheduled": 1,
+   "waiting": 2,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -463,7 +463,7 @@
     {
      "at": "2026-12-07T11:39:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "waiting",
      "cards": 2
     }
    ],
@@ -503,15 +503,6 @@
    "at": "2026-12-01T23:57:07+0000"
   },
   {
-   "hook": "엑셀에 #REF! #N/A, 뜬 걸 보고 한참 멈추셨나요?",
-   "views": 47,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgWJ_KXEZSb",
-   "at": "2026-11-30T00:50:10+0000"
-  },
-  {
    "hook": "AI 대화가 길어지니 자꾸 엉뚱한 답을 하나요?",
    "views": 45,
    "likes": 1,
@@ -528,6 +519,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgcQpajGzm4",
    "at": "2026-12-02T09:43:48+0000"
+  },
+  {
+   "hook": "AI가 준 숫자, 그대로 보고서에 쓰셨나요?",
+   "views": 32,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgbgkvdHN2T",
+   "at": "2026-12-02T02:43:44+0000"
   }
  ]
 }
