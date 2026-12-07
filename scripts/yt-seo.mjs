@@ -28,10 +28,12 @@ export const CHANNELS = {
     baseTags: ['SHIFT AI', '시프트 AI', 'AI 활용', '무료 AI'],
     // 시리즈 재생목록 (없으면 만듦 — 공개). 위에서부터 먼저 맞는 것 하나
     series: [
-      { name: '대학생·취준생 AI 활용', desc: '시험·과제·이력서·면접 준비에 AI를 바로 쓰는 법. SHIFT AI 매거진 shiftaimagazine.com', re: /(대학생|기말|중간고사|시험|과제|이력서|자소서|자기소개서|취준|면접)/ },
-      { name: '공짜 AI 자료·무료 대안', desc: '돈 내던 도구 대신 쓰는 무료 도구, 상업용으로 써도 되는 무료 자료 모음. SHIFT AI 매거진 shiftaimagazine.com', re: /(공짜|무료|대신 쓰는|대안|구독료|0원|free)/i },
-      { name: '직장인 AI 업무 꿀팁', desc: '엑셀·보고서·회의·메일·평가처럼 매주 하는 일을 AI로 빨리 끝내는 법. SHIFT AI 매거진 shiftaimagazine.com', re: /(직장인|엑셀|보고서|회의|메일|자기평가|평가서|업무|슬라이드|프롬프트|문서|PDF)/ },
+      { name: '대학생·취준생 AI 활용', desc: '시험·과제·이력서·면접 준비에 AI를 바로 쓰는 법. SHIFT AI 매거진 shiftaimagazine.com', re: /(대학생|기말|중간고사|시험공부|과제|이력서|자소서|자기소개서|취준|면접|대외활동|공부법)/ },
+      { name: '공짜 AI 자료·무료 대안', desc: '돈 내던 도구 대신 쓰는 무료 도구, 상업용으로 써도 되는 무료 자료 모음. SHIFT AI 매거진 shiftaimagazine.com', re: /(공짜|무료|대신 쓰는|대안|구독료|돈 내|0원|오픈소스)/ },
+      { name: '직장인 AI 업무 꿀팁', desc: '엑셀·보고서·회의·메일·평가처럼 매주 하는 일을 AI로 빨리 끝내는 법. SHIFT AI 매거진 shiftaimagazine.com', re: /(직장인|엑셀|보고서|회의|메일|자기평가|평가서|업무|슬라이드|프롬프트|PDF|문서|개인정보|고객)/ },
     ],
+    seriesTitleOnly: true,   // SHIFT AI 는 제목으로만 고름 (설명 본문의 '시험'·'무료' 같은 말에 뉴스 편이 걸려서)
+    seriesSkip: /(해킹|딥페이크|발언|예고|사장의|유출|엔딩|점 차|점수|출시|사라져요)/,   // 뉴스 편은 시리즈 없음
     createSeries: BOOST,
   },
   play: {
@@ -242,7 +244,8 @@ export function seriesFor(channel, title, text = '') {
   const C = CHANNELS[channel] || {};
   // 우리가 붙인 줄(구독 한 줄·시리즈 링크·끝 줄·해시태그)은 빼고 봄 — 안 그러면 '직장인·대학생'·'무료 자료' 같은 말에 걸림
   const body = String(text || '').split('\n').filter(l => { const t = l.trim(); return t && !(C.strip || []).some(re => re.test(t)) && !/^#/.test(t); }).join('\n');
-  for (const src of [title, body]) for (const p of (C.series || [])) if (p.re && p.re.test(String(src || ''))) return p;
+  if (C.seriesSkip && C.seriesSkip.test(String(title || ''))) return null;
+  for (const src of C.seriesTitleOnly ? [title] : [title, body]) for (const p of (C.series || [])) if (p.re && p.re.test(String(src || ''))) return p;
   return null;
 }
 // call(path, opt) = 그 채널 키로 부르는 유튜브 API 함수(경로는 'playlists?...' 처럼 v3 뒤부터)
