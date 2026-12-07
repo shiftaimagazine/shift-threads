@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T10:30:23+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-07T19:35:20+09:00",
+ "message": "12-07T19:35 PLAY 쇼츠 2편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -14,21 +14,12 @@
    "note": null
   },
   {
-   "key": "2026-12-05/1800",
-   "title": "GTA6가 첫날 번 돈이면, 서울 아파트 약 3,700채 삽니다 🏙️",
-   "at": "2026-12-05T18:00:00+09:00",
+   "key": "2026-12-05/1800+2",
+   "title": "포켓몬 이로치 두 번 연속 만날 확률, 로또 1등보다 약 2배 어려워요 ✨",
+   "at": "2026-12-08T12:00:00+09:00",
    "status": "scheduled",
-   "videoId": "Sbx4XbJfpA4",
-   "playlist": "게임 가계부",
-   "note": null
-  },
-  {
-   "key": "2026-12-05/1800",
-   "title": "GTA6가 첫날 번 돈이면, 서울 아파트 약 3,700채 삽니다 🏙️",
-   "at": "2026-12-05T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "Sbx4XbJfpA4",
-   "playlist": "게임 가계부",
+   "videoId": "Y43s5hF4eAQ",
+   "playlist": null,
    "note": null
   },
   {
@@ -38,6 +29,15 @@
    "status": "scheduled",
    "videoId": "KvBdGe48Dlo",
    "playlist": "게임 가계부",
+   "note": null
+  },
+  {
+   "key": "2026-12-07/1800+2",
+   "title": "포켓몬 코스모움, 손바닥만 한데 같은 크기 금보다 약 99배 무거워요 🌌",
+   "at": "2026-12-09T12:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "eTNPpUt9EzY",
+   "playlist": "게임 물리 검증",
    "note": null
   }
  ]
