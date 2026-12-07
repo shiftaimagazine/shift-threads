@@ -13,20 +13,42 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
+// 2026-12-07 구독 늘리기 스위치: youtube/sub-boost.json {"on":true} 이거나 실행 환경 SUB_BOOST=1 일 때만 새 줄(구독 한 줄·시리즈 링크)과 새 재생목록을 씀.
+//   꺼져 있으면 예전 끝 줄 그대로. 사용자 확인 전에 공개 문구가 바뀌지 않게 하려고 둠.
+export const BOOST = /^(1|true|on)$/i.test(process.env.SUB_BOOST || '') || (() => { try { return !!JSON.parse(fs.readFileSync(path.join(ROOT, 'youtube', 'sub-boost.json'), 'utf8')).on; } catch { return false; } })();
 
 // 채널별 끝 줄·기본 태그 (업로드 두 프로그램과 이미 올린 편 고치기(youtube-meta.mjs)가 같이 씀)
 export const CHANNELS = {
   ai: {
     id: 'UCWzwTQoe0q2IdwZV6BuopVw', name: '시프트 AI', tokenEnv: 'YT_REFRESH_TOKEN', category: '28', brand: '#SHIFTAI',
-    footer: ['🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!', '🛠 무료 도구·튜토리얼 shiftaimagazine.com'],
-    strip: [/^🔔 .*구독해 두세요/, /^(📰 기사 전문|🛠 무료 도구·튜토리얼) shiftaimagazine\.com\s*$/],
+    // 2026-12-07 구독 늘리기: 구독할 이유를 설명 둘째 줄에(쇼츠 설명 창에서 제목 바로 아래 보임), 같은 시리즈 재생목록 링크를 끝에
+    subLine: BOOST ? '🔔 구독해 두면 직장인·대학생이 바로 쓰는 AI 활용법과 무료 자료를 계속 받아 봐요' : null,
+    footer: BOOST ? ['🛠 무료 도구·튜토리얼 shiftaimagazine.com'] : ['🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!', '🛠 무료 도구·튜토리얼 shiftaimagazine.com'],
+    strip: [/^🔔 /, /^(📰 기사 전문|🛠 무료 도구·튜토리얼) shiftaimagazine\.com\s*$/, /^▶ .*(이어서 보기|더 보기)/],
     baseTags: ['SHIFT AI', '시프트 AI', 'AI 활용', '무료 AI'],
+    // 시리즈 재생목록 (없으면 만듦 — 공개). 위에서부터 먼저 맞는 것 하나
+    series: [
+      { name: '대학생·취준생 AI 활용', desc: '시험·과제·이력서·면접 준비에 AI를 바로 쓰는 법. SHIFT AI 매거진 shiftaimagazine.com', re: /(대학생|기말|중간고사|시험|과제|이력서|자소서|자기소개서|취준|면접)/ },
+      { name: '공짜 AI 자료·무료 대안', desc: '돈 내던 도구 대신 쓰는 무료 도구, 상업용으로 써도 되는 무료 자료 모음. SHIFT AI 매거진 shiftaimagazine.com', re: /(공짜|무료|대신 쓰는|대안|구독료|0원|free)/i },
+      { name: '직장인 AI 업무 꿀팁', desc: '엑셀·보고서·회의·메일·평가처럼 매주 하는 일을 AI로 빨리 끝내는 법. SHIFT AI 매거진 shiftaimagazine.com', re: /(직장인|엑셀|보고서|회의|메일|자기평가|평가서|업무|슬라이드|프롬프트|문서|PDF)/ },
+    ],
+    createSeries: BOOST,
   },
   play: {
     id: 'UCjZ398yiclS8zPeJ-kbEWYg', name: '시프트 플레이', tokenEnv: 'YT_PLAY_REFRESH_TOKEN', category: '20', brand: '#SHIFTPLAY',
-    footer: ['🔔 게임 속 숫자를 현실로 계산하는 SHIFT PLAY — 매일 저녁 6시에 올라와요. 구독해 두면 다음 계산도 받아 봐요', '🕹 설치 없이 바로 한 판 play.shiftaimagazine.com', '📸 인스타그램 @shift_play_magazine'],
-    strip: [/^🔔 /, /SHIFT PLAY — 매일/, /^📸 인스타그램 @shift_play_magazine/, /^🕹 설치 없이 바로 한 판/],
+    // 2026-12-07: '매일 저녁 6시'는 지금 편성과 안 맞아 뺌. 구독할 이유는 둘째 줄로
+    subLine: BOOST ? '🔔 구독해 두면 게임 속 숫자를 진짜 현실로 계산한 다음 편을 바로 받아 봐요' : null,
+    footer: BOOST ? ['🕹 설치 없이 바로 한 판 play.shiftaimagazine.com', '📸 인스타그램 @shift_play_magazine'] : ['🔔 게임 속 숫자를 현실로 계산하는 SHIFT PLAY — 매일 저녁 6시에 올라와요. 구독해 두면 다음 계산도 받아 봐요', '🕹 설치 없이 바로 한 판 play.shiftaimagazine.com', '📸 인스타그램 @shift_play_magazine'],
+    strip: [/^🔔 /, /SHIFT PLAY — 매일/, /^📸 인스타그램 @shift_play_magazine/, /^🕹 설치 없이 바로 한 판/, /^▶ .*(이어서 보기|더 보기)/],
     baseTags: ['SHIFT PLAY', '시프트 플레이', '게임 계산'],
+    // 이미 있는 재생목록(이름 앞부분으로 찾음, 새로 만들지 않음) — youtube-play.mjs 의 PLAYLISTS 와 같은 규칙
+    series: [
+      { name: '게임 가계부', re: /(만 ?원|억|월급|알바|가격|요금|가스비|전기료|월세|집값|아파트|공사비|상금|대출|벨|원어치|\d원)/ },
+      { name: '게임 물리 검증', re: /(속도|km\/h|높이|힘|kW|볼트|충전|칼로리|kcal|하중|무게|톤|에너지|온도|℃|난방|MJ|낮잠|바닥)/ },
+      { name: '현실에 나타난다면', re: /(현실에 (오|나타)|나타나면|출근하면|에 앉으면|에 오면)/ },
+      { name: '희한한 신작', re: null },   // 12:00 신작 소개 — 올릴 때 youtube-play.mjs 가 넣음. 여기선 이미 들어 있는지만 봄
+    ],
+    createSeries: false,
   },
 };
 
@@ -147,7 +169,7 @@ export async function suggest(q) {
 // ── 전체 ──
 // channel: 'ai' | 'play'   title: 원래 제목   text: 캡션 또는 원래 설명(첫 줄·해시태그·끝 줄 포함 그대로)
 // footer: 유튜브용 끝 줄 배열   brand: '#SHIFTAI' 같은 채널 해시태그   baseTags: 채널 기본 태그
-export async function build({ channel, title, text, footer, brand, baseTags, strip, useSuggest = true }) {
+export async function build({ channel, title, text, footer, brand, baseTags, strip, useSuggest = true, seriesName = null, seriesUrl = null }) {
   const C = CHANNELS[channel] || {};
   footer ??= C.footer || []; brand ??= C.brand; baseTags ??= C.baseTags || []; strip ??= C.strip || [];
   const D = dict();
@@ -177,7 +199,8 @@ export async function build({ channel, title, text, footer, brand, baseTags, str
   const newTitle = buildTitle(title, primary, forTitle);
   const firstLine = noEmoji(newTitle);
   if (body.length && norm(body[0]) === norm(firstLine)) body.shift();
-  const desc = [firstLine, '', ...body.join('\n').replace(/\n{3,}/g, '\n\n').trim().split('\n')];
+  const desc = [firstLine, ...(C.subLine ? [C.subLine] : []), '', ...body.join('\n').replace(/\n{3,}/g, '\n\n').trim().split('\n')];
+  const seriesLine = BOOST && seriesUrl ? [`▶ ${seriesName || '같은 시리즈'} 이어서 보기: ${seriesUrl}`] : [];
   // 해시태그 (5개 이하, 넓은 말 빼고 구체적인 말부터)
   const drop = new Set(D.drop_hashtags.map(h => h.toLowerCase()));
   const hashtags = [];
@@ -189,7 +212,7 @@ export async function build({ channel, title, text, footer, brand, baseTags, str
   for (const h of capTags) { if (hashtags.length >= 4) break; if (!isBrand(h)) addH(h); }
   while (hashtags.length > 4) hashtags.pop();
   addH(brandTag);
-  const description = [...desc, '', ...footer, '', hashtags.join(' ')].join('\n').replace(/\n{3,}/g, '\n\n').replace(/[<>]/g, '').trim().slice(0, 4900);
+  const description = [...desc, '', ...seriesLine, ...footer, '', hashtags.join(' ')].join('\n').replace(/\n{3,}/g, '\n\n').replace(/[<>]/g, '').trim().slice(0, 4900);
   // 태그
   const tags = [];
   const addT = (t, force) => { t = noEmoji(String(t || '')).replace(/^#/, '').replace(/[<>,"]/g, '').trim(); if (t.length < 2 || t.length > 40 || (!force && (drop.has('#' + t.toLowerCase()) || isBrand(t)))) return; if (!tags.some(x => x.toLowerCase() === t.toLowerCase())) tags.push(t); };
@@ -211,4 +234,46 @@ export async function build({ channel, title, text, footer, brand, baseTags, str
   baseTags.forEach(t => addT(t, true));
   while (tags.join(',').length > 450) tags.pop();
   return { title: newTitle, description, tags, hashtags, keyword: primary ? primary.k : null, keywordFrom: primary?.src || null, suggested, titleChanged: newTitle !== clean(title).replace(/\s+/g, ' ').trim() };
+}
+
+// ── 2026-12-07 시리즈 재생목록 (구독 늘리기) ──
+// 제목·설명에서 그 편의 시리즈를 고름 (없으면 null)
+export function seriesFor(channel, title, text = '') {
+  const C = CHANNELS[channel] || {};
+  // 우리가 붙인 줄(구독 한 줄·시리즈 링크·끝 줄·해시태그)은 빼고 봄 — 안 그러면 '직장인·대학생'·'무료 자료' 같은 말에 걸림
+  const body = String(text || '').split('\n').filter(l => { const t = l.trim(); return t && !(C.strip || []).some(re => re.test(t)) && !/^#/.test(t); }).join('\n');
+  for (const src of [title, body]) for (const p of (C.series || [])) if (p.re && p.re.test(String(src || ''))) return p;
+  return null;
+}
+// call(path, opt) = 그 채널 키로 부르는 유튜브 API 함수(경로는 'playlists?...' 처럼 v3 뒤부터)
+export async function playlistIndex(call, channel) {
+  const C = CHANNELS[channel] || {};
+  const lists = (await call('playlists?part=snippet&mine=true&maxResults=50')).items || [];
+  const find = name => lists.find(p => String(p.snippet?.title || '').startsWith(name));
+  const memberCache = new Map();
+  return {
+    lists,
+    async id(series, { create = C.createSeries } = {}) {
+      if (!series) return null;
+      let p = find(series.name);
+      if (!p && create && series.desc) {
+        p = await call('playlists?part=snippet,status', { method: 'POST', body: JSON.stringify({ snippet: { title: series.name, description: series.desc, defaultLanguage: 'ko' }, status: { privacyStatus: 'public' } }) });
+        lists.push(p); console.log(`   재생목록 새로 만듦: ${series.name} (${p.id})`);
+      }
+      return p?.id || null;
+    },
+    url: id => id ? `https://www.youtube.com/playlist?list=${id}` : null,
+    async has(pid, videoId) {
+      if (!memberCache.has(pid)) {
+        const set = new Set(); let tok = '';
+        for (let i = 0; i < 4; i++) { const j = await call(`playlistItems?part=contentDetails&maxResults=50&playlistId=${pid}${tok ? `&pageToken=${tok}` : ''}`); (j.items || []).forEach(x => set.add(x.contentDetails?.videoId)); if (!j.nextPageToken) break; tok = j.nextPageToken; }
+        memberCache.set(pid, set);
+      }
+      return memberCache.get(pid).has(videoId);
+    },
+    async add(pid, videoId) {
+      await call('playlistItems?part=snippet', { method: 'POST', body: JSON.stringify({ snippet: { playlistId: pid, resourceId: { kind: 'youtube#video', videoId } } }) });
+      memberCache.get(pid)?.add(videoId);
+    },
+  };
 }

@@ -16,7 +16,7 @@
 //     캡션 첫 줄에 게임 이름이 있으면 제목은 그대로, 설명은 인스타 전용 줄을 빼고 유튜브용 끝 줄 + 구체적인 해시태그 5개.
 import fs from 'node:fs';
 import path from 'node:path';
-import { build as seoBuild, enabled as seoOn } from './yt-seo.mjs';   // 2026-12-01 검색어 세팅 (끄기: SEO=0)
+import { build as seoBuild, enabled as seoOn, BOOST } from './yt-seo.mjs';   // 2026-12-01 검색어 세팅 (끄기: SEO=0)
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const MODE = process.env.MODE || 'post';
@@ -27,7 +27,7 @@ const KEY = process.env.DRIVE_API_KEY;
 const MAX_PER_RUN = +(process.env.MAX_PER_RUN || 3);
 const LATE_SLOTS = ['12:00'];   // 늦은 편은 12:00 자리에만(18:00 은 그날 새 편 자리, 12:00 신작은 11/24부터 쉼)
 const LATE_H = 48, AHEAD_H = 24;
-const FOOT = ['게임 속 숫자를 현실로 계산하는 SHIFT PLAY — 매일 저녁 6시에 올라와요.', '📸 인스타그램 @shift_play_magazine'];
+const FOOT = BOOST ? ['🔔 구독해 두면 게임 속 숫자를 진짜 현실로 계산한 다음 편을 바로 받아 봐요', '📸 인스타그램 @shift_play_magazine'] : ['게임 속 숫자를 현실로 계산하는 SHIFT PLAY — 매일 저녁 6시에 올라와요.', '📸 인스타그램 @shift_play_magazine'];   // 검색어 세팅이 꺼졌을 때만 씀. 12/7 구독 스위치 켜지면 '매일 저녁 6시' 뺌
 const PLAYLISTS = [   // 제목·캡션에서 코너 고르기 (기존 재생목록 이름의 앞부분과 맞춤)
   { name: '게임 가계부', re: /(만 ?원|억|월급|알바|가격|요금|가스비|전기료|월세|집값|아파트|공사비|상금|대출|벨|원어치|\d원)/ },
   { name: '게임 물리 검증', re: /(속도|km\/h|높이|힘|kW|볼트|충전|칼로리|kcal|하중|무게|톤|에너지|온도|℃|난방|MJ|낮잠|바닥)/ },
@@ -127,10 +127,15 @@ for (const f of folders) {
   const files = await driveList(f.id);
   const byName = Object.fromEntries(files.map(x => [x.name, x]));
   const holdAll = files.some(x => /^(보류|hold)(?!\s*\d{4})/i.test(x.name));
-  for (const v of files) {
+  // 2026-12-07: 같은 폴더에 같은 시각(예: 1800) 영상이 둘 있으면 둘째부터 '<날짜>/<HHMM>+2' 로 따로 셈
+  //   (12/5 폴더에 GTA6·이로치 두 편이 모두 1800 이라 이로치가 '이미 올림'으로 빠졌던 일). 먼저 만든 파일이 원래 이름을 가짐.
+  const vids = files.filter(x => /^(\d{4}) (.+) 유튜브\.mp4$/.test(x.name)).sort((a, b) => String(a.modifiedTime).localeCompare(String(b.modifiedTime)));
+  const nth = {};
+  for (const v of vids) {
     const m = v.name.match(/^(\d{4}) (.+) 유튜브\.mp4$/);
-    if (!m) continue;
-    const [, hhmm, name] = m, key = `${f.name}/${hhmm}`;
+    const [, hhmm, name] = m;
+    nth[hhmm] = (nth[hhmm] || 0) + 1;
+    const key = `${f.name}/${hhmm}${nth[hhmm] > 1 ? `+${nth[hhmm]}` : ''}`;
     const publishAt = Date.parse(`${f.name}T${hhmm.slice(0, 2)}:${hhmm.slice(2)}:00+09:00`);
     const inWindow = publishAt > now - LATE_H * 3600e3 && publishAt <= now + AHEAD_H * 3600e3;
     if (!inWindow && !extraKeys.has(key)) continue;
@@ -189,7 +194,8 @@ for (const it of [...onTime, ...late].filter(i => i.at).sort((a, b) => a.at - b.
   try {
     const cap = it.capId ? await driveGet(it.capId, true) : '';
     const c0 = fromCaption(cap, it.name);
-    const c = seoOn() ? { ...(await seoBuild({ channel: 'play', title: c0.title, text: unesc(cap) })), seo: true } : c0;
+    const pl0 = playlistFor(c0.title, unesc(cap), it.hhmm), pid0 = pl0 ? listId(pl0) : null;   // 12/7: 설명에 '▶ 시리즈 이어서 보기' 링크
+    const c = seoOn() ? { ...(await seoBuild({ channel: 'play', title: c0.title, text: unesc(cap), seriesName: pl0, seriesUrl: pid0 ? `https://www.youtube.com/playlist?list=${pid0}` : null })), seo: true } : c0;
     if (c.seo) console.log(`   검색어: ${c.keyword || '못 찾음'}${c.titleChanged ? ` · 제목 바꿈 (원래: ${c0.title})` : ''} · 해시태그 ${c.hashtags.join(' ')} · 태그 ${c.tags.length}개${c.suggested.length ? ` (자동완성 ${c.suggested.join(', ')})` : ''}`);
     const dup = have.get(c.title) || have.get(c0.title);
     if (dup) { posted[it.key] = { videoId: dup, title: c.title, at: kstIso(), note: '같은 제목이 이미 채널에 있어 올리지 않음' }; console.log(`건너뜀(이미 있음): ${it.key} → ${dup}`); continue; }

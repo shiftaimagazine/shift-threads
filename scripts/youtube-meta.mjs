@@ -3,11 +3,12 @@
 //   이 파일은 이미 올라간 편을 같은 규칙으로 맞춤.
 //   CHANNEL=ai|play · DAYS=최근 며칠(기본 30) · MODE=preview(기본, 바꾸지 않고 youtube/meta-preview-<채널>.md 만 씀)
 //        | apply(실제로 바꿈 — 바꾸기 전 값은 youtube/meta-done-<채널>.json 에 남김) | rollback(그 파일의 옛 값으로 되돌림)
-//   ONLY=영상ID,영상ID 로 몇 편만 · MAX=한 번에 바꿀 최대 편수(기본 40, 유튜브 할당량: 한 편 50)
+//   ONLY=영상ID,영상ID 로 몇 편만 · MAX=한 번에 할 최대 건수(기본 40 — 고치기·재생목록 넣기 합쳐서, 유튜브 할당량: 한 건 50)
 //   주의: SHIFT AI 키(YT_REFRESH_TOKEN)는 업로드·읽기 권한만 있어서 apply 가 '권한 부족'으로 멈출 수 있음 → 그때는 키를 다시 발급(scripts/youtube-auth.mjs).
 import fs from 'node:fs';
 import path from 'node:path';
-import { build, CHANNELS } from './yt-seo.mjs';
+import { build, CHANNELS, seriesFor, playlistIndex } from './yt-seo.mjs';
+import crypto from 'node:crypto';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const CH = process.env.CHANNEL || 'ai';
@@ -80,10 +81,22 @@ const targets = vids.filter(v => (ONLY.size ? ONLY.has(v.id) : true) && Date.par
   .sort((a, b) => Date.parse(b.status.publishAt || b.snippet.publishedAt) - Date.parse(a.status.publishAt || a.snippet.publishedAt));
 console.log(`최근 ${DAYS}일 대상 ${targets.length}편`);
 
-let changed = 0, applied = 0, stopped = '';
+// 2026-12-07: 시리즈 재생목록 — 설명에 '▶ 시리즈 이어서 보기' 링크를 넣고, apply 때 재생목록에 없으면 넣음(SHIFT AI 는 재생목록이 없으면 만듦)
+const PL = await playlistIndex(yt, CH);
+const hash = t => crypto.createHash('sha1').update(String(t || '')).digest('hex').slice(0, 12);
+let changed = 0, applied = 0, added = 0, stopped = '';
 for (const v of targets) {
   const sn = v.snippet;
-  const s = await build({ channel: CH, title: sn.title, text: sn.description || '' });
+  // 이미 시리즈 재생목록 하나에 들어 있으면 그걸 씀(두 곳에 넣지 않음). 없으면 제목·설명으로 고름
+  let ser = null, pid = null;
+  for (const p of C.series || []) { const id = await PL.id(p, { create: false }); if (id && await PL.has(id, v.id)) { ser = p; pid = id; break; } }
+  if (!ser) { ser = seriesFor(CH, sn.title, sn.description || ''); pid = ser ? await PL.id(ser, { create: MODE === 'apply' && C.createSeries }) : null; }
+  const s = await build({ channel: CH, title: sn.title, text: sn.description || '', seriesName: ser?.name, seriesUrl: PL.url(pid) });
+  if (MODE === 'apply' && pid && !stopped) {
+    if (applied + added >= MAX) { stopped = `한 번에 ${MAX}건까지 — 나머지는 다음 실행`; break; }
+    try { if (!(await PL.has(pid, v.id))) { await PL.add(pid, v.id); added++; console.log(`재생목록 넣음: ${v.id} → ${ser.name}`); await sleep(500); } }
+    catch (e) { console.error(`재생목록 실패: ${v.id} — ${e.message}`); if (/quota/i.test(e.message)) { stopped = '오늘 유튜브 할당량 다 씀'; } }
+  }
   // 태그는 지금 붙어 있는 것 중 넓은 말(Shorts·AI·게임)만 빼고 남겨서 합침 — 두 번 돌려도 같은 결과
   const generic = new Set(['shorts', 'ai', '게임', '쇼츠']);
   const lc = new Set(s.tags.map(t => t.toLowerCase()));
@@ -99,14 +112,16 @@ for (const v of targets) {
     `- 검색어: ${s.keyword || '못 찾음'}${s.keywordFrom ? ` (${s.keywordFrom})` : ''}`,
     `- 해시태그: ${s.hashtags.join(' ')}`,
     `- 태그(${s.tags.length}): ${s.tags.join(', ')}${s.suggested.length ? `  · 자동완성에서 고른 것: ${s.suggested.join(', ')}` : ''}`,
-    `- 설명 첫 줄: ${s.description.split('\n')[0]}`,
+    `- 설명 첫 두 줄: ${s.description.split('\n').slice(0, 2).join(' / ')}`,
+    `- 시리즈: ${ser ? `${ser.name}${pid ? '' : ' (재생목록 아직 없음 — apply 때 만듦)'}` : '없음'}`,
     `- 옛 태그: ${(sn.tags || []).join(', ') || '없음'}`, '');
   if (MODE !== 'apply') continue;
-  if (done[v.id]?.at && !done[v.id]?.rolledBack && done[v.id]?.new?.title === s.title) continue;
-  if (applied >= MAX) { stopped = `한 번에 ${MAX}편까지 — 나머지는 다음 실행`; break; }
+  if (done[v.id]?.at && !done[v.id]?.rolledBack && done[v.id]?.new?.title === s.title && done[v.id]?.new?.descHash === hash(s.description)) continue;   // 12/7: 설명이 바뀌면 다시 씀
+  if (applied + added >= MAX) { stopped = `한 번에 ${MAX}건까지(고치기+재생목록 넣기, 할당량 아끼려고) — 나머지는 다음 실행`; break; }
   try {
     await yt('videos?part=snippet', { method: 'PUT', body: JSON.stringify({ id: v.id, snippet: { title: s.title, description: s.description, tags: s.tags, categoryId: sn.categoryId || C.category, defaultLanguage: sn.defaultLanguage || 'ko', defaultAudioLanguage: sn.defaultAudioLanguage || 'ko' } }) });
-    done[v.id] = { at: kstIso(), old: { title: sn.title, description: sn.description || '', tags: sn.tags || [] }, new: { title: s.title, keyword: s.keyword } };
+    const keepOld = done[v.id]?.old && !done[v.id]?.rolledBack ? done[v.id].old : { title: sn.title, description: sn.description || '', tags: sn.tags || [] };   // 되돌리기는 맨 처음 값으로
+    done[v.id] = { at: kstIso(), old: keepOld, new: { title: s.title, keyword: s.keyword, descHash: hash(s.description), series: ser?.name || null } };
     applied++; console.log(`바꿈: ${v.id} ${s.title}`); await sleep(800);
   } catch (e) {
     console.error(`실패: ${v.id} — ${e.message}`);
@@ -121,7 +136,7 @@ if (MODE === 'apply' && PENDING && !stopped) {   // 다 됐으면 대기 목록�
   if (p.channels.length) fs.writeFileSync(pendingFile, JSON.stringify(p, null, 1) + '\n'); else fs.rmSync(pendingFile, { force: true });
   console.log(`대기 목록에서 ${CH} 뺌`);
 }
-lines.splice(2, 0, `바꿀 편 ${changed} / 대상 ${targets.length}${MODE === 'apply' ? ` · 실제로 바꾼 편 ${applied}` : ''}${stopped ? ` · 멈춤: ${stopped}` : ''}`, '');
+lines.splice(2, 0, `바꿀 편 ${changed} / 대상 ${targets.length}${MODE === 'apply' ? ` · 실제로 바꾼 편 ${applied} · 재생목록에 넣은 편 ${added}` : ''}${stopped ? ` · 멈춤: ${stopped}` : ''}`, '');
 fs.writeFileSync(previewFile, lines.join('\n') + '\n');
-console.log(`바꿀 편 ${changed} · 바꾼 편 ${applied}${stopped ? ` · ${stopped}` : ''}`);
+console.log(`바꿀 편 ${changed} · 바꾼 편 ${applied} · 재생목록 넣음 ${added}${stopped ? ` · ${stopped}` : ''}`);
 if (stopped && !applied && MODE === 'apply') process.exitCode = 0;

@@ -9,7 +9,7 @@
 //     (예: '… | 믹사모(Mixamo)'), 설명의 인스타 전용 줄(DM·팔로우)을 빼고, #Shorts #AI 대신 도구 이름 해시태그, 태그에 다른 표기·자동완성 검색어.
 import fs from 'node:fs';
 import path from 'node:path';
-import { build as seoBuild, enabled as seoOn } from './yt-seo.mjs';   // 2026-12-01 검색어 세팅 (끄기: SEO=0)
+import { build as seoBuild, enabled as seoOn, seriesFor, playlistIndex, BOOST } from './yt-seo.mjs';   // 2026-12-01 검색어 세팅 (끄기: SEO=0)
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const MODE = process.env.MODE || 'post';
@@ -151,10 +151,17 @@ function slotFor(it) {
 
 const token = await accessToken();
 const have = await existingTitles(token);
+// 2026-12-07 시리즈 재생목록: 설명에 '▶ 시리즈 이어서 보기' 링크, 올린 뒤 재생목록에 넣음(없으면 만듦). 실패해도 업로드는 계속
+const ytCall = (p, opt = {}) => fetch(`https://www.googleapis.com/youtube/v3/${p}`, { ...opt, headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json; charset=UTF-8' } })
+  .then(async r => { const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(`${p.split('?')[0]} ${r.status}: ${j.error?.message || ''}`); return j; });
+const PL = !BOOST ? null : await playlistIndex(ytCall, 'ai').catch(e => { console.error(`재생목록 목록 실패: ${e.message}`); return null; });
 let n = 0, failed = 0;
 for (const it of todo) {
   if (n >= MAX_PER_RUN) break;
-  const s = seoOn() ? await seoBuild({ channel: 'ai', title: it.title, text: it.description }) : null;
+  const ser = seriesFor('ai', it.title, it.description);
+  const pid = PL && ser && !DRY ? await PL.id(ser).catch(e => { console.error(`   재생목록 만들기 실패: ${e.message}`); return null; }) : null;
+  const s = seoOn() ? await seoBuild({ channel: 'ai', title: it.title, text: it.description, seriesName: ser?.name, seriesUrl: PL?.url(pid) }) : null;
+  if (ser) console.log(`   시리즈: ${ser.name}${pid ? '' : ' (재생목록 없음)'}`);
   const dupId = have.get(String(it.title || '').replace(/[<>]/g, '').slice(0, 100).trim()) || (s && have.get(s.title));
   if (dupId) { posted[it.key] = { videoId: dupId, publishAt: it.publishAt, title: it.title, at: kstIso(), note: '같은 제목이 이미 채널에 있어 올리지 않음' }; console.log(`건너뜀(이미 있음): ${it.key} → ${dupId}`); continue; }
   const at = slotFor(it);
@@ -173,6 +180,7 @@ for (const it of todo) {
     have.set(meta.snippet.title, v.id);
     console.log(`   예약됨: https://youtube.com/shorts/${v.id}`); n++;
     if (it.coverId) { try { await setThumbnail(token, v.id, await driveGet(it.coverId)); console.log('   썸네일 설정'); } catch (e) { posted[it.key].note = e.message; console.error(`   ${e.message}`); } }
+    if (pid) { try { await PL.add(pid, v.id); posted[it.key].playlist = ser.name; console.log(`   재생목록: ${ser.name}`); } catch (e) { console.error(`   재생목록 실패: ${e.message}`); } }
     await sleep(3000);
   } catch (e) {
     failed++; console.error(`   실패: ${e.message}`);
