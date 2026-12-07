@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:27:01+09:00",
+ "updated": "2026-12-08T01:09:51+09:00",
  "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-07",
-   "at": "2026-12-07T10:00:00+09:00",
-   "slot": "10:00",
-   "kind": "new",
-   "title": "이력서 내기 전에, AI 심사위원 3명한테 먼저 떨어뜨려 보는 법 📄",
-   "status": "scheduled",
-   "videoId": "nG6bf1r8Wd0",
-   "note": null
-  }
- ]
+ "items": []
 }
