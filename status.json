@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T03:36:19.670Z",
+ "updated": "2026-12-07T03:38:08.212Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 86,
  "followersHistory": [
@@ -169,8 +169,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "부탁을 거절해야 하는데 문장이 안 나올 때, 이 프롬프트를 붙여 보세요.",
-    "status": "waiting",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgoerBOABmu",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-07-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-07-0738-howto/02.png"
@@ -205,8 +205,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "AI가 자료에 없는 말을 지어낼까 걱정되셨나요? Gemini Notebook(옛 NotebookLM)은",
-    "status": "waiting",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgoevligEFE",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-07-1139-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-07-1139-howto/02.png"
@@ -446,10 +446,10 @@
   {
    "date": "2026-12-07",
    "total": 2,
-   "ok": 0,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
-   "waiting": 2,
+   "waiting": 0,
    "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
@@ -457,13 +457,13 @@
     {
      "at": "2026-12-07T07:38:00+09:00",
      "format": "howto",
-     "status": "waiting",
+     "status": "ok",
      "cards": 2
     },
     {
      "at": "2026-12-07T11:39:00+09:00",
      "format": "howto",
-     "status": "waiting",
+     "status": "ok",
      "cards": 2
     }
    ],
