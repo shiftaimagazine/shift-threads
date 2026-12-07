@@ -117,3 +117,84 @@
 유튜브 채널: 시프트 플레이 · 모드 preview
 최근 35일 대상 27편
 바꿀 편 27 · 바꾼 편 0 · 재생목록 넣음 0
+키 권한: 수정 가능
+유튜브 채널: 시프트 AI · 모드 apply
+최근 35일 대상 35편
+   재생목록 새로 만듦: 대학생·취준생 AI 활용 (PLEG8Vr2X-VrM)
+재생목록 실패: nG6bf1r8Wd0 — playlistItems 404: The playlist identified with the request's <code>playlistId</code> parameter cannot be found.
+바꿈: nG6bf1r8Wd0 이력서 내기 전에, AI 심사위원 3명한테 먼저 떨어뜨려 보는 법 📄
+   재생목록 새로 만듦: 직장인 AI 업무 꿀팁 (PLfmAyqvoumHc)
+재생목록 실패: EVFp50StYMY — playlistItems 404: The playlist identified with the request's <code>playlistId</code> parameter cannot be found.
+바꿈: EVFp50StYMY 연말 자기평가서, 업무 메모 붙여 넣고 AI로 성과 3개 뽑는 법 📝
+재생목록 넣음: EJ66Pd4DkgU → 대학생·취준생 AI 활용
+바꿈: EJ66Pd4DkgU 기말고사 PDF 다시 읽지 마세요, AI한테 예상 문제 내 달라고 하는 법 📚
+   재생목록 새로 만듦: 공짜 AI 자료·무료 대안 (PLazBKoHyoEMI)
+재생목록 실패: vIyhdVSmMTg — playlistItems 404: The playlist identified with the request's <code>playlistId</code> parameter cannot be found.
+바꿈: vIyhdVSmMTg 캡컷 프로 매달 돈 내세요? 무료 오픈소스 편집기 | 오픈컷(OpenCut) ✂️
+재생목록 넣음: fztfq71F4pM → 공짜 AI 자료·무료 대안
+바꿈: fztfq71F4pM 게임 만든다면, 캐릭터 동작 2천 개 넘게 공짜 · 상업용 OK | 믹사모(Mixamo) 🎮
+재생목록 넣음: uiPXGSzUUoU → 공짜 AI 자료·무료 대안
+바꿈: uiPXGSzUUoU 게임 만든다면, 효과음 200GB가 공짜 · 상업용 OK 🎮
+재생목록 넣음: 02I-YtLB8HU → 공짜 AI 자료·무료 대안
+바꿈: 02I-YtLB8HU 유료였던 제미나이 태스크, 한국에선 이제 무료 · 쓰는 법 🆓
+바꿈: Cgih9hCdvAQ ChatGPT 속 맞춤 GPT, 12월 11일에 사라져요 · 옮기는 법 2가지 ⏰
+재생목록 넣음: KA_xLFNHBs8 → 공짜 AI 자료·무료 대안
+바꿈: KA_xLFNHBs8 AI 웹사이트, 이거 모르면 큰일 나요 · 무료 스킬 Hallmark 🎨
+재생목록 넣음: Wpbne5jXQpE → 공짜 AI 자료·무료 대안
+바꿈: Wpbne5jXQpE 게임 무료 에셋 459개 한 사이트 🎮
+재생목록 넣음: XF4rkOxCHTQ → 공짜 AI 자료·무료 대안
+바꿈: XF4rkOxCHTQ 유튜브 무료 소스 223개, 수익 OK만 골라 쓰기 🎬
+재생목록 넣음: 5t3cTBIQ0HI → 공짜 AI 자료·무료 대안
+바꿈: 5t3cTBIQ0HI AI 홍보 영상 장면 150개 공짜, Claude Code로 🎬
+재생목록 넣음: 4bn18wEY6UA → 공짜 AI 자료·무료 대안
+바꿈: 4bn18wEY6UA 픽셀 효과 244개 공짜, Claude Code로 주문 🎮
+재생목록 넣음: k2jAZggxSh4 → 직장인 AI 업무 꿀팁
+바꿈: k2jAZggxSh4 프롬프트 빈칸만 채우면 끝 ✍️
+바꿈: MTLwEzaRU7A AI 영상툴 없이 애니 쇼츠 만들기 | 클로드 코드 🎬
+바꿈: BcLW4RF6_Ts 🔒 Gemini 대화 사람이 읽는다? 끄는 법
+바꿈: ejf9MwH4Bpk 이 사진 AI가 만든 걸까? Gemini로 확인 🔍
+재생목록 넣음: bV2qTnC_u9E → 직장인 AI 업무 꿀팁
+바꿈: bV2qTnC_u9E 긴 PDF 2분 한국어 오디오로 듣기 🎧
+재생목록 넣음: pziTj7bH1uo → 직장인 AI 업무 꿀팁
+바꿈: pziTj7bH1uo 고객 번호 AI에 올리기 전 개인정보 가리기 🔒
+재생목록 넣음: mtv-GhkQhik → 직장인 AI 업무 꿀팁
+바꿈: mtv-GhkQhik AI 보고서 숫자, 근거 없으면 지우게 시키는 한 줄 📝
+바꿈: -aTJCZiNehQ 셀카 한 장이 90년대 영화로 📸 Gemini 직접 해 봄
+바꿈: wynZFGZ-1cw 무료 중국 AI가 해킹 코드를 짠다 GLM-5.3 😨
+바꿈: jknM-2ggtn0 AI 답에서 인사말 빼는 스킬 하나 ✂️
+바꿈: l2-SiGpkhFs Claude Code 마케팅 스킬 53개 한 줄 설치 📌
+재생목록 넣음: RLIQRITqaOY → 공짜 AI 자료·무료 대안
+바꿈: RLIQRITqaOY 포토샵 구독료 안 내는 법, Photopea 💸
+재생목록 넣음: qYr6qCQrL4c → 공짜 AI 자료·무료 대안
+바꿀 편 26 · 바꾼 편 25 · 재생목록 넣음 15 · 한 번에 40건까지(고치기+재생목록 넣기, 할당량 아끼려고) — 나머지는 다음 실행
+키 권한: 수정 가능
+유튜브 채널: 시프트 플레이 · 모드 apply
+최근 35일 대상 27편
+바꿈: KvBdGe48Dlo 마크 철 골렘 한 마리, 고철로 팔면 약 1,134만 원이에요 🪨
+바꿈: Sbx4XbJfpA4 GTA6가 첫날 번 돈이면, 서울 아파트 약 3,700채 삽니다 🏙️
+바꿈: 74KxWPypeh0 마크 얼음 한 블록이면, 아아 약 5,090잔 · 매일 한 잔씩 14년 마셔요 🧊
+바꿈: Ajdat10RmWk 마크 세계 끝까지 넓이 재 보니, 지구 약 7개를 덮어요 🌍
+바꿈: h3c3VkxoUyA 망나뇽 타고 인천에서 뉴욕까지 날면, 4시간 반이면 도착해요 🐉
+바꿈: 8ehk9te_snI 마크 네더로 서울역에서 부산역까지 뛰면, KTX보다 16분 빨라요 🔥
+바꿈: jdgGwO7Q2cE 마리오 코인 100개가 진짜 순금이면, 1UP 한 번에 24조 원이에요 🪙
+바꿈: QQCFANzvY2s 마크 다이아 블록 하나를 진짜 다이아로 채우면, 서울 아파트 약 1,610채예요 💎
+바꿈: meWNGgnxv2o 마크 용암 양동이 하나로 우리 집 난방하면, 1월 중 25일 버텨요 🔥
+바꿈: q6FEka_YqcY 젤다 링크네 집, 진짜 사과값으로 치면 176만 원 — 서울 원룸 월세 석 달도 못 내요 🍎
+바꿈: 8bel_VPeXdo 마크 흙집 한 채, 현실 공사비로 지으면 3,725만 원 = 최저임금 월급 17달치 🧱
+바꿈: CzT99vgX_uk 버거집 알바인데, 마스코트가 사람을 사냥해요 🍔 Happy's Humble Burger Cult
+바꿈: 3Sy69cXqeis 동물의 숲 너굴 대출 전부 갚아도… 서울 아파트 월세로는 약 8.8달치 🦝🏠
+바꿈: 9Hz9KO0NLSk 포켓몬 잠만보 460kg이 우리 집 거실에 누워 자면… 바닥 설계 기준의 약 70% 🛋️
+바꿈: L42UaDLbcVk 레이싱 게임인데, 엔진이 방귀예요 💨 Fart Together
+바꿈: 57q3v-IGjeg 마인크래프트 금 블록 딱 한 개, 현실 금값으로 팔면… 서울 아파트 약 2,370채 🏢
+바꿈: 4KeMxDQwoEc 북극 한복판인데, 집은 고물차 한 대 | Arctic Drive ❄️🚙
+바꿈: P7MjM0qKsgc 슈퍼마리오 파이어플라워 불꽃 100발 쏘면… 서울 도시가스비로 약 6원 🔥🧾
+바꿈: chmLFCXkqmk 마인크래프트 스티브 인벤토리를 돌로 꽉 채우면… 아반떼 4,900대를 들고 편의점 가는 중 🧱🚗
+바꿈: Haop3WIycr8 젤다 링크 하트 한 칸 회복… 현실 병원비로 치면 78만 원, 구운 사과 6개면 중환자실 퇴원 🍎🏥
+바꿈: 8pV9cmgjg4g 포켓몬 배지 8개 상금 다 모아도… 최저시급 알바 38시간치 🏅⏰
+바꿈: aHeF91XM6-s 동물의 숲 너굴 대출 다 갚으면… 최저시급 월급 약 6.6개월 🦝🏠
+바꿈: 2XWGe5bzrBg 롤 스킨 1,999개 전부 사면… 최저시급 알바 11개월 💸
+바꿈: 8Z-rdSo0rJA KTX 2시간 17분, 소닉은 20분? 서울→부산 음속으로 달리면 🦔💨
+바꿈: PdJKcI1ioKg 피카츄 100만 볼트 한 방, 전기요금 얼마? ⚡
+바꿈: 40gxvKyAaN0 강남역에서 크리퍼가 터지면 어떻게 될까? | 마인크래프트 💥🚇
+바꿈: EY3MbAxX_lA 치이카와가 서울 아파트 사려면… 풀 뽑기 78년 🌿🏠
+바꿀 편 27 · 바꾼 편 27 · 재생목록 넣음 0

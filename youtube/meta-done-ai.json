@@ -1,6 +1,6 @@
 {
  "fztfq71F4pM": {
-  "at": "2026-12-02T00:41:48+09:00",
+  "at": "2026-12-07T13:12:22+09:00",
   "old": {
    "title": "게임 만든다면, 캐릭터 동작 2천 개 넘게 공짜 · 상업용 OK 🎮",
    "description": "🎮 게임 만든다면, 캐릭터 동작 2천 개 넘게 공짜예요\n💬 팔로우하고 댓글 남기면 받는 법·주의할 점 정리본을 DM으로 보내 드려요\n\nAdobe가 운영하는 Mixamo(믹사모)는 3D 캐릭터 동작 사이트예요. 걷기·뛰기·춤·공격 같은 동작이 목록에 2,484개(팩 포함, 2026-11-30 확인) 있고, Adobe ID만 있으면 무료예요.\n\n✅ 쓰는 법\n1. mixamo.com 에서 개인 Adobe ID로 로그인\n2. Animations 에서 영어로 검색 → 미리보기로 골라 받기 (걷기·뛰기는 'In Place'를 켜면 제자리에서 움직여요)\n3. 내 캐릭터는 'Upload Character'로 올리면 뼈대를 자동으로 넣어 줘요 (두 발로 걷는 사람 모양 캐릭터만)\n4. 무슨 동작이 필요한지 모르겠으면 AI한테 \"총 쏘는 게임 주인공 기본 동작, Mixamo 검색어로 8개만 줘\"처럼 물어보기\n\n✔️ Adobe 공식 안내: 무료 · 구독 필요 없음 · 개인·상업·비영리 프로젝트에 로열티 프리 · 비디오 게임 제작 OK\n※ 주의: 학교·회사용(Enterprise·Federated) Adobe ID로는 못 써요. 공식 안내가 허락하는 건 게임·영상 같은 작품에 넣어 쓰는 거예요. 받은 동작 파일만 따로 나눠 주거나 팔지는 마세요.\n\n직접 확인: mixamo.com 동작 목록·미리보기, Adobe 공식 Mixamo FAQ (2026-11-30 확인) · Claude에 직접 물어본 답 8개를 Mixamo에서 검색해 봄(한 번 돌린 답)\n출처: mixamo.com · helpx.adobe.com\n\n#SHIFTAI #게임개발 #인디게임 #3D애니메이션 #무료에셋\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -12,11 +12,13 @@
   },
   "new": {
    "title": "게임 만든다면, 캐릭터 동작 2천 개 넘게 공짜 · 상업용 OK | 믹사모(Mixamo) 🎮",
-   "keyword": "믹사모"
+   "keyword": "믹사모",
+   "descHash": "d2c205763744",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "uiPXGSzUUoU": {
-  "at": "2026-12-02T00:41:50+09:00",
+  "at": "2026-12-07T13:12:24+09:00",
   "old": {
    "title": "게임 만든다면, 효과음 200GB가 공짜 · 상업용 OK 🎮",
    "description": "🎮 게임 만든다면, 효과음 200GB가 공짜예요\n💬 팔로우하고 댓글 남기면 연도별 받는 곳 정리본을 DM으로 보내 드려요\n\n효과음 사이트 Sonniss가 2015년부터 해마다 GDC(게임 개발자 회의) 때 효과음 묶음을 무료로 풀어 왔어요. 공식 아카이브의 2015~2024 묶음 8개가 207GB, 올해 2026 묶음이 7.47GB예요. (2025년 묶음은 없고 2026에 합쳐졌어요)\n\n✅ 쓰는 법\n1. gdc.sonniss.com 에서 2026 묶음 받기, 2015~2024 묶음은 같은 페이지의 'Browse the GDC Archive'\n2. 받기 전에 'View the Track List'(파일 목록)부터 열어 보기\n3. 목록을 AI에 붙이고 \"이 목록에서 공포 게임 소리만 골라 줘\"처럼 부탁하면 필요한 파일 이름만 골라 줘요\n\n✔️ 공식 라이선스: 상업용 OK · 출처 표시 필요 없음 · 프로젝트 수 무제한 · 평생\n※ 주의: 효과음 파일을 그대로 파는 건 안 돼요. AI·머신러닝 학습에 쓰는 것도 금지예요(Sonniss 라이선스). 묶음은 각 라이브러리의 일부 샘플이에요.\n\n직접 확인: Sonniss 공식 GDC 아카이브·2026 묶음 페이지·라이선스 (2026-11-29 확인) · 2026 트랙 리스트 347개를 Claude에 넣고 직접 물어봄(한 번 돌린 답)\n출처: sonniss.com · gdc.sonniss.com\n\n#SHIFTAI #게임개발 #효과음 #인디게임 #무료에셋\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -28,11 +30,13 @@
   },
   "new": {
    "title": "게임 만든다면, 효과음 200GB가 공짜 · 상업용 OK 🎮",
-   "keyword": null
+   "keyword": null,
+   "descHash": "5ae8b096fd17",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "02I-YtLB8HU": {
-  "at": "2026-12-02T00:41:51+09:00",
+  "at": "2026-12-07T13:12:27+09:00",
   "old": {
    "title": "유료였던 제미나이 태스크, 한국에선 이제 무료 · 쓰는 법 🆓",
    "description": "🆓 유료였던 제미나이 태스크, 이제 한국에선 무료예요\n💬 팔로우하고 댓글 남기면 설정 순서 정리본을 DM으로 보내 드려요\n\n구글이 11월 18일 공식 블로그에서 제미나이 '태스크(Tasks)'를 한국 포함 6개국에 무료로 순차 제공한다고 밝혔어요. 구글 도움말 기준으로 한국에서는 Google AI 구독 없이 쓸 수 있어요.\n\n✅ 쓰는 법\n1. 제미나이 앱 홈 화면 위 토글을 '채팅'에서 '태스크'로 (웹은 입력창 아래 '태스크')\n2. 할 일을 한 줄로 쓰기: 예) 매일 아침 7시, 뉴스레터 요약하고 할 일 정리해 줘\n3. 언제 할지(매일 아침 등)도 같이 말하면 일정으로 걸려요\n\n이런 데 써요(구글 도움말 예시): 뉴스레터 요약·정리, 휴가 뒤 할 일 목록, 항공편·호텔 값이 예산 안으로 떨어지면 알림\n\n※ 조건: 만 18세 이상 · 개인 Google 계정(직장·학교 계정은 아직 안 돼요) · 기록 사용 설정. 전화·결제 대행 같은 고급 기능은 미국에서 먼저 나와요. 순차 제공이라 아직 토글이 안 보일 수 있어요. 민감한 작업은 일정으로 걸지 마세요(구글 도움말).\n\n직접 확인: 구글코리아 블로그 '제미나이에게 업무를 맡겨보세요'(2026-11-18) · Gemini 앱 고객센터 '작업 및 워크플로 관리하기' (2026-11-28 확인)\n출처: blog.google · support.google.com\n\n#SHIFTAI #제미나이 #Gemini #AI비서 #AI활용\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -44,11 +48,13 @@
   },
   "new": {
    "title": "유료였던 제미나이 태스크, 한국에선 이제 무료 · 쓰는 법 🆓",
-   "keyword": "제미나이"
+   "keyword": "제미나이",
+   "descHash": "87f1fd7aaa51",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "Cgih9hCdvAQ": {
-  "at": "2026-12-02T00:41:52+09:00",
+  "at": "2026-12-07T13:12:28+09:00",
   "old": {
    "title": "ChatGPT 속 맞춤 GPT, 12월 11일에 사라져요 · 옮기는 법 2가지 ⏰",
    "description": "⏰ ChatGPT 속 맞춤 GPT, 12월 11일에 사라져요\n💬 팔로우하고 댓글 남기면 옮기는 순서 정리본을 DM으로 보내 드려요\n\nChatGPT 속 맞춤 GPT(내가 만든 GPT)는 OpenAI 공식 도움말 기준으로 2026년 12월 11일에 종료돼요. 그날부터 GPT와 GPT 페이지는 열리지 않아요. 예전 대화 기록은 그대로 남아요. (일부 기업·정부용 계정은 2027년 2월 28일이니, 내 계정 안내를 확인하세요)\n\n✅ 옮기는 법 2가지\n1. 내 GPT(My GPTs) 메뉴 → Migrate to plugin(플러그인으로 옮기기) → 지시문은 스킬로, 지식 파일은 참고 파일로 넘어가요. 버튼이 열리는 시기는 계정마다 달라요.\n2. 버튼이 아직 없으면 → 새 프로젝트 → 프로젝트 설정에 지시문 붙여넣기 → 쓰던 파일 올리기\n\n※ 옮길 때는 마지막으로 게시한 판이 넘어가요. 저장만 해 둔 수정은 먼저 게시해 두세요. GPT에서 고른 모델과 맞춤 액션(외부 서비스 연결)은 넘어가지 않아요. 남이 만든 GPT는 만든 사람의 안내를 확인하세요.\n\n직접 확인: OpenAI 도움말 'Custom GPT retirement and migration FAQ' (2026-11-28 확인)\n출처: help.openai.com\n\n#SHIFTAI #챗GPT #ChatGPT #맞춤GPT #AI활용\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -60,11 +66,13 @@
   },
   "new": {
    "title": "ChatGPT 속 맞춤 GPT, 12월 11일에 사라져요 · 옮기는 법 2가지 ⏰",
-   "keyword": "챗GPT"
+   "keyword": "챗GPT",
+   "descHash": "f748b241f3ef",
+   "series": null
   }
  },
  "KA_xLFNHBs8": {
-  "at": "2026-12-02T00:41:54+09:00",
+  "at": "2026-12-07T13:12:30+09:00",
   "old": {
    "title": "AI 웹사이트, 이거 모르면 큰일 나요 · 무료 스킬 Hallmark 🎨",
    "description": "🎨 AI로 만든 웹사이트, 이 티 모르면 손해예요\n💬 팔로우하고 댓글 남기면 자세한 사용법 정리본을 DM으로 보내 드려요\n\nAI한테 웹페이지를 그냥 맡기면 똑같은 카드 세 개, 뻔한 순서, 늘 같은 버튼처럼 티가 나요. Hallmark는 클로드 코드·Codex·OpenCode에 붙는 무료(MIT) 디자인 스킬로, 이런 티를 피해서 페이지를 만들어 줘요. 공식 사이트의 농장 기록 페이지 비교에서 AI 혼자 만든 페이지는 Hallmark 자체 검사기 기준 AI 티 26개, Hallmark를 붙인 페이지는 0개였어요.\n\n📋 설치 한 줄:\nnpx skills add nutlope/hallmark -g\n\n✅ 순서:\n1. 터미널에 위 한 줄로 설치 (Node.js 18 이상)\n2. 클로드 코드에서 /hallmark 뒤에 만들 페이지를 한 문장으로\n3. 테마 3개 중 하나 고르기 (전체 50개)\n4. 이미 만든 페이지는 /hallmark redesign 파일경로\n\n※ 스킬은 무료지만 클로드 코드 같은 코딩 에이전트가 있어야 써요. 영상 속 예시 페이지는 Hallmark 공식 예시예요.\n\n직접 확인: 공식 사이트·GitHub 저장소에서 설치 방법·테마 50개·비교 수치 확인 (2026-11-26)\n출처: usehallmark.com · github.com/Nutlope/hallmark\n\n#SHIFTAI #클로드코드 #웹디자인 #랜딩페이지 #AI디자인\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -76,11 +84,13 @@
   },
   "new": {
    "title": "AI 웹사이트, 이거 모르면 큰일 나요 · 무료 스킬 Hallmark 🎨",
-   "keyword": null
+   "keyword": null,
+   "descHash": "8467cd284dd2",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "Wpbne5jXQpE": {
-  "at": "2026-12-02T00:41:55+09:00",
+  "at": "2026-12-07T13:12:33+09:00",
   "old": {
    "title": "게임 무료 에셋 459개 한 사이트 🎮",
    "description": "🎮 게임 무료 자료 459개, 한 사이트에\n\n📍 사이트: Free Game Dev Assets\n📋 주소: tmhsdigital.github.io/Free-Game-Dev-Assets\n\n3D·2D·효과음·캐릭터·폰트·셰이더까지 게임 만들 때 쓰는 무료 자료 459개를 10가지로 나눠 모아 둔 사이트예요. 자료마다 라이선스가 적혀 있고, 필터에서 'Commercial OK'를 고르면 상업용 표시가 있는 418개만 볼 수 있어요(설치·가입 없음).\n\n✅ 순서:\n1. 위 주소 열기\n2. 분류·검색·필터(Commercial OK)로 고르기\n3. 쓰기 전에 원래 사이트에서 라이선스 한 번 더 확인(출처 표시가 필요한 자료도 있어요)\n\n게임 만드는 친구한테 보내 주세요 📩\n\n직접 확인: 2026-11-26 사이트를 열어 분류·필터·라이선스 칸을 확인했어요(자료마다 조건이 달라요).\n출처: tmhsdigital.github.io/Free-Game-Dev-Assets · SHIFT 직접 확인\n\n#SHIFTAI #게임개발 #무료에셋 #인디게임 #AI꿀팁\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -92,11 +102,13 @@
   },
   "new": {
    "title": "게임 무료 에셋 459개 한 사이트 🎮",
-   "keyword": null
+   "keyword": null,
+   "descHash": "ea7b505e7218",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "XF4rkOxCHTQ": {
-  "at": "2026-12-02T00:41:56+09:00",
+  "at": "2026-12-07T13:12:35+09:00",
   "old": {
    "title": "유튜브 무료 소스 223개, 수익 OK만 골라 쓰기 🎬",
    "description": "🎬 무료 영상 소스 223개, 수익 OK만 골라 보기\n\n음악·효과음·사진·폰트·3D까지 무료 자료 223개를 한곳에 모은 사이트예요. 자료마다 수익 영상에 써도 되는지, 출처 표기가 필요한지, 가입이 필요한지 적혀 있어서 필터만 누르면 골라 볼 수 있어요. 수익 OK로 적힌 자료는 164개예요.\n\n📋 주소: skyzhao1223.github.io/free-for-creators\n\n✅ 순서:\n1. 사이트 열기 (설치·로그인 없음)\n2. 위쪽 필터에서 commercial ok(수익 OK)·no credit(출처 표기 없음) 누르기\n3. 고른 자료는 원래 사이트에서 라이선스를 한 번 더 확인하기\n\n⚠ 라이선스는 바뀔 수 있고 자원봉사로 관리되는 목록이에요. 법률 조언이 아니니 수익 영상·고객 작업에 쓰기 전에 꼭 원래 사이트에서 확인하세요.\n\n영상 만드는 친구한테 보내 주세요. 나중에 자료 찾을 때 저장해 두세요!\n\n직접 확인: 사이트를 직접 열어 필터로 목록이 줄어드는 것까지 확인했어요 (2026-11-24 기준).\n출처: skyzhao1223.github.io/free-for-creators · SHIFT 직접 확인\n\n#SHIFTAI #무료소스 #유튜브 #릴스 #저작권\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -108,11 +120,13 @@
   },
   "new": {
    "title": "유튜브 무료 소스 223개, 수익 OK만 골라 쓰기 🎬",
-   "keyword": null
+   "keyword": null,
+   "descHash": "bbca10079a7e",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "5t3cTBIQ0HI": {
-  "at": "2026-12-02T00:41:58+09:00",
+  "at": "2026-12-07T13:12:37+09:00",
   "old": {
    "title": "AI 홍보 영상 장면 150개 공짜, Claude Code로 🎬",
    "description": "🎬 홍보 영상 장면 150개 공짜, Claude로 주문\n\n제품 홍보 영상에 쓰는 움직이는 장면(샷) 150개를 로그인 없이 갤러리에서 구경할 수 있어요. Claude Code에 스킬을 설치하고 주문하면 1920×1080 MP4 영상까지 만들어 줘요.\n\n📋 설치 한 줄 (터미널):\nnpx skills add Vincentwei1021/video-shotcraft\n\n✅ 순서:\n1. 갤러리에서 샷 구경 (설치·로그인 없음)\n2. 터미널에서 위 한 줄로 설치 (Claude Code에 저장소 주소를 주고 \"이 스킬 설치해 줘\"라고 해도 돼요)\n3. \"내 제품 홍보 영상 만들어 줘\"처럼 주문 → MP4\n\n⚠️ Node.js·ffmpeg가 필요해요. 영상 도구 Remotion은 개인·소규모 팀은 무료, 회사는 유료 라이선스가 필요할 수 있어요. 들어 있는 제품 화면은 예시라 내 화면으로 바꿔 써야 해요.\n\n직접 확인: 갤러리와 README를 열어 샷 수·설치 방법·라이선스 확인 (2026-11-24)\n홍보 영상 필요한 친구한테 보내 주세요.\n출처: github.com/Vincentwei1021/video-shotcraft · SHIFT 직접 확인\n\n#SHIFTAI #ClaudeCode #홍보영상 #AI영상 #영상편집\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -124,11 +138,13 @@
   },
   "new": {
    "title": "AI 홍보 영상 장면 150개 공짜, Claude Code로 🎬",
-   "keyword": "클로드 코드"
+   "keyword": "클로드 코드",
+   "descHash": "ea614d7676fc",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "4bn18wEY6UA": {
-  "at": "2026-12-02T00:41:59+09:00",
+  "at": "2026-12-07T13:12:40+09:00",
   "old": {
    "title": "픽셀 효과 244개 공짜, Claude Code로 주문 🎮",
    "description": "🎮 픽셀 효과 244개 무료, Claude Code로 주문하기\n\n불꽃·폭발·번개 같은 픽셀 아트 효과 244개가 MIT 라이선스로 풀려 있어요. 갤러리는 로그인 없이 구경하고, Claude Code 스킬을 깔면 새 효과도 말로 시킬 수 있어요.\n\n📋 복사해 갈 문장:\n/plugin marketplace add patch-gg/pixelfx\n\n✅ 순서:\n1. 갤러리에서 효과 구경 (설치·로그인 없음)\n2. Claude Code에 /plugin marketplace add patch-gg/pixelfx\n3. /plugin install pixelfx@pixelfx\n4. \"동전 반짝임 효과 만들어 줘\" 처럼 주문\n\n※ 스킬은 Claude Code가 있어야 써요. 갤러리 구경만은 누구나 돼요.\n\n직접 확인: 갤러리와 README를 열어 효과 수·설치 방법 확인 (2026-11-21)\n게임 만드는 친구한테 보내 주세요.\n출처: github.com/patch-gg/pixelfx · SHIFT 직접 확인\n\n#SHIFTAI #클로드코드 #픽셀아트 #게임개발 #인디게임\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -143,11 +159,13 @@
   },
   "new": {
    "title": "픽셀 효과 244개 공짜, Claude Code로 주문 🎮",
-   "keyword": "클로드 코드"
+   "keyword": "클로드 코드",
+   "descHash": "792ad76fabc9",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "k2jAZggxSh4": {
-  "at": "2026-12-02T00:42:00+09:00",
+  "at": "2026-12-07T13:12:42+09:00",
   "old": {
    "title": "프롬프트 빈칸만 채우면 끝 ✍️",
    "description": "✍️ 프롬프트 생성기, 빈칸만 채우면 끝\n\n역할·맥락·자료·할 일·조건·답 형식·확인, 일곱 칸을 채우면 ChatGPT·Claude·Gemini에 바로 붙여 넣을 프롬프트가 완성돼요.\n상황 예시가 열 가지 있어서 '메일 답장' 같은 버튼 하나로 시작할 수 있어요.\n가입 없이 쓰고, 쓴 내용은 이 브라우저에만 남아요(어디에도 안 보내요).\n\n📋 순서:\n1. 상황 예시 고르기\n2. 내 얘기로 고치기\n3. 프롬프트 복사\n\n✅ 직접 확인: '메일 답장' 예시를 누르니 일곱 칸이 채워지고 완성된 프롬프트가 나왔어요.\n🔗 shiftaimagazine.com/tools/prompt (프로필 링크 → 무료 도구)\n프롬프트 매번 쓰는 동료한테 보내 주세요.\n\n출처: SHIFT AI 무료 도구 · 직접 시연\n\n#SHIFTAI #프롬프트 #ChatGPT #AI꿀팁 #무료도구\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -159,11 +177,13 @@
   },
   "new": {
    "title": "프롬프트 빈칸만 채우면 끝 ✍️",
-   "keyword": "챗GPT"
+   "keyword": "챗GPT",
+   "descHash": "27851a86eff7",
+   "series": "직장인 AI 업무 꿀팁"
   }
  },
  "MTLwEzaRU7A": {
-  "at": "2026-12-02T00:42:01+09:00",
+  "at": "2026-12-07T13:12:44+09:00",
   "old": {
    "title": "AI 영상툴 없이 애니 쇼츠 만들기 🎬",
    "description": "🎬 AI 영상툴 없이 애니 쇼츠, Claude 스킬\n\nClaude Code용 무료 스킬이에요. 55~70초 세로 애니 쇼츠를 영상 생성 AI 없이 내 PC에서 그려요(three.js + Remotion).\nRemotion·Node·Python 3·ffmpeg가 필요하고, 번들마다 임시 폴더에 약 1.3GB가 복사돼요.\n\n📋 시작 문장:\nUse the cartoon short skill and make a short about …\n\n✅ 순서:\n1. 저장소를 클론하거나 ZIP으로 받기\n2. 폴더를 ~/.claude/skills/cartoon-3d-short/ 에 복사\n3. Claude Code에서 위 문장 + 주제 말하기\n\n터미널이 낯설면 어려워요. 쓰는 친구한테 보내 주세요.\n\n직접 확인: 저장소 README를 직접 열어 확인했어요(직접 렌더한 결과는 아니에요).\n출처: github.com/mromidev/claude-animated-shorts · SHIFT 직접 확인\n\n#SHIFTAI #Claude #ClaudeCode #AI영상 #애니메이션\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -175,11 +195,13 @@
   },
   "new": {
    "title": "AI 영상툴 없이 애니 쇼츠 만들기 | 클로드 코드 🎬",
-   "keyword": "클로드 코드"
+   "keyword": "클로드 코드",
+   "descHash": "1b8a558cce87",
+   "series": null
   }
  },
  "BcLW4RF6_Ts": {
-  "at": "2026-12-02T00:42:03+09:00",
+  "at": "2026-12-07T13:12:45+09:00",
   "old": {
    "title": "🔒 Gemini 대화 사람이 읽는다? 끄는 법",
    "description": "🔒 Gemini 대화, 사람이 읽을 수도? 끄는 법\n\nGemini 대화 일부는 사람 검수자가 볼 수 있다고 구글 공식 안내에 나와 있어요. Keep Activity를 끄면 앞으로의 대화는 개선용 검수에서 빠져요.\n\n✅ 순서:\n1. 구글 활동 페이지(myactivity.google.com/product/gemini) 열기\n2. Keep Activity 끄기\n\n⚠️ 끈 뒤의 대화도 72시간은 보관돼요. 이미 검수된 대화는 지워도 최대 3년 남아요. 끄면 일부 연결 앱은 쓸 수 없어요.\n\n직접 확인: 구글 공식 Gemini 개인정보 허브(2026.11.17)를 직접 열어 확인했어요. 설정 화면은 로그인이 필요해 녹화하지 못했어요.\n\n회사 얘기를 Gemini에 쓰는 동료한테 보내 주세요!\n\n출처: support.google.com/gemini · SHIFT 직접 확인\n\n#SHIFTAI #Gemini #개인정보 #AI꿀팁 #직장인AI\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -191,11 +213,13 @@
   },
   "new": {
    "title": "🔒 Gemini 대화 사람이 읽는다? 끄는 법",
-   "keyword": "제미나이"
+   "keyword": "제미나이",
+   "descHash": "ce1b9fcbbeeb",
+   "series": null
   }
  },
  "ejf9MwH4Bpk": {
-  "at": "2026-12-02T00:42:04+09:00",
+  "at": "2026-12-07T13:12:46+09:00",
   "old": {
    "title": "이 사진 AI가 만든 걸까? Gemini로 확인 🔍",
    "description": "🔍 이 사진, AI가 만든 걸까? Gemini로 확인\n\nGemini에 사진을 올리고 \"AI로 만든 거야?\"라고 물으면, 구글 AI로 만든 사진인지 알려줘요. 구글 AI가 사진에 넣는 보이지 않는 워터마크(SynthID)를 찾아 주는 방식이에요.\n단, 구글 AI로 만든 것만 알아봐요. 못 찾았다고 진짜 사진이라는 뜻은 아니에요(다른 AI가 만들었을 수 있어요).\n\n📋 복사해서 쓰세요:\n이 사진이 AI로 만들어진 건지 확인해 줘.\n\n✅ 순서:\n1. gemini.google.com 접속·로그인\n2. 파일 추가로 사진 1장 올리기\n3. 위 문장 그대로 물어보기\n4. 답에 나온 문구 그대로 읽기\n\n⚠️ 조건: 개인 계정 또는 Workspace 계정, 사진은 24시간에 약 10번, 파일 100MB 이하. 요금제는 도움말에 안내가 없어요.\n\nAI 사진에 속은 적 있으세요? 있다 / 없다 댓글로 알려 주세요.\nSNS 사진 잘 믿는 친구한테 보내 주세요.\n\n출처: support.google.com/gemini · SHIFT 직접 확인 (2026.11.16, 공식 도움말 기준)\n\n#SHIFTAI #Gemini #AI사진 #SynthID #AI꿀팁\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -207,11 +231,13 @@
   },
   "new": {
    "title": "이 사진 AI가 만든 걸까? Gemini로 확인 🔍",
-   "keyword": "제미나이"
+   "keyword": "제미나이",
+   "descHash": "6f89254c0939",
+   "series": null
   }
  },
  "bV2qTnC_u9E": {
-  "at": "2026-12-02T00:42:05+09:00",
+  "at": "2026-12-07T13:12:49+09:00",
   "old": {
    "title": "긴 PDF 2분 한국어 오디오로 듣기 🎧",
    "description": "🎧 긴 PDF, 2분 한국어 오디오로 듣기\n\n구글 Gemini Notebook(7월에 이름이 바뀐 예전 NotebookLM)에 PDF를 올리고 Audio Overview에서 'The Brief'를 고르면, 한 명이 문서의 핵심을 2분 안쪽으로 읽어 줘요. 언어는 80개 넘게 지원하고 한국어도 있어요.\n\n📋 프롬프트 칸에 넣을 문장:\n결정할 것과 숫자 위주로 핵심만 짚어 줘.\n\n✅ 순서:\n1. 새 노트북에 PDF 올리기\n2. Studio에서 Audio Overview 누르기\n3. 언어는 한국어, 형식은 The Brief 고르기\n4. 프롬프트 칸에 위 문장 넣고 생성 → 출근길에 재생\n\n무료 계정도 쓸 수 있지만 사용 한도 안에서만 돼요(5시간마다 다시 채워져요). 길이 조절은 도움말에 '영어만'이라고 적혀 있어요.\n\n긴 보고서·계약서를 받아 놓고 못 읽은 게 있으세요? 저장해 두고 출근길에 써 보세요.\n\n직접 확인: 공식 도움말 3개 페이지(2026-11-13 기준)를 직접 열어 확인했어요. 구글 화면은 직접 녹화하지 못해 도움말 화면으로 보여 드려요.\n출처: support.google.com/gemininotebook · SHIFT 직접 확인\n\n#SHIFTAI #Gemini노트북 #NotebookLM #AI꿀팁 #직장인\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -223,11 +249,13 @@
   },
   "new": {
    "title": "긴 PDF 2분 한국어 오디오로 듣기 🎧",
-   "keyword": "제미나이"
+   "keyword": "제미나이",
+   "descHash": "e3f3a7361e43",
+   "series": "직장인 AI 업무 꿀팁"
   }
  },
  "pziTj7bH1uo": {
-  "at": "2026-12-02T00:42:07+09:00",
+  "at": "2026-12-07T13:12:51+09:00",
   "old": {
    "title": "고객 번호 AI에 올리기 전 개인정보 가리기 🔒",
    "description": "AI에 고객 번호 올리기 전, 개인정보 가리기 🔒\n\n고객 명단을 AI로 정리하기 전에, 전화번호·이메일을 [전화번호1] 같은 이름표로 먼저 가려 봤어요.\nAI가 준 답은 원래 값으로 되돌릴 수 있어요. 이름·주소는 '직접 가릴 말'에 적어야 가려져요.\n글은 내 브라우저 안에서만 처리돼요.\n\n직접 확인: 전화번호 → [전화번호1], 이메일 → [이메일1]로 바뀜(시연용 가짜 예시 글)\n\n여러분은 지금 AI에 고객 자료를 그대로 올리세요, 가리고 올리세요?\n고객 자료 정리하는 동료한테 보내 주세요.\n\n무료 도구: 프로필 링크 → 무료 도구 → 개인정보 자동 가리기 (shiftaimagazine.com/tools/redact)\n\n출처: SHIFT AI 무료 도구 · 직접 시연\n\n#SHIFTAI #개인정보 #AI활용 #직장인 #업무자동화\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -239,11 +267,13 @@
   },
   "new": {
    "title": "고객 번호 AI에 올리기 전 개인정보 가리기 🔒",
-   "keyword": null
+   "keyword": null,
+   "descHash": "b0386c2926a7",
+   "series": "직장인 AI 업무 꿀팁"
   }
  },
  "mtv-GhkQhik": {
-  "at": "2026-12-02T00:42:08+09:00",
+  "at": "2026-12-07T13:12:54+09:00",
   "old": {
    "title": "AI 보고서 숫자, 근거 없으면 지우게 시키는 한 줄 📝",
    "description": "AI 보고서 숫자, 근거 없으면 지우게 시키기 📝\n\nAI한테 보고서를 그냥 시키면 자료에 없는 전망 숫자까지 넣어요.\n\"인용을 못 찾은 문장은 지우고 [ ]로 표시해 줘\" 한 줄을 붙이면, 근거 없는 문장을 스스로 지워요.\nClaude 공식 문서에 나온 방법이고, 무료 웹 채팅에서도 돼요. 다만 완벽하진 않으니 중요한 숫자는 다시 확인하세요.\n\n직접 확인: 가상 매출 메모 5줄로 Claude Sonnet 5.5 에 시켜 보니, 원인·전망 두 문장이 [ ]로 지워졌어요.\n\n복사해 갈 문장 👇\n위 자료만 근거로 보고서 초안을 써 줘. 그다음 문장마다 근거가 되는 원문 인용을 찾고, 찾지 못한 문장은 지우고 [ ]로 표시해 줘. 모르면 모른다고 말해 줘.\n\nAI 보고서, 그대로 올려요? 한 번 확인해요?\n보고서 쓰는 날 꺼내 보게 저장해 두세요.\n\n출처: platform.claude.com · SHIFT 직접 확인\nhttps://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations\n\n#SHIFTAI #칼퇴AI #Claude #보고서작성 #AI활용\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -255,11 +285,13 @@
   },
   "new": {
    "title": "AI 보고서 숫자, 근거 없으면 지우게 시키는 한 줄 📝",
-   "keyword": null
+   "keyword": null,
+   "descHash": "9700391326cf",
+   "series": "직장인 AI 업무 꿀팁"
   }
  },
  "-aTJCZiNehQ": {
-  "at": "2026-12-02T00:42:10+09:00",
+  "at": "2026-12-07T13:12:55+09:00",
   "old": {
    "title": "셀카 한 장이 90년대 영화로 📸 Gemini 직접 해 봄",
    "description": "셀카 한 장을 90년대 영화 장면으로 📸 Gemini에 직접 해 봤어요\n\nGemini에 사진을 올리고 아래 문장 1을 붙여 보냈어요.\n첫 결과가 밋밋하면 문장 2를 한 줄 더 보내면 돼요. 저희는 두 번째에서 확 달라졌어요.\n\n▶ 문장 1\nTurn this photo into a still from a 1990s movie. Keep her face, hairstyle and outfit exactly the same (brown and light-blue striped knit sweater, brown pleated skirt, white knee socks, black boots). Shot on 35mm film: soft grain, slightly faded warm colors, golden-hour sunset light from the side, gentle wind lifting her long hair. Keep the same alley background with a nostalgic, dreamy 90s film mood. Vertical 3:4 photo.\n(괄호 안 옷 설명은 내 사진 옷으로 바꾸세요)\n\n▶ 문장 2\nMake the 90s film look much stronger: heavy film grain, warm orange sunset glow filling the alley, faded retro color grading like an old Hong Kong movie, soft light leaks. Keep her face the same.\n\n여러분 사진은 어떤 분위기로 바꿔 보고 싶으세요? 🎞\n저장해 두고 셀카 좋아하는 친구한테 보내 주세요.\n\n직접 확인: SHIFT AI 직접 실험 · Gemini Flash (2026-11-08)\n예시 사진: AI로 만든 인물 사진 (실존 인물 아님)\n\n#SHIFTAI #AI꿀팁 #Gemini #제미나이 #프롬프트 #90년대 #필름사진\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -271,11 +303,13 @@
   },
   "new": {
    "title": "셀카 한 장이 90년대 영화로 📸 Gemini 직접 해 봄",
-   "keyword": "제미나이"
+   "keyword": "제미나이",
+   "descHash": "7eb67ded24e0",
+   "series": null
   }
  },
  "wynZFGZ-1cw": {
-  "at": "2026-12-02T00:42:12+09:00",
+  "at": "2026-12-07T13:12:57+09:00",
   "old": {
    "title": "무료 중국 AI가 해킹 코드를 짠다 GLM-5.3 😨",
    "description": "무료 중국 AI GLM-5.3, 해킹 코드를 짠다 😨\n\n중국 Z.ai가 무료로 공개한 GLM-5.3, Anthropic이 시험해 보니 해킹 실력이 Claude Mythos Preview와 비슷했대요.\n해킹 부탁을 거절하는 장치는 간단한 수법에 64~100% 뚫렸고(모의 시험),\n전문가가 이 AI로 '접속만 해도 파일을 읽어 가는 웹페이지'까지 만들었어요.\n\n브라우저 업데이트, 바로 하는 편? 미루는 편?\n업데이트 알림 계속 미루는 친구한테 보내 주세요.\n\n직접 확인: Anthropic 보고서와 Hugging Face 공개 페이지를 직접 열어 봤어요.\n출처: Anthropic Frontier Red Team · WIRED 보도\nhttps://www.anthropic.com/research/glm-5-3-and-the-spread-of-advanced-cyber-capabilities\n\n#SHIFTAI #GLM #AI보안 #해킹 #오늘의AI\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -287,11 +321,13 @@
   },
   "new": {
    "title": "무료 중국 AI가 해킹 코드를 짠다 GLM-5.3 😨",
-   "keyword": "클로드"
+   "keyword": "클로드",
+   "descHash": "8979a981f7c2",
+   "series": null
   }
  },
  "jknM-2ggtn0": {
-  "at": "2026-12-02T00:42:13+09:00",
+  "at": "2026-12-07T13:12:59+09:00",
   "old": {
    "title": "AI 답에서 인사말 빼는 스킬 하나 ✂️",
    "description": "AI 답 서론 빼는 i-have-adhd 스킬\n\n코딩 AI가 \"좋은 질문이에요\"부터 늘어놓는 게 지쳤다면, 이 스킬을 켜 보세요.\n저장소 예시에서는 '이 파일을 고치세요'부터 시작해 번호 3단계와 다음 할 일 한 줄로 끝나요.\n설치는 영어 한 문장 붙여넣기, 스킬은 MIT 오픈소스(무료)예요. 설치 전에 AGENTS.md는 꼭 읽어 보세요.\n\n직접 확인: 저장소 README의 Before/After 예시와 설치 문장 (GitHub 별 6만 개, 2026-11-07 확인)\n\n코딩 AI 답이 길어서 지칠 때가 많나요? 있다 / 없다\nClaude Code 쓰는 개발자 친구한테 보내 주세요.\n\n출처: github.com/ayghri/i-have-adhd · SHIFT 직접 확인\n\n#SHIFTAI #AI꿀팁 #ClaudeCode #GitHub #코딩AI\n\n[ytTitle] AI 답에서 인사말 빼는 스킬 하나 ✂️\n\n🔔 AI 소식은 짧게, 쓰는 법은 끝까지. 검색 말고 SHIFT, 구독해 두세요!\n📰 기사 전문 shiftaimagazine.com\n#Shorts #AI #SHIFTAI",
@@ -303,11 +339,13 @@
   },
   "new": {
    "title": "AI 답에서 인사말 빼는 스킬 하나 ✂️",
-   "keyword": null
+   "keyword": null,
+   "descHash": "8147951d41aa",
+   "series": null
   }
  },
  "l2-SiGpkhFs": {
-  "at": "2026-12-02T00:42:14+09:00",
+  "at": "2026-12-07T13:13:00+09:00",
   "old": {
    "title": "Claude Code 마케팅 스킬 53개 한 줄 설치 📌",
    "description": "Claude Code 마케팅 스킬 53개, 한 줄 설치 📌\n\n카피·SEO·이메일 같은 마케팅 스킬 53개가 GitHub에 무료(MIT)로 올라와 있어요.\n설치하고 \"홈페이지 카피 써 줘\"라고 하면 copywriting 스킬이 맡아요.\n설치 한 줄: npx skills add coreyhaines31/marketingskills (Claude Code는 Pro 이상 유료 요금제)\n\n카피 vs 이메일, 먼저 맡기고 싶은 건?\n\n저장해 두고 쓰세요.\n\n직접 확인: GitHub 저장소와 README 설치 줄을 직접 열어 봄 (2026-11-06 기준 별 58.7k)\n출처: github.com/coreyhaines31/marketingskills · SHIFT 직접 확인\n\n#SHIFTAI #ClaudeCode #마케팅자동화 #AI꿀팁\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
@@ -319,11 +357,13 @@
   },
   "new": {
    "title": "Claude Code 마케팅 스킬 53개 한 줄 설치 📌",
-   "keyword": "클로드 코드"
+   "keyword": "클로드 코드",
+   "descHash": "07ffdd1bfd7b",
+   "series": null
   }
  },
  "RLIQRITqaOY": {
-  "at": "2026-12-02T00:42:16+09:00",
+  "at": "2026-12-07T13:13:02+09:00",
   "old": {
    "title": "포토샵 구독료 안 내는 법, Photopea 💸",
    "description": "포토샵 대신 무료 편집기 Photopea 👀\n\n웹에서 PSD 파일을 여는 무료 편집기예요. 설치 없이 브라우저에서 열고, 광고가 붙는 대신 0원이에요.\n포토샵은 미국 공식 가격표로 월 22.99달러(연간 약정, 월 결제 기준).\n직접 확인: SHIFT 무료 도구에 '포토샵'을 치면 무료 대체 4개가 나오고, Photopea는 '완전 무료 · 광고 표시'로 나왔어요.\n\n포토샵 대신 쓸 만한 건 Photopea? GIMP? 댓글로 알려 주세요.\n포토샵 구독료가 아까운 친구한테 보내 주세요.\n도구: shiftaimagazine.com/tools/free-alternatives (프로필 링크 → 무료 도구)\n\n출처: SHIFT AI 무료 도구 · 직접 시연 · photopea.com · adobe.com (2026.11.05 확인)\n\n#SHIFTAI #Photopea #포토샵무료 #무료프로그램\n\n🔔 매일 AI 화제작·꼭 알아야 할 AI를 30초로 정리해요. 구독해 두세요!\n#Shorts #AI #SHIFTAI",
@@ -335,7 +375,9 @@
   },
   "new": {
    "title": "포토샵 구독료 안 내는 법, Photopea 💸",
-   "keyword": "포토피아"
+   "keyword": "포토피아",
+   "descHash": "70a573570f7f",
+   "series": "공짜 AI 자료·무료 대안"
   }
  },
  "qYr6qCQrL4c": {
@@ -1016,6 +1058,102 @@
   "new": {
    "title": "로봇 좀비 영화, 전부 AI가 찍었다 🧟",
    "keyword": null
+  }
+ },
+ "nG6bf1r8Wd0": {
+  "at": "2026-12-07T13:12:13+09:00",
+  "old": {
+   "title": "이력서 내기 전에, AI 심사위원 3명한테 먼저 떨어뜨려 보는 법 📄",
+   "description": "이력서 내기 전에, AI 심사위원 3명한테 먼저 떨어뜨려 보는 법\n\n📄 취준생이라면, 이력서 내기 전에 AI 탈락 심사단부터\n\n서류에서 떨어져도 이유를 알려 주는 곳은 거의 없죠. 내기 전에 AI한테 '떨어뜨리려는 심사위원' 역할을 시키면, 걸리는 줄을 먼저 찾을 수 있어요.\n\n✅ 이렇게 써 보세요\n1. 이력서·자소서에서 이름·연락처·주소·사진은 지우고 붙여 넣기\n2. \"너는 이 이력서를 떨어뜨리려는 심사위원 3명이야. 각자 탈락 이유를 하나씩만 말해 줘. 숫자가 빠진 건 나한테 먼저 물어봐.\"\n3. AI가 되물으면 진짜 숫자로 답하고, 고친 문장은 내 말투로 다시 다듬기\n\n※ AI 심사는 연습용이에요. 회사마다 기준이 다르니 채용 공고의 자격 요건·우대 사항과 꼭 맞춰 보고, 없는 경험이나 숫자는 AI가 만들어 줘도 쓰지 마세요.\n\n직접 확인: SHIFT가 지어 쓴 가상 이력서로 Claude Opus 5.5에 같은 프롬프트를 넣어 본 결과 · 2026-12-07\n참고: Ladders 'Eye-Tracking Study'(2018) — 서류 첫 검토 평균 7.4초\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n\n#취준생 #이력서 #자소서 #AI활용 #SHIFTAI",
+   "tags": [
+    "AI 활용",
+    "AI활용",
+    "SHIFT AI",
+    "무료 AI",
+    "시프트 AI",
+    "이력서",
+    "자소서",
+    "취준생"
+   ]
+  },
+  "new": {
+   "title": "이력서 내기 전에, AI 심사위원 3명한테 먼저 떨어뜨려 보는 법 📄",
+   "keyword": null,
+   "descHash": "320652e28d03",
+   "series": "대학생·취준생 AI 활용"
+  }
+ },
+ "EVFp50StYMY": {
+  "at": "2026-12-07T13:12:15+09:00",
+  "old": {
+   "title": "연말 자기평가서, 업무 메모 붙여 넣고 AI로 성과 3개 뽑는 법 📝",
+   "description": "연말 자기평가서, 업무 메모 붙여 넣고 AI로 성과 3개 뽑는 법\n\n📝 직장인이라면, 연말 자기평가서 AI로 초안 쓰기\n\n1년 동안 한 일, 자기평가서 쓰려고 하면 막상 기억이 안 나죠. 메일 제목이나 업무 메모를 그대로 모아 AI에 붙이면 성과 초안이 금방 나와요.\n\n✅ 이렇게 써 보세요\n1. 올해 메일 제목·캘린더·업무 메모를 한곳에 모아 붙여 넣기\n2. \"이 메모로 올해 자기평가서 성과 3개를 정리해 줘. 숫자가 빠진 건 나한테 먼저 물어봐.\"\n3. AI가 되물으면 숫자로 답하고, 마지막 문장은 내 말투로 고치기\n\n※ 회사 자료·고객 정보는 지우고 붙이거나, 회사가 허용한 AI만 쓰세요. AI가 숫자를 지어낼 수 있으니 '빠진 건 물어봐'를 꼭 붙이고, 나온 숫자는 내 기록과 맞춰 보세요.\n\n직접 확인: SHIFT가 지어 쓴 마케팅팀 업무 메모 7줄로 Claude Opus 5.5에 같은 프롬프트를 넣어 본 결과 · 2026-12-06\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n\n#직장인 #인사평가 #자기평가 #AI활용 #SHIFTAI",
+   "tags": [
+    "AI 활용",
+    "AI활용",
+    "SHIFT AI",
+    "무료 AI",
+    "시프트 AI",
+    "인사평가",
+    "자기평가",
+    "직장인"
+   ]
+  },
+  "new": {
+   "title": "연말 자기평가서, 업무 메모 붙여 넣고 AI로 성과 3개 뽑는 법 📝",
+   "keyword": null,
+   "descHash": "a4cb511957f4",
+   "series": "직장인 AI 업무 꿀팁"
+  }
+ },
+ "EJ66Pd4DkgU": {
+  "at": "2026-12-07T13:12:17+09:00",
+  "old": {
+   "title": "기말고사 PDF 다시 읽지 마세요, AI한테 예상 문제 내 달라고 하는 법 📚",
+   "description": "기말고사 PDF 다시 읽지 마세요, AI한테 예상 문제 내 달라고 하는 법\n\n📚 대학생이라면, 강의 PDF로 기말 예상 문제 뽑기\n\n같은 글을 공부한 대학생 실험에서, 다시 읽기만 한 쪽은 일주일 뒤 40%, 문제를 풀어 본 쪽은 61%를 기억했어요. 기말 앞두고 PDF만 넘기고 있다면 AI한테 문제를 내 달라고 해 보세요.\n\n✅ 이렇게 써 보세요\n1. 강의 PDF를 AI 채팅에 올리기\n2. \"이 PDF로 기말고사 예상 객관식 10문제 내 줘. 정답은 내가 다 푼 다음에 알려 줘.\"\n3. 다 풀고 채점 → \"틀린 문제만 비슷하게 다시 내 줘\"\n\n※ AI가 낸 문제·정답도 틀릴 수 있어요. 헷갈리면 PDF 몇 쪽 내용인지 같이 물어보세요. 강의 자료를 AI에 올려도 되는지는 학교·교수님 안내를 먼저 확인하세요. ChatGPT 무료 플랜은 파일 올리기가 하루 3개까지예요.\n\n직접 확인: SHIFT가 쓴 강의 노트(심리학개론 '기억과 망각')로 Claude Opus 5.5에 같은 프롬프트를 넣어 본 결과 · 2026-12-05\n출처: Roediger·Karpicke(2006), Psychological Science · 워싱턴대 세인트루이스 발표 · OpenAI 'File Uploads FAQ'\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n\n#기말고사 #대학생 #공부법 #AI활용 #SHIFTAI",
+   "tags": [
+    "AI 활용",
+    "AI활용",
+    "SHIFT AI",
+    "공부법",
+    "기말고사",
+    "대학생",
+    "무료 AI",
+    "시프트 AI"
+   ]
+  },
+  "new": {
+   "title": "기말고사 PDF 다시 읽지 마세요, AI한테 예상 문제 내 달라고 하는 법 📚",
+   "keyword": null,
+   "descHash": "5b366b47c125",
+   "series": "대학생·취준생 AI 활용"
+  }
+ },
+ "vIyhdVSmMTg": {
+  "at": "2026-12-07T13:12:19+09:00",
+  "old": {
+   "title": "캡컷 프로 매달 돈 내세요? 무료 오픈소스 편집기 | 오픈컷(OpenCut) ✂️",
+   "description": "캡컷 프로 매달 돈 내세요? 무료 오픈소스 편집기 | 오픈컷(OpenCut)\n\n✂️ 캡컷 프로에 매달 돈 내고 있다면, 이건 공짜예요\n\n깃허브 별 9만 6천 8백 개(2026-12-04 확인) 받은 오픈소스 영상 편집기 OpenCut(오픈컷)이에요. 저장소 소개부터 '오픈소스 캡컷 대안'이라고 적혀 있어요.\n\n✅ 쓰는 법\n1. opencut.app 열기 (가입·설치 없이 브라우저에서 바로 열려요)\n2. 새 프로젝트 → 영상을 끌어다 놓기\n3. 자르고 자막·스티커·효과 넣기\n4. 오른쪽 위 Export 로 내보내기\n\n※ 아직 베타라 기능이 계속 바뀌고 있어요. 캡컷만큼 템플릿이 많지는 않아요. 자막 자동 생성 언어 목록에 한국어는 아직 없어요(2026-12-04 확인).\n\n직접 확인: opencut.app 에서 새 프로젝트를 열어 편집 화면·메뉴(텍스트·스티커·효과·전환·자막) 확인, github.com/OpenCut-app/OpenCut (MIT, 별 96.8k) · 2026-12-04\n출처: opencut.app · github.com/OpenCut-app/OpenCut\n\n🔔 써 보고 고른 무료 AI 도구·자료, 결과부터 보여 드려요. 검색 말고 SHIFT, 구독해 두세요!\n🛠 무료 도구·튜토리얼 shiftaimagazine.com\n\n#캡컷 #CapCut #영상편집 #무료프로그램 #SHIFTAI",
+   "tags": [
+    "AI 활용",
+    "CapCut",
+    "SHIFT AI",
+    "무료 AI",
+    "무료프로그램",
+    "시프트 AI",
+    "영상편집",
+    "오픈소스",
+    "캡컷",
+    "캡컷 자막 넣는법",
+    "캡컷 편집",
+    "캡컷 편집방법"
+   ]
+  },
+  "new": {
+   "title": "캡컷 프로 매달 돈 내세요? 무료 오픈소스 편집기 | 오픈컷(OpenCut) ✂️",
+   "keyword": "캡컷",
+   "descHash": "09cfb1b73a0d",
+   "series": "공짜 AI 자료·무료 대안"
   }
  }
 }
