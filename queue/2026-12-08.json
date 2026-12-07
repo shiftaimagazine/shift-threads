@@ -31,7 +31,6 @@
   "format": "howto",
   "type": "carousel",
   "topic": "AI Threads",
-  "commons": "File:Thunderbird 102 screenshot.png",
   "parts": [
    "고객 문의 메일 20개, 하나씩 읽고 답장 쓰시나요?\n\n메일 내용을 통째로 붙이고\n아래 프롬프트를 쓰면\n유형별로 묶고, 유형마다 답장 초안까지 나와요.\n\n같은 질문엔 같은 답장을 복사해 쓰면 돼요.\n개인정보는 지우고 붙여 주세요."
   ],
@@ -49,6 +48,10 @@
     "body": "아래 문의 메일을 유형별로 묶어 줘.\n유형마다 건수와 대표 문장 1개,\n그리고 정중한 답장 초안(3문장)을 써 줘.\n급한 건 맨 위에 표시해 줘.\n[메일 내용 붙여넣기]"
    }
   ],
-  "sources": []
+  "sources": [],
+  "shot": {
+   "url": "https://www.thunderbird.net/",
+   "credit": "thunderbird.net"
+  }
  }
 ]
