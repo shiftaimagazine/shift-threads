@@ -12,7 +12,13 @@ const MODE = process.env.MODE || 'post';
 const DRY = /^(1|true)$/.test(process.env.DRY_RUN || '');
 const REPO = process.env.GITHUB_REPOSITORY || 'shiftaimagazine/shift-threads';
 const MAX_PER_RUN = 2;          // 한 번 실행(1시간)에 최대 2개 — 몰아서 올리지 않기
-const STALE_HOURS = 12;         // 예정 시각보다 12시간 넘게 밀린 글은 건너뜀 (11/30 6 → 12: GitHub 가 매시 예약을 하루 3번쯤만 돌려 11:40 글이 버려졌음)
+const STALE_HOURS = 12;         // 예정 시각에서 12시간 안이면 '제때 글' (11/30 6 → 12: GitHub 가 매시 예약을 하루 3번쯤만 돌려 11:40 글이 버려졌음)
+// 2026-12-07: 12/5~12/7 Meta 가 로그인을 끊어 키가 막힌 동안 글 6개가 '시간 지남'으로 버려짐 → 이제는 버리지 않고 '밀린 글'로 기다렸다가
+//   다시 올릴 수 있게 되면 하나씩 올림: 한 번 실행에 1개 · 마지막 글과 2시간 넘게 띄움 · 한국 시간 08~22시에만 · 제때 글이 먼저.
+//   7일보다 오래 밀린 글만 버림(expired).
+const CATCHUP_DAYS = 7;
+const CATCHUP_GAP_HOURS = 2;
+const CATCHUP_KST_HOURS = [8, 22];
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const postedFile = path.join(ROOT, 'posted.json');
 if (!TOKEN) { console.error('THREADS_TOKEN 비밀값이 없습니다.'); process.exit(1); }
@@ -69,15 +75,30 @@ for (const f of fs.readdirSync(path.join(ROOT, 'queue')).filter(f => f.endsWith(
 const now = Date.now();
 const due = items.filter(it => it.id && !posted[it.id] && Date.parse(it.at) <= now).sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
 console.log(`남은 예약 ${items.filter(it => it.id && !posted[it.id]).length}개 · 지금 올릴 글 ${due.length}개`);
-// 시간이 너무 지난 글은 API 없이 바로 정리
-for (const it of due) if (now - Date.parse(it.at) > STALE_HOURS * 3600e3) { posted[it.id] = { status: 'expired', at: new Date().toISOString() }; console.log(`건너뜀(시간 지남): ${it.id}`); }
-const todo = due.filter(it => !posted[it.id]);
+// 5일 넘게 밀린 글만 API 없이 정리
+for (const it of due) if (now - Date.parse(it.at) > CATCHUP_DAYS * 86400e3) { posted[it.id] = { status: 'expired', at: new Date().toISOString() }; console.log(`건너뜀(시간 지남, ${CATCHUP_DAYS}일 넘음): ${it.id}`); }
+const fresh = due.filter(it => !posted[it.id] && now - Date.parse(it.at) <= STALE_HOURS * 3600e3);
+const late = due.filter(it => !posted[it.id] && now - Date.parse(it.at) > STALE_HOURS * 3600e3);   // 오래된 것부터
+const lastOk = Math.max(0, ...Object.values(posted).filter(p => p && p.status === 'ok' && p.at).map(p => Date.parse(p.at)));
+const kstHour = new Date(now + 9 * 3600e3).getUTCHours();
+const catchupOpen = !fresh.length && kstHour >= CATCHUP_KST_HOURS[0] && kstHour < CATCHUP_KST_HOURS[1] && now - lastOk >= CATCHUP_GAP_HOURS * 3600e3;
+if (late.length) console.log(`밀린 글 ${late.length}개 (${late.map(it => it.id).join(', ')}) — ${catchupOpen ? `이번에 1개(${late[0].id}) 올림` : `이번엔 안 올림(제때 글 ${fresh.length}개 · 한국 ${kstHour}시 · 마지막 글 ${lastOk ? Math.round((now - lastOk) / 36e5 * 10) / 10 + '시간 전' : '없음'})`}`);
+const todo = [...fresh, ...(catchupOpen ? late.slice(0, 1) : [])];
 // 올릴 글이 없으면 API를 한 번도 부르지 않음 (쓸데없는 호출이 계정 차단 사유가 될 수 있음)
 if (MODE !== 'check' && !todo.length) {
   if (!DRY) fs.writeFileSync(postedFile, JSON.stringify(posted, null, 1) + '\n');
   console.log('올릴 글 없음 · API 호출 생략'); process.exit(0);
 }
-const me = await call('GET', '/me', { fields: 'id,username' });
+let me;
+try { me = await call('GET', '/me', { fields: 'id,username' }); }
+catch (e) {
+  // 2026-12-07: 키가 막혀도 기록은 남기고, 사람이 읽을 이유를 한 줄로 (글은 버리지 않고 기다림)
+  if (!DRY) fs.writeFileSync(postedFile, JSON.stringify(posted, null, 1) + '\n');
+  const cut = /session has been invalidated|validating access token|expired|OAuth|token/i.test(e.message);
+  console.log(cut ? `스레드 연결 끊김: Meta 쪽에서 로그인이 끊겨 키가 막혔어요. 글 ${fresh.length + late.length}개는 버리지 않고 기다려요. 새 키를 THREADS_TOKEN 에 넣으면 다음 실행부터 밀린 글을 하나씩 올려요. (오류: ${e.message})`
+                  : `계정 확인 실패: ${e.message}`);
+  process.exit(1);
+}
 console.log(`계정 확인: @${me.username}`);
 if (MODE === 'check') process.exit(0);
 

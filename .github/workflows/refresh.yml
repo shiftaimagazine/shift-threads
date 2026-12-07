@@ -17,6 +17,8 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
       - name: 인스타 키 갱신 (IG_TOKEN 이 있을 때만)
         if: always()
+        # 12/7: 인스타 자동 게시는 꺼져 있어(10/28) 이 키는 쓰는 곳이 없음 → 실패해도 작업 전체를 실패로 만들지 않음(실패 메일 줄이기)
+        continue-on-error: true
         run: node scripts/refresh-ig.mjs
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
