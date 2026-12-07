@@ -262,6 +262,8 @@ export async function playlistIndex(call, channel) {
       if (!p && create && series.desc) {
         p = await call('playlists?part=snippet,status', { method: 'POST', body: JSON.stringify({ snippet: { title: series.name, description: series.desc, defaultLanguage: 'ko' }, status: { privacyStatus: 'public' } }) });
         lists.push(p); console.log(`   재생목록 새로 만듦: ${series.name} (${p.id})`);
+        memberCache.set(p.id, new Set());
+        await new Promise(r => setTimeout(r, 8000));   // 12/7: 막 만든 재생목록에 바로 넣으면 404 — 잠깐 기다림
       }
       return p?.id || null;
     },
