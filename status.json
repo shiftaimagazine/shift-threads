@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:43:52.820Z",
+ "updated": "2026-12-08T12:26:43.237Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 87,
  "followersHistory": [
@@ -248,7 +248,88 @@
  },
  "tomorrow": {
   "date": "2026-12-09",
-  "posts": [],
+  "posts": [
+   {
+    "id": "2026-12-09-0736-howto",
+    "at": "2026-12-09T07:36:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요? 파일을 ChatGPT·클로드·제미나이에 올리고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-0736-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-0736-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://shiftaimagazine.com/tutorial/excel-data-analysis/",
+     "https://support.google.com/gemini/answer/14903178",
+     "https://support.claude.com/en/articles/8241126-uploading-files-to-claude"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요?\n\n파일을 ChatGPT·클로드·제미나이에 올리고\n아래 프롬프트만 붙이면\n월별·지역별 요약표와 차트,\n튀는 숫자 목록까지 나와요.\n\n숫자 두세 개는 원본과 꼭 맞춰 보세요.\n저장해 두고 써 보세요.",
+     "자세한 순서: https://shiftaimagazine.com/tutorial/excel-data-analysis/?utm_source=threads"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "실적 엑셀을\n==차트==까지 한 번에",
+      "sub": "요약표·차트·튀는 숫자 찾기"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "실적 분석 프롬프트",
+      "body": "[날짜]를 월별로, [지역]별 [매출]\n합계·건수·평균을 표로 만들고\n추세는 꺾은선, 비교는 막대로 그려 줘.\n튀는 값은 행 번호와 기준을 적어 줘.\n※ 고객 이름·연락처는 지운 사본으로"
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-09-1137-howto",
+    "at": "2026-12-09T11:37:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "연말 자기평가서, 1년 치 한 일이 기억 안 나시나요? 올해 메일 제목·캘린더·업무 메모를",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-1137-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-1137-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://shiftaimagazine.com/tutorial/year-end-self-review/"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "연말 자기평가서, 1년 치 한 일이 기억 안 나시나요?\n\n올해 메일 제목·캘린더·업무 메모를\n통째로 붙이고 아래 한 줄을 쓰면\n성과 3개가 숫자와 함께 정리돼요.\n\n숫자가 빠진 건 AI가 먼저 되물어요.\n회사·고객·동료 이름은 지우고 붙이세요.",
+     "자세한 순서: https://shiftaimagazine.com/tutorial/year-end-self-review/?utm_source=threads"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "자기평가서\n==메모==로 초안 쓰기",
+      "sub": "메일 제목·캘린더로 성과 3개"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "성과 정리 프롬프트",
+      "body": "아래 메모로 올해 자기평가서\n성과 3개를 정리해 줘.\n성과마다 한 줄 제목과 바뀐 숫자,\n**숫자가 빠진 건 나한테 먼저 물어봐.**\n[메일 제목·일정·메모 붙여넣기]"
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
   "reels": []
  },
  "comments": {
@@ -456,15 +537,28 @@
   },
   {
    "date": "2026-12-09",
-   "total": 0,
+   "total": 2,
    "ok": 0,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
-   "needCards": 0,
-   "cardsReady": 0,
-   "times": [],
+   "scheduled": 2,
+   "needCards": 2,
+   "cardsReady": 2,
+   "times": [
+    {
+     "at": "2026-12-09T07:36:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    },
+    {
+     "at": "2026-12-09T11:37:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    }
+   ],
    "reels": []
   }
  ],
