@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T15:34:49+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-08T21:25:58+09:00",
+ "message": "12-08T21:25 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -38,6 +38,15 @@
    "status": "scheduled",
    "videoId": "eTNPpUt9EzY",
    "playlist": "게임 물리 검증",
+   "note": null
+  },
+  {
+   "key": "2026-12-09/1800",
+   "title": "마크 황금 사과 하나를 진짜 금으로 치면, 서울 아파트 약 2,025채 값이에요 🍎",
+   "at": "2026-12-09T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "SuFVE_lE0Ps",
+   "playlist": "게임 가계부",
    "note": null
   }
  ]
