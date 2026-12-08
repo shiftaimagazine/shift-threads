@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:43:32.598Z",
+ "updated": "2026-12-08T06:53:08.809Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 87,
  "followersHistory": [
@@ -162,6 +162,10 @@
   {
    "date": "2026-12-07",
    "followers": 87
+  },
+  {
+   "date": "2026-12-08",
+   "followers": 87
   }
  ],
  "today": {
@@ -179,9 +183,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-08-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-08-0738-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 834,
+    "likes": 2,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -215,9 +219,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-08-1139-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-08-1139-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 11,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -467,12 +471,21 @@
  "top": [
   {
    "hook": "캡처한 표나 PDF 글자, 일일이 다시 치고 계신가요?",
-   "views": 2033,
+   "views": 2035,
    "likes": 4,
    "replies": 1,
    "reposts": 1,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DggqJCTDW2U",
    "at": "2026-12-04T02:43:32+0000"
+  },
+  {
+   "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요?",
+   "views": 834,
+   "likes": 2,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dgqh36vD_vS",
+   "at": "2026-12-07T22:43:42+0000"
   },
   {
    "hook": "긴 문서 읽다가 중요한 걸 놓치신 적 있나요?",
@@ -485,7 +498,7 @@
   },
   {
    "hook": "보고 들어가기 전, 상사 질문 뭐가 나올지 걱정되셨나요?",
-   "views": 258,
+   "views": 259,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -494,21 +507,12 @@
   },
   {
    "hook": "금요일 오후, 주간보고 뭐 썼는지 기억 안 나시나요?",
-   "views": 189,
+   "views": 190,
    "likes": 1,
    "replies": 2,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DghaPXuGzh0",
    "at": "2026-12-04T09:43:50+0000"
-  },
-  {
-   "hook": "답장 안 오는 거래처, 독촉 메일 쓰다 지우셨나요?",
-   "views": 66,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgbNgP4APbw",
-   "at": "2026-12-01T23:57:07+0000"
   }
  ]
 }
