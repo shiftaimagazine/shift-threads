@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:53:08.809Z",
+ "updated": "2026-12-08T07:42:26.574Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 87,
  "followersHistory": [
@@ -353,10 +353,10 @@
   {
    "date": "2026-12-05",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
-   "waiting": 1,
+   "waiting": 0,
    "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
@@ -370,7 +370,7 @@
     {
      "at": "2026-12-05T11:39:00+09:00",
      "format": "howto",
-     "status": "waiting",
+     "status": "ok",
      "cards": 2
     }
    ],
