@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:48:07.549Z",
+ "updated": "2026-12-08T22:43:23.689Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 87,
  "followersHistory": [
@@ -177,8 +177,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요? 파일을 ChatGPT·클로드·제미나이에 올리고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgtGnmWlDNK",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-0736-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-0736-howto/02.png"
@@ -439,18 +439,18 @@
   {
    "date": "2026-12-09",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-09T07:36:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
