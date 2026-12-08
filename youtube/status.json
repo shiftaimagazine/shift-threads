@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T21:18:27+09:00",
- "message": "12-08T21:18 쇼츠 1편 예약",
+ "updated": "2026-12-08T21:48:46+09:00",
+ "message": "12-08T21:48 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -17,6 +17,16 @@
    "title": "면접 1분 자기소개, AI 프롬프트 레벨 1·2·3 비교 🎤",
    "status": "scheduled",
    "videoId": "nOC9_S_obCI",
+   "note": null
+  },
+  {
+   "date": "2026-12-09",
+   "at": "2026-12-09T10:00:00+09:00",
+   "slot": "10:00",
+   "kind": "new",
+   "title": "느린 노트북, 수리 맡기기 전에 AI한테 먼저 점검시키는 법 💻",
+   "status": "scheduled",
+   "videoId": "XMEf54GVgB8",
    "note": null
   }
  ]
