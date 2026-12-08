@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T16:49:50+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2026-12-08T21:18:27+09:00",
+ "message": "12-08T21:18 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -8,5 +8,16 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": []
+ "items": [
+  {
+   "date": "2026-12-08",
+   "at": "2026-12-08T22:30:00+09:00",
+   "slot": "21:00",
+   "kind": "new",
+   "title": "면접 1분 자기소개, AI 프롬프트 레벨 1·2·3 비교 🎤",
+   "status": "scheduled",
+   "videoId": "nOC9_S_obCI",
+   "note": null
+  }
+ ]
 }
