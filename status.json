@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T04:48:23.066Z",
+ "updated": "2026-12-09T05:00:20.114Z",
  "repo": "shiftaimagazine/shift-threads",
- "followers": 87,
+ "followers": 91,
  "followersHistory": [
   {
    "date": "2026-10-26",
@@ -166,6 +166,10 @@
   {
    "date": "2026-12-08",
    "followers": 87
+  },
+  {
+   "date": "2026-12-09",
+   "followers": 91
   }
  ],
  "today": {
@@ -183,9 +187,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-0736-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-0736-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 452,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://shiftaimagazine.com/tutorial/excel-data-analysis/",
      "https://support.google.com/gemini/answer/14903178",
@@ -224,9 +228,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-1137-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-1137-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 187,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://shiftaimagazine.com/tutorial/year-end-self-review/"
     ],
@@ -479,7 +483,7 @@
  "top": [
   {
    "hook": "캡처한 표나 PDF 글자, 일일이 다시 치고 계신가요?",
-   "views": 2035,
+   "views": 2036,
    "likes": 4,
    "replies": 1,
    "reposts": 1,
@@ -488,16 +492,25 @@
   },
   {
    "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요?",
-   "views": 834,
-   "likes": 2,
+   "views": 1347,
+   "likes": 3,
    "replies": 0,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dgqh36vD_vS",
    "at": "2026-12-07T22:43:42+0000"
   },
   {
+   "hook": "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요?",
+   "views": 452,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgtGnmWlDNK",
+   "at": "2026-12-08T22:43:06+0000"
+  },
+  {
    "hook": "긴 문서 읽다가 중요한 걸 놓치신 적 있나요?",
-   "views": 418,
+   "views": 419,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -506,21 +519,12 @@
   },
   {
    "hook": "보고 들어가기 전, 상사 질문 뭐가 나올지 걱정되셨나요?",
-   "views": 259,
+   "views": 260,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DggOsvOicUZ",
    "at": "2026-12-03T22:43:44+0000"
-  },
-  {
-   "hook": "금요일 오후, 주간보고 뭐 썼는지 기억 안 나시나요?",
-   "views": 190,
-   "likes": 1,
-   "replies": 2,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DghaPXuGzh0",
-   "at": "2026-12-04T09:43:50+0000"
   }
  ]
 }
