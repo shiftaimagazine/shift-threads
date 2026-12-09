@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T13:22:34+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-09T22:44:39+09:00",
+ "message": "12-09T22:44 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -23,30 +23,21 @@
    "note": null
   },
   {
-   "key": "2026-12-07/1800",
-   "title": "마크 철 골렘 한 마리, 고철로 팔면 약 1,134만 원이에요 🪨",
-   "at": "2026-12-07T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "KvBdGe48Dlo",
-   "playlist": "게임 가계부",
-   "note": null
-  },
-  {
-   "key": "2026-12-07/1800+2",
-   "title": "포켓몬 코스모움, 손바닥만 한데 같은 크기 금보다 약 99배 무거워요 🌌",
-   "at": "2026-12-09T12:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "eTNPpUt9EzY",
-   "playlist": "게임 물리 검증",
-   "note": null
-  },
-  {
    "key": "2026-12-09/1800",
    "title": "마크 황금 사과 하나를 진짜 금으로 치면, 서울 아파트 약 2,025채 값이에요 🍎",
    "at": "2026-12-09T18:00:00+09:00",
    "status": "scheduled",
    "videoId": "SuFVE_lE0Ps",
    "playlist": "게임 가계부",
+   "note": null
+  },
+  {
+   "key": "2026-12-10/1800",
+   "title": "잠만보(460kg)가 우리 집 거실에 누우면? 버텨요 🛋️",
+   "at": "2026-12-10T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "M8O4SM4_GS4",
+   "playlist": "게임 물리 검증",
    "note": null
   }
  ]
