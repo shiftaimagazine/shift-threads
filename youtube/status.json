@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T22:29:15+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2026-12-10T03:21:45+09:00",
+ "message": "12-10T03:21 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -10,13 +10,13 @@
  "via": "youtube-api",
  "items": [
   {
-   "date": "2026-12-09",
-   "at": "2026-12-09T10:00:00+09:00",
+   "date": "2026-12-10",
+   "at": "2026-12-10T10:00:00+09:00",
    "slot": "10:00",
    "kind": "new",
-   "title": "느린 노트북, 수리 맡기기 전에 AI한테 먼저 점검시키는 법 💻",
+   "title": "조별과제 회의록, 녹음 올리고 한 줄이면 끝 📝",
    "status": "scheduled",
-   "videoId": "XMEf54GVgB8",
+   "videoId": "a1bZvM7CI80",
    "note": null
   }
  ]
