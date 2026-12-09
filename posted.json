@@ -1061,5 +1061,17 @@
   "link": "https://www.threads.com/@shift_ai_magazine/post/DguSKyGFjpA",
   "type": "carousel",
   "topic": "AI Threads"
+ },
+ "2026-12-10-0735-howto": {
+  "status": "ok",
+  "at": "2026-12-09T22:43:29.519Z",
+  "ids": [
+   "18035839823885315",
+   "18083614637739591"
+  ],
+  "link": "https://www.threads.com/@shift_ai_magazine/post/DgvraOzlIbd",
+  "type": "image",
+  "topic": "AI Threads",
+  "fallbackFrom": "carousel"
  }
 }
