@@ -1,36 +1,36 @@
 {
- "updated": "2026-12-08T06:54:40.551Z",
+ "updated": "2026-12-09T05:06:42.410Z",
  "note": "스레드 최근 14일 실용 팁 조회 상위 5개 — 릴스·쇼츠(T 형식) 주제 후보",
  "tips": [
   {
    "id": "2026-12-04-1141-howto",
    "date": "2026-12-04",
    "hook": "캡처한 표나 PDF 글자, 일일이 다시 치고 계신가요?",
-   "views": 2035,
+   "views": 2036,
    "likes": 4,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DggqJCTDW2U"
-  },
-  {
-   "id": "2026-11-27-0739-howto",
-   "date": "2026-11-27",
-   "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
-   "views": 1236,
-   "likes": 3,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgOme5NDKtc"
   },
   {
    "id": "2026-12-08-0738-howto",
    "date": "2026-12-08",
    "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요?",
-   "views": 834,
-   "likes": 2,
+   "views": 1347,
+   "likes": 3,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dgqh36vD_vS"
+  },
+  {
+   "id": "2026-11-27-0739-howto",
+   "date": "2026-11-27",
+   "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
+   "views": 1245,
+   "likes": 3,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgOme5NDKtc"
   },
   {
    "id": "2026-11-29-0738-howto",
    "date": "2026-11-29",
    "hook": "회의 끝나고 회의록 정리, 30분 쓰셨나요?",
-   "views": 669,
+   "views": 670,
    "likes": 4,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgTq-CjmxMo"
   },
