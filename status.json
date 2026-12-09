@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:43:23.689Z",
+ "updated": "2026-12-09T02:43:46.367Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 87,
  "followersHistory": [
@@ -218,8 +218,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "연말 자기평가서, 1년 치 한 일이 기억 안 나시나요? 올해 메일 제목·캘린더·업무 메모를",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgtiGuKju5I",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-1137-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-09-1137-howto/02.png"
@@ -439,11 +439,11 @@
   {
    "date": "2026-12-09",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -456,7 +456,7 @@
     {
      "at": "2026-12-09T11:37:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
