@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:43:32.241Z",
+ "updated": "2026-12-09T12:25:47.189Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 91,
  "followersHistory": [
@@ -260,7 +260,86 @@
  },
  "tomorrow": {
   "date": "2026-12-10",
-  "posts": [],
+  "posts": [
+   {
+    "id": "2026-12-10-0735-howto",
+    "at": "2026-12-10T07:35:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "내려온 공문 한 장, 내 할 일이 뭔지 한참 읽으셨나요? 한글 파일을 PDF로 저장해 올리고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-0735-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-0735-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://shiftaimagazine.com/tutorial/hwp-documents/"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "내려온 공문 한 장, 내 할 일이 뭔지 한참 읽으셨나요?\n\n한글 파일을 PDF로 저장해 올리고\n아래 프롬프트를 붙이면\n요청 사항·기한·붙임이 한 장으로 나와요.\n\n날짜와 숫자는 원문과 꼭 맞춰 보세요.\n이름·연락처는 가리고 올리세요.",
+     "자세한 순서: https://shiftaimagazine.com/tutorial/hwp-documents/?utm_source=threads"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "공문 한 장을\n==할 일 표==로",
+      "sub": "요청 사항·기한·붙임 정리"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "공문 요약 프롬프트",
+      "body": "이 공문을 한 장으로 요약해 줘.\n요청 사항(번호), 제출 기한,\n제출 방법, 붙임 목록을 뽑고\n항목마다 원문 문장을 붙여 줘.\n공문에 없는 내용은 쓰지 마."
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-10-1136-howto",
+    "at": "2026-12-10T11:36:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "해외 거래처 영어 메일, 번역기 돌렸더니 어색하셨나요? 한국어로 쓴 답장에",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-1136-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-1136-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://shiftaimagazine.com/tutorial/translate-email/"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "해외 거래처 영어 메일, 번역기 돌렸더니 어색하셨나요?\n\n한국어로 쓴 답장에\n상대·관계·목적만 붙여 영어로 옮기게 하면\n제목까지 비즈니스 말투로 나와요.\n\n금액과 날짜는 원문과 직접 확인하세요.\n저장해 두고 써 보세요.",
+     "자세한 순서: https://shiftaimagazine.com/tutorial/translate-email/?utm_source=threads"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "영어 메일\n==번역투 없이==",
+      "sub": "상대·관계·목적만 붙이면 끝"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "영어 메일 프롬프트",
+      "body": "아래 한국어 답장을 영어 메일로 써 줘.\n상대: [해외 거래처 담당자]\n관계: [두 번째 연락]\n목적: [납기 지연 알리기]\n사과는 한 번만, 짧게. 제목도 함께."
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
   "reels": []
  },
  "comments": {
@@ -468,15 +547,28 @@
   },
   {
    "date": "2026-12-10",
-   "total": 0,
+   "total": 2,
    "ok": 0,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
-   "needCards": 0,
-   "cardsReady": 0,
-   "times": [],
+   "scheduled": 2,
+   "needCards": 2,
+   "cardsReady": 2,
+   "times": [
+    {
+     "at": "2026-12-10T07:35:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    },
+    {
+     "at": "2026-12-10T11:36:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    }
+   ],
    "reels": []
   }
  ],
