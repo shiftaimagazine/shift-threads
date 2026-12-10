@@ -64,6 +64,19 @@ async function publish(params, label = '') {
   if (params.media_type === 'TEXT') await sleep(4000); else { await waitReady(c.id, label || params.media_type); await sleep(5000); }
   return publishId(c.id);
 }
+// 2026-12-11: 12/11 07:37 글의 '자세한 순서' 답글이 Meta 의 'invalid link attachment'(링크 미리보기 실패)로 막혀 본문만 올라감 →
+//   답글은 ① 그대로 → ② 30초 뒤 다시 → ③ 링크 뒤 ?utm… 떼고 → ④ https:// 떼고(미리보기 없이) 순서로 시도
+async function publishReply(text, replyTo) {
+  const tries = [text, text, text.replace(/\?utm_[^\s]*/g, ''), text.replace(/\?utm_[^\s]*/g, '').replace(/https?:\/\//g, '')];
+  let err;
+  for (const [i, t] of tries.entries()) {
+    if (i && t === tries[i - 1] && i !== 1) continue;
+    if (i) await sleep(i === 1 ? 30000 : 5000);
+    try { return await publish({ media_type: 'TEXT', text: t, reply_to_id: replyTo }); }
+    catch (e) { err = e; if (!/link attachment|link preview|invalid link/i.test(e.message)) throw e; console.log(`   답글 링크 미리보기 거부 → 다른 방법으로 다시(${i + 1}/4): ${e.message}`); }
+  }
+  throw err;
+}
 const imgUrl = (id, n) => `https://raw.githubusercontent.com/${REPO}/main/media/${id}/${String(n).padStart(2, '0')}.png`;
 const mediaCount = id => { const d = path.join(ROOT, 'media', id); return fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith('.png')).length : 0; };
 
@@ -84,8 +97,12 @@ const kstHour = new Date(now + 9 * 3600e3).getUTCHours();
 const catchupOpen = !fresh.length && kstHour >= CATCHUP_KST_HOURS[0] && kstHour < CATCHUP_KST_HOURS[1] && now - lastOk >= CATCHUP_GAP_HOURS * 3600e3;
 if (late.length) console.log(`밀린 글 ${late.length}개 (${late.map(it => it.id).join(', ')}) — ${catchupOpen ? `이번에 1개(${late[0].id}) 올림` : `이번엔 안 올림(제때 글 ${fresh.length}개 · 한국 ${kstHour}시 · 마지막 글 ${lastOk ? Math.round((now - lastOk) / 36e5 * 10) / 10 + '시간 전' : '없음'})`}`);
 const todo = [...fresh, ...(catchupOpen ? late.slice(0, 1) : [])];
+// 2026-12-11: 본문은 올라가고 답글만 막힌 글(partial)은 남은 답글만 이어 붙임 (최대 3번, 2일 안)
+const byId = Object.fromEntries(items.filter(it => it.id).map(it => [it.id, it]));
+const resumable = Object.entries(posted).filter(([id, p]) => p && p.status === 'partial' && p.ids?.length && byId[id] && (p.resumeTries || 0) < 3
+  && now - Date.parse(byId[id].at) <= 2 * 86400e3 && (byId[id].parts || []).map(s => String(s).trim()).filter(Boolean).length > p.ids.length);
 // 올릴 글이 없으면 API를 한 번도 부르지 않음 (쓸데없는 호출이 계정 차단 사유가 될 수 있음)
-if (MODE !== 'check' && !todo.length) {
+if (MODE !== 'check' && !todo.length && !resumable.length) {
   if (!DRY) fs.writeFileSync(postedFile, JSON.stringify(posted, null, 1) + '\n');
   console.log('올릴 글 없음 · API 호출 생략'); process.exit(0);
 }
@@ -103,6 +120,22 @@ console.log(`계정 확인: @${me.username}`);
 if (MODE === 'check') process.exit(0);
 
 let count = 0, failed = 0;
+for (const [id, p] of resumable) {
+  const parts = (byId[id].parts || []).map(s => String(s).trim()).filter(Boolean);
+  console.log(`\n── 답글 이어 붙이기: ${id} (올라간 ${p.ids.length}개 · 남은 ${parts.length - p.ids.length}개)`);
+  if (DRY) continue;
+  const ids = [...p.ids];
+  try {
+    for (const t of parts.slice(ids.length)) { await sleep(3000); ids.push(await publishReply(t, ids.at(-1))); }
+    const info = await call('GET', `/${ids[0]}`, { fields: 'permalink,topic_tag' }).catch(() => ({}));
+    posted[id] = { status: 'ok', at: new Date().toISOString(), ids, link: info.permalink || '', type: byId[id].type || 'thread', topic: info.topic_tag || null, resumed: true };
+    console.log(`올림(답글 이어 붙임): ${info.permalink || ids[0]}`);
+  } catch (e) {
+    failed++;
+    posted[id] = { ...p, ids, resumeTries: (p.resumeTries || 0) + 1, error: e.message };
+    console.error(`실패: ${id} 답글 이어 붙이기 — ${e.message}`);
+  }
+}
 for (const it of todo) {
   const mark = (status, extra = {}) => { posted[it.id] = { status, at: new Date().toISOString(), ...extra }; };
   if (count >= MAX_PER_RUN) break;
@@ -136,7 +169,7 @@ for (const it of todo) {
       ids.push(await publish({ media_type: 'TEXT', ...first }));
     }
     // 이어지는 글(타래) — 첫 글 아래 답글로
-    for (const p of parts.slice(1)) { await sleep(3000); ids.push(await publish({ media_type: 'TEXT', text: p, reply_to_id: ids.at(-1) })); }
+    for (const p of parts.slice(1)) { await sleep(3000); ids.push(await publishReply(p, ids.at(-1))); }
     const info = await call('GET', `/${ids[0]}`, { fields: 'permalink,topic_tag' }).catch(() => ({}));
     const link = info.permalink || '';
     mark('ok', { ids, link, type: it._fallback || type, topic: info.topic_tag || null, ...(it._fallback ? { fallbackFrom: type } : {}) });
