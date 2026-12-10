@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T08:17:30.126Z",
+ "updated": "2026-12-10T08:59:55.682Z",
  "repo": "shiftaimagazine/shift-threads",
- "followers": 91,
+ "followers": 90,
  "followersHistory": [
   {
    "date": "2026-10-26",
@@ -170,6 +170,10 @@
   {
    "date": "2026-12-09",
    "followers": 91
+  },
+  {
+   "date": "2026-12-10",
+   "followers": 90
   }
  ],
  "today": {
@@ -187,9 +191,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-0735-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-0735-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 19,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://shiftaimagazine.com/tutorial/hwp-documents/"
     ],
@@ -226,9 +230,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-1136-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-1136-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 114,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://shiftaimagazine.com/tutorial/translate-email/"
     ],
@@ -490,7 +494,7 @@
   },
   {
    "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요?",
-   "views": 1347,
+   "views": 1350,
    "likes": 3,
    "replies": 0,
    "reposts": 0,
@@ -499,12 +503,21 @@
   },
   {
    "hook": "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요?",
-   "views": 452,
+   "views": 684,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 1,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgtGnmWlDNK",
+   "at": "2026-12-08T22:43:06+0000"
+  },
+  {
+   "hook": "연말 자기평가서, 1년 치 한 일이 기억 안 나시나요?",
+   "views": 274,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgtGnmWlDNK",
-   "at": "2026-12-08T22:43:06+0000"
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgtiGuKju5I",
+   "at": "2026-12-09T02:43:27+0000"
   },
   {
    "hook": "보고 들어가기 전, 상사 질문 뭐가 나올지 걱정되셨나요?",
@@ -514,15 +527,6 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DggOsvOicUZ",
    "at": "2026-12-03T22:43:44+0000"
-  },
-  {
-   "hook": "금요일 오후, 주간보고 뭐 썼는지 기억 안 나시나요?",
-   "views": 191,
-   "likes": 1,
-   "replies": 2,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DghaPXuGzh0",
-   "at": "2026-12-04T09:43:50+0000"
   }
  ]
 }
