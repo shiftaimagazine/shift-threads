@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T17:37:02+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-11T01:00:42+09:00",
+ "message": "12-11T01:00 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -38,6 +38,15 @@
    "status": "scheduled",
    "videoId": "M8O4SM4_GS4",
    "playlist": "게임 물리 검증",
+   "note": null
+  },
+  {
+   "key": "2026-12-11/1800",
+   "title": "마크 닭 한 마리가 낳는 알, 진짜 닭 약 240마리 몫이에요 🥚",
+   "at": "2026-12-11T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "upW4y54yIVU",
+   "playlist": null,
    "note": null
   }
  ]
