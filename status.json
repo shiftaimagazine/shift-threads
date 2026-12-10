@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:43:29.568Z",
+ "updated": "2026-12-10T02:43:41.557Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 91,
  "followersHistory": [
@@ -220,8 +220,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "해외 거래처 영어 메일, 번역기 돌렸더니 어색하셨나요? 한국어로 쓴 답장에",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgwG5BsjJtn",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-1136-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-10-1136-howto/02.png"
@@ -441,11 +441,11 @@
   {
    "date": "2026-12-10",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -458,7 +458,7 @@
     {
      "at": "2026-12-10T11:36:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
@@ -507,15 +507,6 @@
    "at": "2026-12-08T22:43:06+0000"
   },
   {
-   "hook": "긴 문서 읽다가 중요한 걸 놓치신 적 있나요?",
-   "views": 419,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dgdp-C7D92B",
-   "at": "2026-12-02T22:44:09+0000"
-  },
-  {
    "hook": "보고 들어가기 전, 상사 질문 뭐가 나올지 걱정되셨나요?",
    "views": 260,
    "likes": 0,
@@ -523,6 +514,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DggOsvOicUZ",
    "at": "2026-12-03T22:43:44+0000"
+  },
+  {
+   "hook": "금요일 오후, 주간보고 뭐 썼는지 기억 안 나시나요?",
+   "views": 191,
+   "likes": 1,
+   "replies": 2,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DghaPXuGzh0",
+   "at": "2026-12-04T09:43:50+0000"
   }
  ]
 }
