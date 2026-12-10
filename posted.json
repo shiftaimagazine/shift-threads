@@ -1086,11 +1086,15 @@
   "topic": "AI Threads"
  },
  "2026-12-11-0737-howto": {
-  "status": "partial",
-  "at": "2026-12-10T22:43:42.276Z",
+  "status": "ok",
+  "at": "2026-12-10T23:00:38.696Z",
   "ids": [
-   "18059675663810900"
+   "18059675663810900",
+   "18378942037211646"
   ],
-  "error": "POST /29086145244357670/threads_publish 실패: The post you're trying to publish has an invalid link attachment."
+  "link": "https://www.threads.com/@shift_ai_magazine/post/DgyQP4oIGkg",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "resumed": true
  }
 }

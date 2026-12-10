@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:43:42.324Z",
+ "updated": "2026-12-10T23:00:38.753Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -185,8 +185,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "경쟁사 조사 보고서, 자료 찾다가 하루가 가셨나요? 딥리서치에 아래처럼 목차까지 정해서 맡기면",
-    "status": "partial",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DgyQP4oIGkg",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-0737-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-0737-howto/02.png"
@@ -445,8 +445,8 @@
   {
    "date": "2026-12-11",
    "total": 2,
-   "ok": 0,
-   "failed": 1,
+   "ok": 1,
+   "failed": 0,
    "expired": 0,
    "waiting": 0,
    "scheduled": 1,
@@ -456,7 +456,7 @@
     {
      "at": "2026-12-11T07:37:00+09:00",
      "format": "howto",
-     "status": "partial",
+     "status": "ok",
      "cards": 2
     },
     {
@@ -520,13 +520,13 @@
    "at": "2026-12-09T02:43:27+0000"
   },
   {
-   "hook": "보고 들어가기 전, 상사 질문 뭐가 나올지 걱정되셨나요?",
-   "views": 260,
-   "likes": 0,
-   "replies": 1,
+   "hook": "금요일 오후, 주간보고 뭐 썼는지 기억 안 나시나요?",
+   "views": 191,
+   "likes": 1,
+   "replies": 2,
    "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DggOsvOicUZ",
-   "at": "2026-12-03T22:43:44+0000"
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DghaPXuGzh0",
+   "at": "2026-12-04T09:43:50+0000"
   }
  ]
 }
