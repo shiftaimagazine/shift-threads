@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:42:56.216Z",
+ "updated": "2026-12-10T12:25:36.811Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -262,7 +262,86 @@
  },
  "tomorrow": {
   "date": "2026-12-11",
-  "posts": [],
+  "posts": [
+   {
+    "id": "2026-12-11-0737-howto",
+    "at": "2026-12-11T07:37:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "경쟁사 조사 보고서, 자료 찾다가 하루가 가셨나요? 딥리서치에 아래처럼 목차까지 정해서 맡기면",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-0737-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-0737-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://shiftaimagazine.com/tutorial/deep-research/"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "경쟁사 조사 보고서, 자료 찾다가 하루가 가셨나요?\n\n딥리서치에 아래처럼 목차까지 정해서 맡기면\n업체별 가격 비교표가 담긴 보고서가 나와요.\n\n숫자마다 출처 링크는 직접 열어 맞춰 보세요.\n저장해 두고 써 보세요.",
+     "자세한 순서: https://shiftaimagazine.com/tutorial/deep-research/?utm_source=threads"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "경쟁사 조사를\n==목차==째로 맡기기",
+      "sub": "딥리서치로 비교표까지"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "딥리서치 프롬프트",
+      "body": "딥리서치로 [시장]을 조사해 줘.\n범위: [한국, 2025~2026년]\n목차: 시장 규모, 업체 5곳 가격 비교표,\n신규 서비스, 소비자 불만, 우리의 틈.\n숫자마다 출처와 날짜를 붙이고\n못 찾은 건 '확인 못 함'으로 남겨 줘."
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-11-1138-howto",
+    "at": "2026-12-11T11:38:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "발표 자료, 첫 슬라이드 앞에서 멈추셨나요? 디자인보다 먼저",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-1138-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-1138-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://shiftaimagazine.com/tutorial/presentation/"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "발표 자료, 첫 슬라이드 앞에서 멈추셨나요?\n\n디자인보다 먼저\n청중과 시간만 알려 주고 아래를 붙이면\n슬라이드별 제목·근거·준비 자료 표가 나와요.\n\n숫자는 AI가 지어내지 않게 '필요한 자료'로만 받아요.",
+     "자세한 순서: https://shiftaimagazine.com/tutorial/presentation/?utm_source=threads"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "발표 자료\n==뼈대==부터 표로",
+      "sub": "슬라이드별 제목·근거·준비물"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "발표 목차 프롬프트",
+      "body": "메시지: [한 문장], 청중: [팀장 5명],\n시간: [10]분. 슬라이드 10장 안쪽으로\n제목(주장 문장) | 근거 | 준비할 자료\n표를 만들어 줘.\n숫자는 지어내지 말고 필요한 자료만 적어 줘."
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
   "reels": []
  },
  "comments": {
@@ -470,15 +549,28 @@
   },
   {
    "date": "2026-12-11",
-   "total": 0,
+   "total": 2,
    "ok": 0,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
-   "needCards": 0,
-   "cardsReady": 0,
-   "times": [],
+   "scheduled": 2,
+   "needCards": 2,
+   "cardsReady": 2,
+   "times": [
+    {
+     "at": "2026-12-11T07:37:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    },
+    {
+     "at": "2026-12-11T11:38:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    }
+   ],
    "reels": []
   }
  ],

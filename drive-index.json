@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-09T12:25:47.255Z",
+ "updated": "2026-12-10T12:25:36.867Z",
  "items": [
-  {
-   "id": "2026-12-07-0738-howto",
-   "date": "2026-12-07",
-   "folder": "0738-howto",
-   "files": [
-    "01.png",
-    "02.png"
-   ],
-   "text": "게시 예정: 2026-12-07 07:38 (쓰레드)\n주제 태그: AI Threads\n\n부탁을 거절해야 하는데 문장이 안 나올 때,\n이 프롬프트를 붙여 보세요.\n\n상황만 적으면 부드러운 거절 문장을\n세 가지 톤으로 만들어 줘요.\n\n저장해 두고 써 보세요.\n",
-   "sig": "2dfa7417714114c7"
-  },
-  {
-   "id": "2026-12-07-1139-howto",
-   "date": "2026-12-07",
-   "folder": "1139-howto",
-   "files": [
-    "01.png",
-    "02.png"
-   ],
-   "text": "게시 예정: 2026-12-07 11:39 (쓰레드)\n주제 태그: AI Threads\n\nAI가 자료에 없는 말을 지어낼까 걱정되셨나요?\n\nGemini Notebook(옛 NotebookLM)은\n내가 올린 자료를 바탕으로 답해요.\n무료로 쓸 수 있고, 노트북 하나에\n소스를 50개까지 넣을 수 있어요.\n\n보고서·매뉴얼 묶음에 먼저 써 보세요.\n\n── 이어지는 답글 1 ──\n출처: Google 공식 블로그 https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/\n한도: https://support.google.com/notebooklm/answer/16213268 (2026.12 기준, 요금제에 따라 달라요)\n",
-   "sig": "1bed9d03d15a66c7"
-  },
   {
    "id": "2026-12-08-0738-howto",
    "date": "2026-12-08",
@@ -88,6 +66,28 @@
    ],
    "text": "게시 예정: 2026-12-10 11:36 (쓰레드)\n주제 태그: AI Threads\n\n해외 거래처 영어 메일, 번역기 돌렸더니 어색하셨나요?\n\n한국어로 쓴 답장에\n상대·관계·목적만 붙여 영어로 옮기게 하면\n제목까지 비즈니스 말투로 나와요.\n\n금액과 날짜는 원문과 직접 확인하세요.\n저장해 두고 써 보세요.\n\n── 이어지는 답글 1 ──\n자세한 순서: https://shiftaimagazine.com/tutorial/translate-email/?utm_source=threads\n",
    "sig": "88429aa749ff40e5"
+  },
+  {
+   "id": "2026-12-11-0737-howto",
+   "date": "2026-12-11",
+   "folder": "0737-howto",
+   "files": [
+    "01.png",
+    "02.png"
+   ],
+   "text": "게시 예정: 2026-12-11 07:37 (쓰레드)\n주제 태그: AI Threads\n\n경쟁사 조사 보고서, 자료 찾다가 하루가 가셨나요?\n\n딥리서치에 아래처럼 목차까지 정해서 맡기면\n업체별 가격 비교표가 담긴 보고서가 나와요.\n\n숫자마다 출처 링크는 직접 열어 맞춰 보세요.\n저장해 두고 써 보세요.\n\n── 이어지는 답글 1 ──\n자세한 순서: https://shiftaimagazine.com/tutorial/deep-research/?utm_source=threads\n",
+   "sig": "1c21450b6b8f1dae"
+  },
+  {
+   "id": "2026-12-11-1138-howto",
+   "date": "2026-12-11",
+   "folder": "1138-howto",
+   "files": [
+    "01.png",
+    "02.png"
+   ],
+   "text": "게시 예정: 2026-12-11 11:38 (쓰레드)\n주제 태그: AI Threads\n\n발표 자료, 첫 슬라이드 앞에서 멈추셨나요?\n\n디자인보다 먼저\n청중과 시간만 알려 주고 아래를 붙이면\n슬라이드별 제목·근거·준비 자료 표가 나와요.\n\n숫자는 AI가 지어내지 않게 '필요한 자료'로만 받아요.\n\n── 이어지는 답글 1 ──\n자세한 순서: https://shiftaimagazine.com/tutorial/presentation/?utm_source=threads\n",
+   "sig": "a6ead0b1b5616eb4"
   }
  ]
 }
