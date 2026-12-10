@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:06:42.410Z",
+ "updated": "2026-12-10T09:04:00.727Z",
  "note": "스레드 최근 14일 실용 팁 조회 상위 5개 — 릴스·쇼츠(T 형식) 주제 후보",
  "tips": [
   {
@@ -14,7 +14,7 @@
    "id": "2026-12-08-0738-howto",
    "date": "2026-12-08",
    "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요?",
-   "views": 1347,
+   "views": 1350,
    "likes": 3,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dgqh36vD_vS"
   },
@@ -22,9 +22,17 @@
    "id": "2026-11-27-0739-howto",
    "date": "2026-11-27",
    "hook": "엑셀·워드·PPT 파일, 무료로 AI가 만들어 줘요.",
-   "views": 1245,
-   "likes": 3,
+   "views": 1249,
+   "likes": 4,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgOme5NDKtc"
+  },
+  {
+   "id": "2026-12-09-0736-howto",
+   "date": "2026-12-09",
+   "hook": "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요?",
+   "views": 684,
+   "likes": 1,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgtGnmWlDNK"
   },
   {
    "id": "2026-11-29-0738-howto",
@@ -33,14 +41,6 @@
    "views": 670,
    "likes": 4,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgTq-CjmxMo"
-  },
-  {
-   "id": "2026-11-28-1138-howto",
-   "date": "2026-11-28",
-   "hook": "AI가 쓴 글, 내 말투가 아니라서 매번 고치시나요?",
-   "views": 456,
-   "likes": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgRPG2OjJHC"
   }
  ]
 }
