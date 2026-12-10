@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:20:45.469Z",
+ "updated": "2026-12-10T22:43:42.324Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -185,7 +185,7 @@
     "format": "howto",
     "type": "carousel",
     "hook": "경쟁사 조사 보고서, 자료 찾다가 하루가 가셨나요? 딥리서치에 아래처럼 목차까지 정해서 맡기면",
-    "status": "scheduled",
+    "status": "partial",
     "link": null,
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-0737-howto/01.png",
@@ -446,17 +446,17 @@
    "date": "2026-12-11",
    "total": 2,
    "ok": 0,
-   "failed": 0,
+   "failed": 1,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-11T07:37:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "partial",
      "cards": 2
     },
     {
