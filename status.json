@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:43:19.233Z",
+ "updated": "2026-12-11T22:43:37.225Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -189,8 +189,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "견적서 두 개, 눈으로 항목 대조하고 계신가요? 두 파일을 같이 올리고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg01CNGD_y-",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-12-0736-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-12-0736-howto/02.png"
@@ -443,18 +443,18 @@
   {
    "date": "2026-12-12",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-12T07:36:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
