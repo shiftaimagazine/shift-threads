@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:43:22.614Z",
+ "updated": "2026-12-11T09:42:54.563Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -484,15 +484,6 @@
  ],
  "top": [
   {
-   "hook": "캡처한 표나 PDF 글자, 일일이 다시 치고 계신가요?",
-   "views": 2036,
-   "likes": 4,
-   "replies": 1,
-   "reposts": 1,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DggqJCTDW2U",
-   "at": "2026-12-04T02:43:32+0000"
-  },
-  {
    "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요?",
    "views": 1350,
    "likes": 3,
@@ -527,6 +518,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DghaPXuGzh0",
    "at": "2026-12-04T09:43:50+0000"
+  },
+  {
+   "hook": "부탁을 거절해야 하는데 문장이 안 나올 때,",
+   "views": 173,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DgoerBOABmu",
+   "at": "2026-12-07T03:37:14+0000"
   }
  ]
 }
