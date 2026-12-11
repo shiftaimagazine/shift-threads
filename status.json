@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:42:54.563Z",
+ "updated": "2026-12-11T10:36:04.615Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -174,6 +174,10 @@
   {
    "date": "2026-12-10",
    "followers": 90
+  },
+  {
+   "date": "2026-12-11",
+   "followers": 90
   }
  ],
  "today": {
@@ -191,9 +195,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-0737-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-0737-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 24,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://shiftaimagazine.com/tutorial/deep-research/"
     ],
@@ -230,9 +234,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-1138-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-11-1138-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 111,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://shiftaimagazine.com/tutorial/presentation/"
     ],
@@ -494,7 +498,7 @@
   },
   {
    "hook": "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요?",
-   "views": 684,
+   "views": 686,
    "likes": 1,
    "replies": 1,
    "reposts": 1,
@@ -503,21 +507,12 @@
   },
   {
    "hook": "연말 자기평가서, 1년 치 한 일이 기억 안 나시나요?",
-   "views": 274,
+   "views": 275,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgtiGuKju5I",
    "at": "2026-12-09T02:43:27+0000"
-  },
-  {
-   "hook": "금요일 오후, 주간보고 뭐 썼는지 기억 안 나시나요?",
-   "views": 191,
-   "likes": 1,
-   "replies": 2,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DghaPXuGzh0",
-   "at": "2026-12-04T09:43:50+0000"
   },
   {
    "hook": "부탁을 거절해야 하는데 문장이 안 나올 때,",
@@ -527,6 +522,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgoerBOABmu",
    "at": "2026-12-07T03:37:14+0000"
+  },
+  {
+   "hook": "타자 느려서 초안이 늦어지세요?",
+   "views": 171,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DguSKyGFjpA",
+   "at": "2026-12-09T09:43:15+0000"
   }
  ]
 }
