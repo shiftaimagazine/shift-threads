@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:25:35.618Z",
+ "updated": "2026-12-12T22:43:30.467Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "고객 명단 정리, '(주)'·'주식회사'·'㈜' 하나씩 고치고 계신가요? 엑셀에서 해당 열만 복사해 붙이고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg3Z1d4GePC",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-13-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-13-0738-howto/02.png"
@@ -447,18 +447,18 @@
   {
    "date": "2026-12-13",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-13T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
