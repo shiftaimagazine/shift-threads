@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:42:42.309Z",
+ "updated": "2026-12-12T10:43:37.314Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -178,6 +178,10 @@
   {
    "date": "2026-12-11",
    "followers": 90
+  },
+  {
+   "date": "2026-12-12",
+   "followers": 90
   }
  ],
  "today": {
@@ -195,9 +199,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-12-0736-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-12-0736-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 211,
+    "likes": 1,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -231,9 +235,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-12-1137-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-12-1137-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 161,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -509,6 +513,15 @@
    "at": "2026-12-09T02:43:27+0000"
   },
   {
+   "hook": "견적서 두 개, 눈으로 항목 대조하고 계신가요?",
+   "views": 211,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg01CNGD_y-",
+   "at": "2026-12-11T22:43:32+0000"
+  },
+  {
    "hook": "부탁을 거절해야 하는데 문장이 안 나올 때,",
    "views": 173,
    "likes": 0,
@@ -516,15 +529,6 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DgoerBOABmu",
    "at": "2026-12-07T03:37:14+0000"
-  },
-  {
-   "hook": "타자 느려서 초안이 늦어지세요?",
-   "views": 171,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DguSKyGFjpA",
-   "at": "2026-12-09T09:43:15+0000"
   }
  ]
 }
