@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:56:20+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2026-12-13T01:00:11+09:00",
+ "message": "12-13T01:00 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -10,13 +10,13 @@
  "via": "youtube-api",
  "items": [
   {
-   "date": "2026-12-12",
-   "at": "2026-12-12T10:00:00+09:00",
+   "date": "2026-12-13",
+   "at": "2026-12-13T10:00:00+09:00",
    "slot": "10:00",
    "kind": "new",
-   "title": "면접 꼬리질문 10개, 자소서만 넣으면 끝 📝",
+   "title": "엉망인 엑셀 명단, 한 줄로 정리 끝 📊",
    "status": "scheduled",
-   "videoId": "EVVA9NDQ5OY",
+   "videoId": "9TP-fMv0wbE",
    "note": null
   }
  ]
