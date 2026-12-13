@@ -1,12 +1,8 @@
 {
- "updated": "2026-12-13T02:43:36.919Z",
+ "updated": "2026-12-13T08:52:46.122Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
-  {
-   "date": "2026-10-26",
-   "followers": 74
-  },
   {
    "date": "2026-10-27",
    "followers": 74
@@ -182,6 +178,10 @@
   {
    "date": "2026-12-12",
    "followers": 90
+  },
+  {
+   "date": "2026-12-13",
+   "followers": 90
   }
  ],
  "today": {
@@ -199,9 +199,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-13-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-13-0738-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 877,
+    "likes": 1,
+    "replies": 1,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -235,9 +235,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-13-1139-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-13-1139-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 68,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -487,7 +487,7 @@
  "top": [
   {
    "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요?",
-   "views": 1350,
+   "views": 1351,
    "likes": 3,
    "replies": 0,
    "reposts": 0,
@@ -495,8 +495,17 @@
    "at": "2026-12-07T22:43:42+0000"
   },
   {
+   "hook": "고객 명단 정리, '(주)'·'주식회사'·'㈜' 하나씩 고치고 계신가요?",
+   "views": 877,
+   "likes": 1,
+   "replies": 1,
+   "reposts": 1,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg3Z1d4GePC",
+   "at": "2026-12-12T22:43:26+0000"
+  },
+  {
    "hook": "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요?",
-   "views": 686,
+   "views": 687,
    "likes": 1,
    "replies": 1,
    "reposts": 1,
@@ -514,21 +523,12 @@
   },
   {
    "hook": "견적서 두 개, 눈으로 항목 대조하고 계신가요?",
-   "views": 211,
+   "views": 233,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg01CNGD_y-",
    "at": "2026-12-11T22:43:32+0000"
-  },
-  {
-   "hook": "부탁을 거절해야 하는데 문장이 안 나올 때,",
-   "views": 173,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgoerBOABmu",
-   "at": "2026-12-07T03:37:14+0000"
   }
  ]
 }
