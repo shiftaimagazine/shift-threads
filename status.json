@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:02:31.625Z",
+ "updated": "2026-12-13T16:43:24.931Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -268,9 +268,16 @@
   "reels": []
  },
  "comments": {
-  "pending": 0,
-  "items": [],
-  "updated": "2026-12-12T17:25:35.563Z"
+  "pending": 1,
+  "items": [
+   {
+    "user": "dojeonwang_ai",
+    "text": "\"엑셀 기능과 활용\n고객관리에 대해  더 자세히 알 수 있을까요?\"",
+    "at": "2026-12-13T00:57:34+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/Dg3Z1d4GePC"
+   }
+  ],
+  "updated": "2026-12-13T16:43:24.889Z"
  },
  "replies": {
   "sent": [
