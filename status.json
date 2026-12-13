@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:03:37.429Z",
+ "updated": "2026-12-13T22:43:37.271Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "출장 가기 전, 예약 메일 뒤져서 일정표 만드시나요? 항공·숙소·미팅 확인 메일을 한꺼번에 붙이고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg5-oHvlvPz",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-14-0735-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-14-0735-howto/02.png"
@@ -530,18 +530,18 @@
   {
    "date": "2026-12-14",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-14T07:35:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
