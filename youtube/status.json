@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-13T23:55:39+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2026-12-14T04:28:47+09:00",
+ "message": "12-14T04:28 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -10,13 +10,13 @@
  "via": "youtube-api",
  "items": [
   {
-   "date": "2026-12-13",
-   "at": "2026-12-13T10:00:00+09:00",
+   "date": "2026-12-14",
+   "at": "2026-12-14T10:00:00+09:00",
    "slot": "10:00",
    "kind": "new",
-   "title": "엉망인 엑셀 명단, 한 줄로 정리 끝 📊",
+   "title": "참고문헌 APA 정리, 링크 붙이고 한 줄 끝 📚",
    "status": "scheduled",
-   "videoId": "9TP-fMv0wbE",
+   "videoId": "gvZqtZDqplE",
    "note": null
   }
  ]
