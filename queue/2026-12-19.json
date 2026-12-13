@@ -1,0 +1,63 @@
+[
+ {
+  "id": "2026-12-19-0738-howto",
+  "at": "2026-12-19T07:38:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "commons": [
+   "File:004 2019 12 09 Bueromaterial.jpg",
+   "File:Stack of Copy Paper.jpg"
+  ],
+  "parts": [
+   "구매 품의서, 견적 받고 나서 양식 채우는 게 더 오래 걸리시나요?\n\n견적서와 '왜 사야 하는지' 메모 몇 줄을 붙이고\n아래 프롬프트를 쓰면\n목적·구매 내용·금액·업체 선정 이유가\n품의서 순서대로 나와요.\n\n금액·수량은 견적서와 꼭 맞춰 보세요.\n저장해 두고 써 보세요."
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "구매 품의서\n==견적서==로 초안",
+    "sub": "목적·금액·선정 이유까지"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "품의서 프롬프트",
+    "body": "아래 견적서와 메모로 구매 품의서를 써 줘.\n순서: 제목 → 목적 → 구매 내용\n(품목·수량·단가·금액 표) →\n업체 선정 이유 → 기대 효과.\n견적서에 없는 숫자는 쓰지 마.\n[견적서·메모 붙여넣기]"
+   }
+  ],
+  "sources": []
+ },
+ {
+  "id": "2026-12-19-1137-howto",
+  "at": "2026-12-19T11:37:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "shot": {
+   "url": "https://shiftaimagazine.com/tutorial/resume-reject-panel/",
+   "credit": "shiftaimagazine.com"
+  },
+  "parts": [
+   "이력서 내기 전에, AI 심사위원 3명에게 먼저 떨어뜨려 보게 하세요.\n\n이름·연락처를 지운 이력서를 붙이고\n아래 프롬프트를 쓰면\n인사팀·팀장·임원이 각자\n탈락 이유를 하나씩 짚어 줘요.\n\n숫자가 빠진 줄은 AI가 먼저 되물어요.\n내 기록 속 진짜 숫자로만 답하세요.",
+   "자세한 순서: https://shiftaimagazine.com/tutorial/resume-reject-panel/?utm_source=threads"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "이력서\n==탈락 심사단==에 먼저",
+    "sub": "떨어뜨릴 이유만 3가지 듣기"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "탈락 심사단 프롬프트",
+    "body": "너는 이 이력서를 떨어뜨리려는\n심사위원 3명이야(인사팀·현업 팀장·임원).\n각자 탈락 이유를 하나씩만 말해 줘.\n숫자가 빠진 건 나한테 먼저 물어봐.\n[이름·연락처 지운 이력서 붙여넣기]"
+   }
+  ],
+  "sources": [
+   "https://shiftaimagazine.com/tutorial/resume-reject-panel/"
+  ]
+ }
+]

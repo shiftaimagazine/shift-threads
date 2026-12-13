@@ -1,0 +1,63 @@
+[
+ {
+  "id": "2026-12-21-0736-howto",
+  "at": "2026-12-21T07:36:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "commons": [
+   "File:European style folders dossiers.jpg",
+   "File:Shelves-of-file-folders.jpg"
+  ],
+  "parts": [
+   "전체 실적 엑셀, 지점별로 잘라서 '다른 이름으로 저장' 12번 하시나요?\n\n원본 파일을 클로드에 올리고\n아래 프롬프트를 쓰면\n지점마다 엑셀 파일이 따로 만들어져요.\n무료 요금제도 돼요.\n\n파일별 행 수가 원본과 맞는지 보세요.\n고객 연락처 열은 지우고 올리세요.",
+   "출처: Claude 도움말 https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "실적 엑셀\n==지점별 파일==로",
+    "sub": "12번 저장하지 않고 한 번에"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "파일 나누기 프롬프트",
+    "body": "올린 엑셀을 [지점] 열 기준으로 나눠서\n지점마다 엑셀 파일을 하나씩 만들어 줘.\n파일 이름은 '지점명_12월 실적'.\n머리글과 열 순서는 원본 그대로,\n마지막에 파일별 행 수 표도 보여 줘."
+   }
+  ],
+  "sources": [
+   "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+  ]
+ },
+ {
+  "id": "2026-12-21-1139-howto",
+  "at": "2026-12-21T11:39:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "commons": [
+   "File:Audience-828584.jpg",
+   "File:Other view of the Commons Seminar audience.JPG"
+  ],
+  "parts": [
+   "외부 교육 다녀와서 결과 보고서, 뭘 배웠는지 벌써 가물가물하신가요?\n\n강의 자료 PDF와 손 메모를 같이 올리고\n아래 프롬프트를 쓰면\n배운 것 3가지와 업무에 쓸 곳까지\n한 장짜리 보고서가 나와요.\n\n강의 자료를 AI에 올려도 되는지 먼저 확인하세요.\n저장해 두고 써 보세요."
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "교육 결과 보고서\n==자료 PDF==로 한 장",
+    "sub": "배운 것 3가지 + 업무에 쓸 곳"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "결과 보고서 프롬프트",
+    "body": "올린 강의 자료와 내 메모로\n교육 결과 보고서를 한 장으로 써 줘.\n순서: 교육 개요(일시·기관은 [ ]) →\n배운 것 3가지 → 업무에 쓸 곳 2가지.\n자료에 없는 내용은 지어내지 마."
+   }
+  ],
+  "sources": []
+ }
+]

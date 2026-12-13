@@ -1,0 +1,76 @@
+[
+ {
+  "id": "2026-12-20-0737-howto",
+  "at": "2026-12-20T07:37:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "commons": [
+   "File:Calendar Image.jpg",
+   "File:Calender.jpg"
+  ],
+  "parts": [
+   "직원 8명 한 달 근무표, 휴무 희망일 맞추다 반나절 가셨나요?\n\n직원 수·하루 필요 인원·희망 휴무일을 적고\n아래 프롬프트를 쓰면\n날짜별 근무표와 사람별 근무일 수가\n같이 나와요.\n\n점검표에 '안 맞음'이 있으면 그 부분만 다시 시키세요.\n저장해 두고 써 보세요."
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "한 달 근무표\n==조건만== 주고 짜기",
+    "sub": "희망 휴무·하루 인원 맞추기"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "근무표 프롬프트",
+    "body": "아래 조건으로 [1월] 근무표를 짜 줘.\n직원 [8명], 하루 [3명]씩 근무,\n연속 근무는 [5일]까지, 희망 휴무일은 꼭 쉬게.\n표 아래에 사람별 근무일 수와\n조건별 맞음/안 맞음 점검표를 붙여 줘.\n[직원별 희망 휴무일 붙여넣기]"
+   }
+  ],
+  "sources": []
+ },
+ {
+  "id": "2026-12-20-1138-howto",
+  "at": "2026-12-20T11:38:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "shot": {
+   "url": "https://shiftaimagazine.com/tools/ai-format/",
+   "credit": "shiftaimagazine.com"
+  },
+  "parts": [
+   "ChatGPT 답을 한글·카톡에 붙였더니 **, ## 기호가 줄줄이 따라오나요?\n\nSHIFT 'AI 답변 서식 정리기'에 붙이고\n붙일 곳만 고르면 기호 없이 복사돼요.\n한글·워드에는 표·굵은 글씨 그대로,\n엑셀에는 칸이 나뉜 표로요.\n\n가입 없고, 글은 브라우저 밖으로 안 나가요.\n저장해 두고 써 보세요.",
+   "바로 쓰기: https://shiftaimagazine.com/tools/ai-format/?utm_source=threads"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Free Tool",
+    "title": "AI 답변 기호\n==한 번에== 정리",
+    "sub": "한글·카톡·엑셀에 맞춰 복사"
+   },
+   {
+    "kind": "list",
+    "label": "따라 하기",
+    "title": "이렇게 해요",
+    "items": [
+     {
+      "h": "AI 답을 통째로 붙여 넣기",
+      "d": "ChatGPT·클로드·제미나이 모두"
+     },
+     {
+      "h": "붙일 곳 고르기",
+      "d": "한글·워드 / 카톡 / 엑셀"
+     },
+     {
+      "h": "복사하기 누르기",
+      "d": "기호는 빠지고 표는 그대로"
+     }
+    ]
+   }
+  ],
+  "sources": [
+   "https://shiftaimagazine.com/tools/ai-format/"
+  ]
+ }
+]

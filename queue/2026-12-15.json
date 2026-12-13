@@ -1,0 +1,63 @@
+[
+ {
+  "id": "2026-12-15-0737-howto",
+  "at": "2026-12-15T07:37:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "shot": {
+   "url": "https://shiftaimagazine.com/tools/excel-merge/",
+   "credit": "shiftaimagazine.com"
+  },
+  "parts": [
+   "팀별로 받은 엑셀 7개, 양식이 다 달라서 복붙하고 계신가요?\n\n파일을 AI 채팅에 한꺼번에 올리고\n아래 프롬프트를 쓰면\n열 이름을 맞춘 취합표 하나가 나와요.\n어느 파일에서 온 줄인지도 같이요.\n\n합계는 원본과 꼭 맞춰 보세요.\n저장해 두고 써 보세요.",
+   "회사 파일이라 AI에 올리기 꺼려지면, 열 이름이 같은 파일끼리는 브라우저 안에서 바로 합치는 무료 도구(SHIFT 엑셀 합치기)도 있어요. 가입 없이 쓰고, 파일은 밖으로 안 나가요.\nhttps://shiftaimagazine.com/tools/excel-merge/?utm_source=threads"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "팀별 엑셀 7개\n==한 표==로 취합",
+    "sub": "열 이름이 달라도 맞춰서 합치기"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "자료 취합 프롬프트",
+    "body": "올린 엑셀 파일들을 한 표로 합쳐 줘.\n뜻이 같은 열(부서·팀명 등)은 하나로 맞추고\n맨 앞에 '원본 파일' 열을 넣어 줘.\n형식이 다른 값은 '확인 필요'로 표시하고\n결과는 엑셀 파일로 줘."
+   }
+  ],
+  "sources": [
+   "https://shiftaimagazine.com/tools/excel-merge/"
+  ]
+ },
+ {
+  "id": "2026-12-15-1138-howto",
+  "at": "2026-12-15T11:38:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "commons": [
+   "File:FileStack.jpg",
+   "File:Stack of Copy Paper.jpg"
+  ],
+  "parts": [
+   "줄글로 쓴 보고서, '~함·~임' 개조식으로 다시 고치고 계신가요?\n\n초안을 그대로 붙이고\n아래 프롬프트를 쓰면\n□·○ 항목으로 나뉜\n한 장짜리 개조식 보고서가 나와요.\n\n숫자·날짜·이름이 그대로인지 확인하세요.\n저장해 두고 써 보세요."
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "줄글 보고서를\n==개조식==으로",
+    "sub": "~함·~임, □·○로 한 장 정리"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "개조식 변환 프롬프트",
+    "body": "아래 글을 개조식 보고서로 바꿔 줘.\n큰 항목은 □, 세부 항목은 ○로 나누고\n문장 끝은 '~함', '~임'으로 줄여 줘.\n한 항목은 한 줄, 겹치는 말은 빼 줘.\n숫자·날짜·이름은 고치지 마.\n[초안 붙여넣기]"
+   }
+  ],
+  "sources": []
+ }
+]

@@ -1,0 +1,63 @@
+[
+ {
+  "id": "2026-12-18-0735-howto",
+  "at": "2026-12-18T07:35:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "commons": [
+   "File:Monthly schedule (Unsplash).jpg",
+   "File:Calendar Image.jpg"
+  ],
+  "parts": [
+   "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요?\n\n할 일과 대략 기간만 적어 주면\n클로드가 월별 일정표(간트 차트)를\n엑셀 파일로 만들어 줘요. 무료 요금제도 돼요.\n\n일정이 바뀌면 같은 대화에\n'3월 일정 2주 미뤄 줘'라고만 하세요.\n저장해 두고 써 보세요.",
+   "출처: Claude 도움말 https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "내년 업무 일정표\n==엑셀 파일==로 받기",
+    "sub": "월별 칸 색칠까지 자동(간트 차트)"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "일정표 프롬프트",
+    "body": "아래 할 일로 2027년 월별 일정표를\n엑셀 파일로 만들어 줘.\n열: 업무 | 담당 | 시작 | 끝,\n오른쪽에 1~12월 칸을 두고\n기간만큼 칸을 색칠해 줘.\n[할 일과 대략 기간 붙여넣기]"
+   }
+  ],
+  "sources": [
+   "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+  ]
+ },
+ {
+  "id": "2026-12-18-1136-howto",
+  "at": "2026-12-18T11:36:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "commons": [
+   "File:Korea-Pouring soju.jpg",
+   "File:Soju in korean restaurant.JPG"
+  ],
+  "parts": [
+   "송년회 총무, 회비 계산하고 공지 쓰다 하루 가셨나요?\n\n인원·예산·후보 장소 메모만 붙이고\n아래 프롬프트를 쓰면\n1인당 회비, 장소 비교표,\n단톡방 공지 문구가 한 번에 나와요.\n\n예약 전에 가격·인원은 가게에 다시 확인하세요.\n저장해 두고 써 보세요."
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "송년회 총무\n==공지까지== 한 번에",
+    "sub": "회비·장소 비교·단톡 공지"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "송년회 준비 프롬프트",
+    "body": "아래 메모로 송년회 준비를 도와줘.\n1) 인원 [20명], 예산 [60만 원]의 1인당 회비\n2) 후보 장소 비교표(가격·거리·단체석)\n3) 날짜·장소·회비·계좌는 [ ]로 비운\n단톡방 공지 문구\n[후보 장소 메모 붙여넣기]"
+   }
+  ],
+  "sources": []
+ }
+]
