@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:08:30+09:00",
+ "updated": "2026-12-15T01:16:53+09:00",
  "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-14",
-   "at": "2026-12-14T10:00:00+09:00",
-   "slot": "10:00",
-   "kind": "new",
-   "title": "참고문헌 APA 정리, 링크 붙이고 한 줄 끝 📚",
-   "status": "scheduled",
-   "videoId": "gvZqtZDqplE",
-   "note": null
-  }
- ]
+ "items": []
 }
