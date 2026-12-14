@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:43:41.088Z",
+ "updated": "2026-12-14T23:29:26.369Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
@@ -709,15 +709,6 @@
  ],
  "top": [
   {
-   "hook": "영수증 사진 20장, 경비 정산표에 하나씩 치고 계신가요?",
-   "views": 1351,
-   "likes": 3,
-   "replies": 0,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dgqh36vD_vS",
-   "at": "2026-12-07T22:43:42+0000"
-  },
-  {
    "hook": "고객 명단 정리, '(주)'·'주식회사'·'㈜' 하나씩 고치고 계신가요?",
    "views": 991,
    "likes": 1,
@@ -752,6 +743,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg01CNGD_y-",
    "at": "2026-12-11T22:43:32+0000"
+  },
+  {
+   "hook": "출장 가기 전, 예약 메일 뒤져서 일정표 만드시나요?",
+   "views": 222,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg5-oHvlvPz",
+   "at": "2026-12-13T22:43:33+0000"
   }
  ]
 }
