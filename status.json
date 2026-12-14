@@ -1,12 +1,8 @@
 {
- "updated": "2026-12-14T05:40:37.893Z",
+ "updated": "2026-12-14T09:08:30.328Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 90,
  "followersHistory": [
-  {
-   "date": "2026-10-27",
-   "followers": 74
-  },
   {
    "date": "2026-10-28",
    "followers": 73
@@ -182,6 +178,10 @@
   {
    "date": "2026-12-13",
    "followers": 90
+  },
+  {
+   "date": "2026-12-14",
+   "followers": 90
   }
  ],
  "today": {
@@ -199,9 +199,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-14-0735-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-14-0735-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 222,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -235,9 +235,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-14-1136-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-14-1136-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 108,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -748,7 +748,7 @@
   },
   {
    "hook": "고객 명단 정리, '(주)'·'주식회사'·'㈜' 하나씩 고치고 계신가요?",
-   "views": 877,
+   "views": 991,
    "likes": 1,
    "replies": 1,
    "reposts": 1,
@@ -757,7 +757,7 @@
   },
   {
    "hook": "월말 실적 엑셀, 피벗 만들고 차트 그리다 한 시간 쓰셨나요?",
-   "views": 687,
+   "views": 689,
    "likes": 1,
    "replies": 1,
    "reposts": 1,
@@ -775,7 +775,7 @@
   },
   {
    "hook": "견적서 두 개, 눈으로 항목 대조하고 계신가요?",
-   "views": 233,
+   "views": 237,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
