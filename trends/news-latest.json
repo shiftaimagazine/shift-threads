@@ -1,108 +1,208 @@
 {
- "updated": "2026-12-13T03:19:36.522Z",
- "kstDate": "2026-12-13",
+ "updated": "2026-12-14T02:40:18.490Z",
+ "kstDate": "2026-12-14",
  "windowHours": 48,
  "note": "글쓰기 작업용 뉴스 후보. 쓰기로 한 소식은 반드시 link 원문을 열어 숫자·날짜를 확인할 것. summary 는 피드 요약이라 사실 확인 근거로 쓰지 않음.",
  "items": [
-  {
-   "source": "OpenAI",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "Introducing GPT‑6.3 Astra",
-   "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-   "published": "2026-12-11T19:00:00.000Z",
-   "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
-  },
-  {
-   "source": "Google Research",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "10 years: From a landmark paper to one million AI eye screenings",
-   "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-   "published": "2026-12-11T17:00:02.000Z",
-   "summary": "Health & Bioscience"
-  },
-  {
-   "source": "Google DeepMind",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "Easing power grid congestion",
-   "link": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-   "published": "2026-12-11T14:59:34.000Z",
-   "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds."
-  },
   {
    "source": "AI타임스",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=218386",
-   "published": "2026-12-13T11:00:46.000Z",
-   "summary": "메타가 인간의 뇌 활동을 분석해 사람이 시청한 영상과 소리, 대사를 함께 복원하는 AI 모델을 공개했다. 정지 이미지나 짧은 영상 복원에 집중했던 기존 연구에서 나아가 최대 30초 분량의 뇌 신호로 연속적인 영상과 소리, 대화 내용을 재구성하는 데 성공했다.메타는 10일(현지시간) '브레인 퍼셉션 디코더(Brain Perception Decoder)' 연구 논문과 대화형 데모를 공개했다. 장 르미 킹 메타 브레인·AI 연구팀장이 이끄는 연구진이 프랑스 고등사범학교(ENS), 국립정보자동화연구소(Inria) 등과 공동으로 개발했다.연"
+   "title": "미소정보기술, 의사·환자간 대화로 의무기록 쓰는 '닥터M' 공개",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218408",
+   "published": "2026-12-14T11:23:26.000Z",
+   "summary": "병원 진료실에서 의사와 환자간 대화를 의무기록 초안으로 자동 작성하는 의료 특화 AI 솔루션이 나왔다멀티모달 데이터 및 AI 솔루션 전문 미소정보기술(대표 남상도)은 의료기관과 진료과별 서식에 맞춰 의무기록 초안을 생성하는 의료 특화 솔루션 '닥터M(MISO)'을 공개한다고 14일 밝혔다.닥터M은 진료 대화 음성을 텍스트로 변환(STT)한 뒤 필요한 의료정보를 추출해 의무기록 초안을 작성한다. 의사는 초안을 검토·수정해 최종 기록을 확정한다. 한국산업기술시험원(KTL) 공인 성능평가에서는 의료기록 생성 F1 점수 92%를 기록했다."
   },
   {
    "source": "전자신문 SW·AI",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "현대차·기아, 서울시 무인 자율주행택시에 '셔클' 적용",
-   "link": "https://www.etnews.com/20261213000073",
-   "published": "2026-12-13T03:02:39.000Z",
-   "summary": "현대자동차·기아의 인공지능(AI) 기반 모빌리티 플랫폼 '셔클(Shucle)'이 무인 자율주행 택시의 호출부터 실시간 관제에 이르는 통합 운영 체계로 진화한다. 현대차·기아는 서울시 마포구 상암동 자율주행 시범운행지구에 신규 도입되는 레벨 4 자율주행택시 서비스의 운송 플랫폼으로 셔클을 적용하고, 15일부터 시민 대상 서비스를 개시한다. 현대차·기아는 올해 9월 서울시 자율주행자동차 운송플랫폼 민간사업자에 선정됐다. 셔클은 AI와 실시간 교통"
+   "title": "[AX 인재 키우는 대학]〈4〉한남대, 바이오 공정에 AI 접목…스마트 제조인재 양성",
+   "link": "https://www.etnews.com/20261214000219",
+   "published": "2026-12-14T02:30:29.000Z",
+   "summary": "바이오의약품 제조공정은 세포배양 과정에서 온도와 산성도(pH), 용존산소 등 미세한 공정 조건 변화에도 제품의 품질과 생산성이 달라진다. 공정 데이터에 기반한 생산·품질관리의 중요성이 커지는 가운데 한남대학교는 바이오의약품 제조공정을 이해하고 인공지능(AI)을 활용해 품질 예측부터 공정 최적화까지 수행하는 융합인재 양성에 나섰다. 한남대는 교육부가 추진하는 '첨단산업 AX(AI 전환) 부트캠프'를 통해 첨단바이오의약품 생산·품질관리 분야 AI"
   },
   {
    "source": "전자신문 SW·AI",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "[취업 걱정 없는 명품학교] 〈527〉 성일정보고등학교",
-   "link": "https://www.etnews.com/20261213000048",
-   "published": "2026-12-13T03:00:00.000Z",
-   "summary": "1979년 개교한 성일정보고등학교(교장 변영진)는 '성실한 사람, 실력 있는 사람, 생산적인 사람'을 교훈으로 올바른 인성과 직무 역량을 갖춘 전문 직업인을 길러내는 특성화고다. 2018년 학과 개편을 거쳐 뷰티·부사관·금융경영·회계·창업마케팅·AI게임콘텐츠·소프트웨어개발 분야로 인재를 키워 왔으며, AI 시대 산업 변화에 맞춰 2026학년도 금융경영과를 글로벌경영과로 개편한 데 이어 2027학년도 뷰티스마트케어과, 2028학년도 라이브이커머스"
+   "title": "경찰대학 치안정책연구소, NeurIPS 워크숍서 논문 2편 발표…AI 개인정보보호·로컬 RAG 연구",
+   "link": "https://www.etnews.com/20261214000218",
+   "published": "2026-12-14T02:29:47.000Z",
+   "summary": "경찰대학 치안정책연구소 첨단교통센터 연구팀이 지난 12일 호주 시드니 국제컨벤션센터에서 열린 '제40회 신경정보처리시스템 국제학술대회(NeurIPS 2026)' 공식 워크숍 'InfPriv 2026'에서 연구 논문 2편을 발표했다. 김남선·윤철희·배성원 연구팀은 생성형 AI의 개인정보보호와 검색증강생성(RAG)을 주제로 연구 성과를 소개했다. 발표 논문은 '그래프 기반 검색증강생성에서의 다중 문서 재식별(Multi-Document De-anon"
   },
   {
    "source": "전자신문 SW·AI",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "의료기기 특허 지형 바뀐다…AI·데이터가 이끄는 '맞춤형 의료' 시대",
-   "link": "https://www.etnews.com/20261211000141",
-   "published": "2026-12-13T03:00:00.000Z",
-   "summary": "국내 의료기기 산업 기술개발 방향이 측정·치료 장비 중심에서 인공지능(AI)과 의료데이터를 활용한 개인 맞춤형 서비스 중심으로 빠르게 전환되고 있다. 관련 특허출원도 꾸준히 증가하면서 국내 의료기기 산업의 기술 경쟁이 새로운 국면에 접어들고 있다. 지식재산처는 최근 10년간(2016~2025년) 국내 의료기기 분야 특허출원 동향을 분석한 결과, 연간 특허출원 건수가 2016년 9863건에서 2025년 1만 4649건으로 48.5% 증가했다고 1"
+   "title": "[ET특징주] AI발 보안 위협에 개인정보 유출까지… 엔키화이트햇 상한가, 보안주 '들썩'",
+   "link": "https://www.etnews.com/20261214000209",
+   "published": "2026-12-14T02:19:04.000Z",
+   "summary": "인공지능(AI) 기술 발전에 따른 기존 암호체계의 보안 위협과 잇따른 개인정보 유출 우려가 맞물리면서 국내 사이버보안 관련주가 강세를 보이고 있다. 14일 오전 11시 15분 기준 엔키화이트햇(0091L0)은 전 거래일 대비 30%(상한가) 상승한 7만2800원에 거래되고 있다. 이날 전 거래일보다 0.89% 하락한 5만5500원에 거래를 시작했으나 이내 상승 전환하며 가격제한폭까지 치솟았다. 앞서 엔키화이트햇은 코스닥 상장 첫날인 지난 11일"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "한국첨단안전산업협회, '2026 첨단안전산업인의 밤' 개최…우수기업·유공자 시상",
+   "link": "https://www.etnews.com/20261214000208",
+   "published": "2026-12-14T02:15:45.000Z",
+   "summary": "한국첨단안전산업협회(회장 이성진)는 10일 서울 삼성동 그랜드 인터컨티넨탈 서울 파르나스에서 '2026 첨단안전산업인의 밤'을 개최하고 우수기업과 산업 발전 유공자를 시상했다. 'AI 대전환, 첨단안전산업의 새로운 미래를 열다'를 주제로 열린 행사는 첨단안전산업 발전에 기여한 기업과 연구자의 성과를 공유하고 정부·공공기관과 산업계 협력을 확대하기 위해 마련됐다. 행사에서는 '제7회 첨단안전산업 제품 및 기술 대상'과 '제3회 첨단치안산업 신기술"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "라닉스, 차세대 성장동력 '온디바이스 AI 보안'…반도체 시장 공략 본격화",
+   "link": "https://www.etnews.com/20261214000200",
+   "published": "2026-12-14T02:09:09.000Z",
+   "summary": "보안 반도체 전문기업 라닉스가 양자내성암호(PQC) 기술과 하드웨어 보안 설계 역량을 기반으로 온디바이스 AI 보안 반도체 시장 진출을 추진한다. 라닉스는 지난 15년간 축적한 보안 칩 설계 기술을 활용해 기존 암호 체계와 양자내성암호 알고리즘을 통합한 하이브리드 보안 칩 개발을 완료했으며, 파운드리 공정을 거쳐 2027년 2분기 상용화할 계획이라고 밝혔다. 해당 칩은 기존 암호 기술과 양자컴퓨터의 공격에 대응하기 위한 PQC 알고리즘을 단일"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "소하 AI, 국내 첫 '뮤즈' GEO 분석 기능 출시…답변 데이터 분석 가능해져",
+   "link": "https://www.etnews.com/20261214000199",
+   "published": "2026-12-14T02:08:35.000Z",
+   "summary": "최근 인공지능(AI) 에이전트 비서가 빠르게 늘어나는 가운데, 브랜드나 제품이 AI 비서로부터 추천되는지 데이터로 확인할 수 있는 AI 검색 마케팅(GEO) 툴이 출시됐다. 주식회사 소하에이아이(대표 이효석)는 메타 뮤즈, 피클 같은 AI 비서가 어떤 브랜드나 제품을 추천하는지 확인할 수 있는 기능을 자사 GEO 분석 툴 '소하 에이아이'에 출시했다고 14일 밝혔다. 이날부터 소하 AI에서는 메타에서 출시한 AI 비서 뮤즈가 소비자의 질문에 어"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "광주대 앵커사업단, 지역 제조기업 AX 전환 지원…산단 입주기업 재직자 실무교육",
+   "link": "https://www.etnews.com/20261214000187",
+   "published": "2026-12-14T02:02:10.000Z",
+   "summary": "광주대학교(총장 김동진) 앵커사업단 AX실증교육센터가 대학의 AI 전문인력과 첨단 실습 인프라를 활용해 지역 제조기업의 인공지능 전환(AX)과 산업현장 실무역량 강화에 힘을 보탰다. 광주대 AX실증교육센터는 지난 11월 30일부터 12월 9일까지 총 3회에 걸쳐 진행된 한국산업단지공단(산단공) 주최 '제조 AX 실무역량 강화교육'에 참여해 전문강의와 실습장비를 지원했다. 산업단지 입주기업 재직자를 대상으로 마련된 이번 교육은 제조산업의 인공지능"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "유클리드소프트, AI·디지털트윈으로 국민 생활안전 강화…정부혁신 박람회서 기술 선보여",
+   "link": "https://www.etnews.com/20261214000183",
+   "published": "2026-12-14T01:58:09.000Z",
+   "summary": "㈜유클리드소프트(대표이사 박주한)는 지난 11월 25일부터 27일까지 경기도 고양시 킨텍스에서 개최된 '2026 대한민국 정부혁신 박람회'에 참가해 국민 생활안전 향상을 위한 AI·디지털트윈 기반 도시가스 안전관리 기술을 선보였다. 이번 전시에서는 과학기술정보통신부가 주최하고 한국지능정보사회진흥원이 주관하는 'AI·디지털트윈 융합 기반 도시가스 정압기 구조 건전성 실시간 예측 및 다중 위험 안전 관리 실증 시스템 구축' 과제의 주요 기술과 실증"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "나루데이타, 그레이노이즈 실시간 위협 인텔리전스로 기업 보안관제 고도화",
+   "link": "https://www.etnews.com/20261214000180",
+   "published": "2026-12-14T01:56:19.000Z",
+   "summary": "최근 인공지능(AI)을 활용한 사이버 공격이 고도화되면서 취약점 탐색부터 공격 도구 제작, 실행까지 자동화되는 추세다. 매일 새로운 고위험 보안 취약점(CVE)이 공개되는 가운데 기업 보안 담당자가 수많은 보안 경고 중 실제 공격으로 이어지는 위협을 신속하게 구분하는 것이 중요해지고 있다. 보안 전문기업 나루데이타(대표 유동균)는 글로벌 위협 인텔리전스 전문기업 그레이노이즈(GreyNoise)의 실시간 공격 분석 기술을 기반으로 국내 기업 사이"
   },
   {
    "source": "긱뉴스",
    "kind": "community",
    "lang": "ko",
    "official": false,
-   "title": "OpenAI의 확장 리만 가설 증명, Lean 검증 통과",
-   "link": "https://news.hada.io/topic?id=38884&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "published": "2026-12-13T02:36:38.000Z",
-   "summary": "OpenAI가 제출한 리만 가설(RH), 일반화 리만 가설(GRH), 확장 리만 가설(ERH) 과 헤케 및 아르틴 L-함수에 관한 정리까지 총 5개가 형식 검증을 통과함 Mathlib 위에 작성된 1,081개 모듈, 199,784줄의 Lean 코드 를 네트워크가 차단된 샌드박스에서 빌드하고 검증함 정리 5개 모두 Lean의 기본 공리 3개 에만 의존하며, 증명에 사용된 Mathlib와 의존성 패키지는 별도로 준비한 원본과 바이트 단위로 일치함 Lean 기본 커널과 강화된 검증용 커널을 비롯해 con-leche, con-ron, nanoda, lean4lean 등 여러"
+   "title": "Show GN: EIMIBOOK – 글이 쓰이던 과정을 기록하고 재생하는 3D 서고",
+   "link": "https://news.hada.io/topic?id=38960&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "published": "2026-12-14T01:54:02.000Z",
+   "summary": "AI가 1초 만에 그럴듯한 문장을 만드는 시대라서, 반대로 \"사람이 쓰는 과정\"을 남기는 곳을 만들어 봤습니다. 에디터에서 글을 쓰면 입력·삭제·멈춤이 모두 기록되고, 읽는 사람에게는 그 글이 쓰인 그대로 다시 써지는 모습으로 보여요. 재생 화면에는 총 집필 시간, 삭제·퇴고율, 오래 멈춘 자리(고뇌) 표시가 함께 나와요. 읽는 사람은 재생 중 특정 순간에 30자짜리 \"속삭임\"을 남길 수 있고, 다음 독자도 같은 자리에서 그 속삭임을 봐요. 진실의 인장: 사람이 직접 쓴 글임을 증명하는 인장 코드를 발급해요. 공간은 three.js로 만 …"
   },
   {
-   "source": "전자신문 SW·AI",
+   "source": "바이라인네트워크",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "반도체 생산·AI데이터센터 운영·첨단냉각장비 제조까지… 전남광주, '대한민국 AI산업 핵심 거점' 도약",
-   "link": "https://www.etnews.com/20261213000062",
-   "published": "2026-12-13T02:28:22.000Z",
-   "summary": "전남광주가 반도체 생산과 인공지능(AI)데이터센터 운영, 데이터센터의 핵심 설비인 첨단 냉각장비 제조시설을 한 권역에 집적하면서 '대한민국 AI 산업의 핵심 거점'으로 도약하고 있다. 13일 전남광주통합특별시에 따르면 광주 군공항부지 일원에 '호남권 반도체 첨단 국가산업단지' 조성이 추진되고 있다. 광주 첨단3지구에는 '국가 AI데이터센터'가 운영 중이며, 해남 솔라시도에는 '국가 AI컴퓨팅센터'를 착공해 대규모 AI 연산 인프라 구축에 들어갔"
+   "title": "인핸스 “AI 운영 주도권까지 확보해야 진정한 데이터 주권”",
+   "link": "https://byline.network/2026/12/0838123/",
+   "published": "2026-12-14T00:05:38.000Z",
+   "summary": "기업 내부 데이터를 외부로 반출하지 않는 것만으로 인공지능(AI) 시대의 데이터 주권을 확보할 수 있을까. 인핸스는 기업이 데이터를 어디에 보관하느냐 못지않게 데이터를 활용하는 방법을 누가 알고, AI를 누가 운영하느냐가 중요하다고 봤다. 자사 온톨로지 기반 AI 에이전트 플랫폼 ‘에이전트 OS(Agent OS)’를 통해 기업이 외부 구축 인력에 의존하지 않고 직접 AI를 운영할 수 있는 환경을 마련하자는 제안이다."
   },
   {
-   "source": "전자신문 SW·AI",
+   "source": "바이라인네트워크",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "오픈AI, 내년 초 상장 추진…AI 기기 출시 내년으로 연기",
-   "link": "https://www.etnews.com/20261213000056",
-   "published": "2026-12-13T02:18:41.000Z",
-   "summary": "인공지능(AI) 모델 챗GPT 개발사 오픈AI가 내년 연초를 상장 목표 시점으로 설정한 것으로 나타났다. 오픈AI는 최근 내년 상반기 중에 기업공개(IPO)를 하겠다는 방침을 관련 업계에 공유했다고 비즈니스 인사이더가 복수 소식통을 인용해 12일(현지시간) 보도했다. 오픈AI는 이들에게 연초를 목표로 가능한 한 빨리 상장을 준비하겠다고 통지했다. 이는 새러 프라이어 최고재무책임자(CFO)와 그레그 브록먼 사장 등 주요 경영진이 내년 중 상장 가"
+   "title": "‘AI 에이전트의 병목은 데이터…마이크로소프트의 해법은",
+   "link": "https://byline.network/2026/12/8304829348203482300240324/",
+   "published": "2026-12-14T00:00:58.000Z",
+   "summary": "“모델 성능은 매달 좋아지고 있습니다. 그런데 에이전트 프로젝트가 멈추는 지점을 보면 모델보다 데이터에서 먼저 막히는 경우가 훨씬 많았습니다.” 서지영 한국마이크로소프트 클라우드·인공지능(AI) 스페셜리스트는 지난 10일 바이라인플러스에서 진행된 웨비나에서 이렇게 말했다. 이날 마이크로소프트의 발표 주제는 ‘AI 에이전트의 판단과 실행을 위한 데이터 플랫폼 전략’이었다. 서 스페셜리스트는 기업이 AI 에이전트를 실제 업무에 투입할 때 데이터가 병목이 되는 이유를 짚고, 마이크로소프트의 데이터 플랫폼을 활용해 이를 해결하는 방법을 제시했다."
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+   "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+   "published": "2026-12-13T21:51:05.000Z",
+   "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products."
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Claude users’ biggest request is AI safety",
+   "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+   "published": "2026-12-13T19:33:17.000Z",
+   "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company."
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "There’s more to the AI viking slop that’s circulating the internet",
+   "link": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "published": "2026-12-13T16:00:00.000Z",
+   "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements."
+  },
+  {
+   "source": "바이라인네트워크",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "AI와 변호사·관세사가 만났다…중소기업 수출 실무의 변화",
+   "link": "https://byline.network/2026/12/aicon2/",
+   "published": "2026-12-13T15:08:13.000Z",
+   "summary": "중소기업이 해외 바이어와 어렵게 거래에 합의했다고 해서 수출 준비가 끝난 것은 아니다. 해외 바이어가 보내온 계약서에 불리한 조항은 없는지 검토해야 하고, 상품에 어떤 HS코드(국제통일상품분류체계)를 적용해야 하는지도 판단해야 한다. 계약서의 문구 하나, 상품 분류 코드 하나가 기업의 수익성을 좌우할 수 있다."
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+   "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "published": "2026-12-13T15:00:00.000Z",
+   "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks."
+  },
+  {
+   "source": "바이라인네트워크",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "일본 마트 매대 분석부터 바이어 발굴까지…중소기업 해외진출 돕는 AI",
+   "link": "https://byline.network/2026/12/aicon1/",
+   "published": "2026-12-13T14:54:24.000Z",
+   "summary": "국내의 한 중소기업이 자사 제품을 해외에 수출한다고 가정해 보자. 어느 나라에서 수요가 많은지, 현지 소비자들은 어떤 제품을 선호하는지, 경쟁 제품은 얼마에 판매되는지부터 알아봐야 한다. 현지 바이어를 발굴하고 환율과 물류비, 관세 등을 고려해 수출가격도 책정해야 한다."
+  },
+  {
+   "source": "와이어드 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+   "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+   "published": "2026-12-13T11:30:00.000Z",
+   "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing."
   },
   {
    "source": "테크크런치 AI",
@@ -183,266 +283,6 @@
    "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
    "published": "2026-12-12T10:30:00.000Z",
    "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users."
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "published": "2026-12-12T06:09:21.000Z",
-   "summary": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 709 # Comments: 200"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "오픈AI, ‘GPT-6.3 아스트라’ 공개",
-   "link": "https://byline.network/2026/12/12-684/",
-   "published": "2026-12-12T00:13:31.000Z",
-   "summary": "오픈AI는 코딩·시각 디자인·전문 업무 성능을 높이고 오디오와 영상까지 직접 이해하는 프론티어 모델 ‘GPT-6.3 아스트라(Astra)’를 12일 공개했다. 이전의 GPT-6.2 아스트라는 오픈AI의 실적에 악영향을 줬다. 이에 오픈AI는 AI 모델의 발전 속도를 제한해야 한다고 주장해왔지만, 24일 만에 새로운 플래그십 모델을 내놨다."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "published": "2026-12-12T00:11:21.000Z",
-   "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-   "published": "2026-12-11T23:13:05.000Z",
-   "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few compani"
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "link": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "published": "2026-12-11T20:57:05.000Z",
-   "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "published": "2026-12-11T19:00:00.000Z",
-   "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The re"
-  },
-  {
-   "source": "MIT 테크놀로지 리뷰",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Why dim software factories are the way forward",
-   "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "published": "2026-12-11T18:23:07.000Z",
-   "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball"
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "link": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "published": "2026-12-11T16:10:27.000Z",
-   "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "link": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "published": "2026-12-11T16:05:06.000Z",
-   "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Jensen Huang had another bad day in Congress",
-   "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "published": "2026-12-11T15:59:27.000Z",
-   "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\""
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Ask HN: Technical books for learning AI?",
-   "link": "https://news.ycombinator.com/item?id=50854831",
-   "published": "2026-12-11T15:57:15.000Z",
-   "summary": "Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect! Comments URL: https://news.ycombinator.com/item?id=50854831 Points: 354 # Comments: 143"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "The minimalist phones are starting to figure it out",
-   "link": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-   "published": "2026-12-11T15:00:00.000Z",
-   "summary": "For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light has added some of those things to its phones; the Light Phone […]"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Meta’s Muse Charm is a little too cute",
-   "link": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-   "published": "2026-12-11T13:00:00.000Z",
-   "summary": "The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of hardware into your hands that isn't […]"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Elizabeth Warren is sharpening her knives for the AI industry",
-   "link": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-   "published": "2026-12-11T13:00:00.000Z",
-   "summary": "Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. \"Companies and executives shouldn't be able to escape civil and criminal accountability for harms their AI models cause,\" Warren said in a speech "
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-   "link": "https://www.anthropic.com/news/risk-report-updates",
-   "published": "2026-12-11T09:13:04.000Z",
-   "summary": "Article URL: https://www.anthropic.com/news/risk-report-updates Comments URL: https://news.ycombinator.com/item?id=50850547 Points: 125 # Comments: 110"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "After outcry, Chamberlain decides it doesn’t own your data",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-   "published": "2026-12-11T09:07:13.000Z",
-   "summary": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better "
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "OpenFace – A permanent archive for open-source AI models",
-   "link": "https://openface.co/",
-   "published": "2026-12-11T08:57:01.000Z",
-   "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 988 # Comments: 183"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "에임인텔리전스 “2027년 핵심 타깃은 피지컬 AI 보안”",
-   "link": "https://byline.network/2026/12/11-750/",
-   "published": "2026-12-11T08:33:27.000Z",
-   "summary": "인공지능(AI)이 로봇에 탑재되면서 보안의 점검 범위도 넓어지고 있다. 김하늘 에임인텔리전스 최고운영책임자(COO)는 바이라인네트워크와의 인터뷰에서 내년 연구개발의 핵심 대상으로 로봇을 꼽고, 피지컬 AI 보안 사업을 확대하고 있다고 밝혔다. 피지컬 AI는 주변 환경을 인식하고 판단해 물리적인 행동을 수행하는 AI다. AI 보안 기업으로 시작한 에임인텔리전스는 AI 모델의 취약점을 찾고 위험한 응답을 막는 기존 사업을 로봇으로 확장하고 있다. 로봇이 고객에게 공급되기 전 공격을 재현해 취약점을 찾는 ‘레드티밍(Red Teaming)’부터 사업 기회를 확보한다는 구상이"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "매달 AI 토큰비 30억원 쓰던 뉴타닉스, AI 비용 어떻게 줄였나",
-   "link": "https://byline.network/2026/12/7-550/",
-   "published": "2026-12-11T08:25:24.000Z",
-   "summary": "한 달에 약 1조개의 인공지능(AI) 토큰을 사용하는 기업이 있다. 외부 AI 모델 이용에만 매달 25~30억원을 지출했다. 프롬프트 관리부터 저렴한 AI 모델 활용까지 여러 방법으로 비용 절감을 시도했지만 해결책이 되지는 못했다. 결국 기업은 2000만달러를 투자해 자체 AI 인프라를 구축했다. 하이브리드 멀티클라우드 컴퓨팅 기업 뉴타닉스 사례다."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "published": "2026-12-11T07:41:20.000Z",
-   "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too."
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "[단독] 광명시 홈페이지 가면 고가 AI 모델이 공짜?…‘광쫀쿠’ 논란",
-   "link": "https://byline.network/2026/12/gm/",
-   "published": "2026-12-11T07:29:46.000Z",
-   "summary": "경기도 광명시 홈페이지가 고가의 생성형 인공지능(AI) 모델을 무료로 이용할 수 있는 통로로 주목받고 있다. 앤트로픽의 ‘클로드 페이블 5.2’와 오픈AI의 ‘GPT-6.2 아스트라’ 등 고성능 AI 모델을 무료로 이용할 수 있다는 사실이 온라인 커뮤니티를 통해 확산되면서 이용량이 급증했다. 온라인 커뮤니티에서는 ‘광쫀쿠’라는 별명까지 붙였다. 세금 낭비와 해킹 의혹까지 불거졌지만, 서비스를 공급하는 업체는 이를 전면 부인했다."
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "How to make real pixel art games with AI",
-   "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-   "published": "2026-12-11T06:19:26.000Z",
-   "summary": "Article URL: https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai Comments URL: https://news.ycombinator.com/item?id=50849320 Points: 244 # Comments: 166"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "‘굿바이 텐서플로우’ 11년 만에 퇴장 수순",
-   "link": "https://byline.network/2026/12/11-745/",
-   "published": "2026-12-11T05:47:56.000Z",
-   "summary": "구글이 머신러닝 프레임워크 ‘텐서플로우’의 신규 기능 업데이트를 중지하고, 유지보수 체제로 전환한다. 구글은 9일 텐서플로우 2.22 버전을 발표하면서 플랫폼의 유지보수 모드 전환을 발표했다.알파고와 함께 전세계적인 머신러닝 열풍을 가속했던 한시대의 AI 프레임워크가 퇴장 수순에 들어갔다."
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "스플렁크 “AI 에이전트, 실행 과정 추적해 오류·비용 관리해야”",
-   "link": "https://byline.network/2026/12/11-744/",
-   "published": "2026-12-11T05:22:27.000Z",
-   "summary": "“인공지능(AI) 에이전트가 여러 단계에 걸쳐 업무를 수행하면 초기의 작은 오류가 이후의 작업까지 영향을 줄 수 있다. 같은 작업을 반복하는 오류에 빠지면 결과를 내놓지 못한 채 비용만 늘어날 수도 있다. 최종 답변뿐 아니라 에이전트가 어떤 과정을 거쳐 업무를 수행했는지 살펴야 하는 이유가 여기에 있다.”"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Is your son an open source AI hacker?",
-   "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-   "published": "2026-12-11T05:00:21.000Z",
-   "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 1146 # Comments: 200"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "AI 도입하고 채용 늘린 스타트업, 어떤 인재를 뽑나",
-   "link": "https://byline.network/2026/12/3984028430284/",
-   "published": "2026-12-11T04:36:35.000Z",
-   "summary": "스타트업이 AI 시대에 맞춰 생산성을 높이기 위한 문제 해결 방식에 주목하고 있다. 업무에 AI 전환(AX)을 적용하면서 인재 채용과 일하는 방식에서도 각 기업에 맞는 방향을 찾고 있다."
   }
  ]
 }

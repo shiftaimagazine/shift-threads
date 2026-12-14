@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T03:19:36.522Z",
+ "updated": "2026-12-14T02:40:18.490Z",
  "sources": [
   {
    "name": "AI타임스",
    "url": "https://www.aitimes.com/rss/allArticle.xml",
    "ok": true,
    "items": 50,
-   "fresh": 50,
+   "fresh": 43,
    "note": ""
   },
   {
@@ -22,7 +22,7 @@
    "url": "https://deepmind.google/blog/rss.xml",
    "ok": true,
    "items": 100,
-   "fresh": 1,
+   "fresh": 0,
    "note": ""
   },
   {
@@ -30,7 +30,7 @@
    "url": "https://research.google/blog/rss/",
    "ok": true,
    "items": 100,
-   "fresh": 1,
+   "fresh": 0,
    "note": ""
   },
   {
@@ -62,7 +62,7 @@
    "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed",
    "ok": true,
    "items": 10,
-   "fresh": 1,
+   "fresh": 0,
    "note": ""
   },
   {
@@ -78,7 +78,7 @@
    "url": "https://openai.com/news/rss.xml",
    "ok": true,
    "items": 1459,
-   "fresh": 1,
+   "fresh": 0,
    "note": ""
   },
   {
@@ -86,7 +86,7 @@
    "url": "https://news.hada.io/rss/news",
    "ok": true,
    "items": 20,
-   "fresh": 8,
+   "fresh": 11,
    "note": ""
   },
   {
@@ -94,7 +94,7 @@
    "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
    "ok": true,
    "items": 10,
-   "fresh": 9,
+   "fresh": 3,
    "note": ""
   },
   {
@@ -102,7 +102,7 @@
    "url": "https://byline.network/feed/",
    "ok": true,
    "items": 20,
-   "fresh": 7,
+   "fresh": 4,
    "note": ""
   },
   {
@@ -126,7 +126,7 @@
    "url": "https://www.wired.com/feed/tag/ai/latest/rss",
    "ok": true,
    "items": 10,
-   "fresh": 2,
+   "fresh": 3,
    "note": ""
   },
   {
@@ -134,7 +134,7 @@
    "url": "https://rss.etnews.com/Section902.xml",
    "ok": true,
    "items": 30,
-   "fresh": 5,
+   "fresh": 9,
    "note": ""
   },
   {
@@ -142,16 +142,16 @@
    "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
    "ok": true,
    "items": 20,
-   "fresh": 9,
+   "fresh": 7,
    "note": ""
   },
   {
    "name": "해커뉴스 (AI, 100점↑)",
    "url": "https://hnrss.org/newest?q=AI&points=100",
-   "ok": true,
-   "items": 20,
-   "fresh": 6,
-   "note": ""
+   "ok": false,
+   "items": 0,
+   "fresh": 0,
+   "note": "fetch failed"
   }
  ]
 }
