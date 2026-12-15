@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T23:50:40+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-16T05:55:08+09:00",
+ "message": "12-16T05:55 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -37,6 +37,15 @@
    "at": "2026-12-15T18:00:00+09:00",
    "status": "scheduled",
    "videoId": "qCBweDnfn0I",
+   "playlist": "게임 물리 검증",
+   "note": null
+  },
+  {
+   "key": "2026-12-16/1800",
+   "title": "김포에서 도쿄 하네다까지 피죤투 타고 가면, 약 29분이에요 🕊️",
+   "at": "2026-12-16T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "RIJ341K6Dy4",
    "playlist": "게임 물리 검증",
    "note": null
   }
