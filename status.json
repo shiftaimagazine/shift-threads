@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:03:55.277Z",
+ "updated": "2026-12-15T22:14:23.676Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 91,
  "followersHistory": [
@@ -355,9 +355,16 @@
   "reels": []
  },
  "comments": {
-  "pending": 0,
-  "items": [],
-  "updated": "2026-12-14T18:01:40.754Z"
+  "pending": 1,
+  "items": [
+   {
+    "user": "my_lavl",
+    "text": "메일이랑 안건 순서표가 같이 나오면 둘 사이에 시간 다르게 적었는지 다시 비교하는거부터 줄겠네요 ㅎㅎ 보내기 전엔 안건별 시간만 한번 봐야겠어요",
+    "at": "2026-12-14T20:34:09+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/Dg6aGbXnICR"
+   }
+  ],
+  "updated": "2026-12-15T22:14:23.614Z"
  },
  "replies": {
   "sent": [
