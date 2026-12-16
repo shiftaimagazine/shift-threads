@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:49:53+09:00",
+ "updated": "2026-12-17T00:37:03+09:00",
  "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-16",
-   "at": "2026-12-16T10:00:00+09:00",
-   "slot": "10:00",
-   "kind": "new",
-   "title": "3D 무료 소스 2,400개, 상업용도 공짜 🧊",
-   "status": "scheduled",
-   "videoId": "W3mLHDt2w-s",
-   "note": null
-  }
- ]
+ "items": []
 }
