@@ -1,12 +1,8 @@
 {
- "updated": "2026-12-16T08:04:16.562Z",
+ "updated": "2026-12-16T09:19:46.911Z",
  "repo": "shiftaimagazine/shift-threads",
- "followers": 91,
+ "followers": 94,
  "followersHistory": [
-  {
-   "date": "2026-10-29",
-   "followers": 74
-  },
   {
    "date": "2026-10-30",
    "followers": 74
@@ -182,6 +178,10 @@
   {
    "date": "2026-12-16",
    "followers": 91
+  },
+  {
+   "date": "2026-12-16",
+   "followers": 94
   }
  ],
  "today": {
@@ -199,9 +199,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-0736-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-0736-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 1326,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -235,9 +235,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-1137-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-1137-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 88,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://shiftaimagazine.com/tutorial/contract-review/",
      "https://www.klac.or.kr"
@@ -697,8 +697,26 @@
  ],
  "top": [
   {
+   "hook": "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요?",
+   "views": 1326,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 1,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg_IM9gjMvD",
+   "at": "2026-12-15T22:43:17+0000"
+  },
+  {
+   "hook": "팀별로 받은 엑셀 7개, 양식이 다 달라서 복붙하고 계신가요?",
+   "views": 1308,
+   "likes": 12,
+   "replies": 1,
+   "reposts": 1,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg8jbE0myBi",
+   "at": "2026-12-14T22:43:24+0000"
+  },
+  {
    "hook": "고객 명단 정리, '(주)'·'주식회사'·'㈜' 하나씩 고치고 계신가요?",
-   "views": 994,
+   "views": 996,
    "likes": 1,
    "replies": 2,
    "reposts": 1,
@@ -706,17 +724,8 @@
    "at": "2026-12-12T22:43:26+0000"
   },
   {
-   "hook": "팀별로 받은 엑셀 7개, 양식이 다 달라서 복붙하고 계신가요?",
-   "views": 862,
-   "likes": 7,
-   "replies": 1,
-   "reposts": 1,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg8jbE0myBi",
-   "at": "2026-12-14T22:43:24+0000"
-  },
-  {
    "hook": "출장 가기 전, 예약 메일 뒤져서 일정표 만드시나요?",
-   "views": 515,
+   "views": 518,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -725,21 +734,12 @@
   },
   {
    "hook": "견적서 두 개, 눈으로 항목 대조하고 계신가요?",
-   "views": 237,
+   "views": 239,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg01CNGD_y-",
    "at": "2026-12-11T22:43:32+0000"
-  },
-  {
-   "hook": "회의 전날, 안건 정리하고 공지 메일 쓰는 데 30분 쓰셨나요?",
-   "views": 222,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg6aGbXnICR",
-   "at": "2026-12-14T02:43:37+0000"
   }
  ]
 }
