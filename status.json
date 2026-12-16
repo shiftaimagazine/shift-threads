@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:43:22.636Z",
+ "updated": "2026-12-16T02:43:39.082Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 91,
  "followersHistory": [
@@ -229,8 +229,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "용역 계약서 20쪽, 끝까지 읽어도 어디가 불리한지 모르겠나요? 주민번호·계좌를 가린 사본을 올리고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg_jrUPFAVR",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-1137-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-1137-howto/02.png"
@@ -541,11 +541,11 @@
   {
    "date": "2026-12-16",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -558,7 +558,7 @@
     {
      "at": "2026-12-16T11:37:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
@@ -724,15 +724,6 @@
    "at": "2026-12-13T22:43:33+0000"
   },
   {
-   "hook": "연말 자기평가서, 1년 치 한 일이 기억 안 나시나요?",
-   "views": 275,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DgtiGuKju5I",
-   "at": "2026-12-09T02:43:27+0000"
-  },
-  {
    "hook": "견적서 두 개, 눈으로 항목 대조하고 계신가요?",
    "views": 237,
    "likes": 1,
@@ -740,6 +731,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg01CNGD_y-",
    "at": "2026-12-11T22:43:32+0000"
+  },
+  {
+   "hook": "회의 전날, 안건 정리하고 공지 메일 쓰는 데 30분 쓰셨나요?",
+   "views": 222,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg6aGbXnICR",
+   "at": "2026-12-14T02:43:37+0000"
   }
  ]
 }
