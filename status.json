@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:46:02.030Z",
+ "updated": "2026-12-16T18:56:47.162Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 94,
  "followersHistory": [
@@ -185,88 +185,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-16",
-  "posts": [
-   {
-    "id": "2026-12-16-0736-howto",
-    "at": "2026-12-16T07:36:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요? 업무 메모·자주 쓰는 폴더 이름·",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg_IM9gjMvD",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-0736-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-0736-howto/02.png"
-    ],
-    "views": 1326,
-    "likes": 0,
-    "replies": 0,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요?\n\n업무 메모·자주 쓰는 폴더 이름·\n매달 보내는 메일 제목을 통째로 붙이고\n아래 프롬프트를 쓰면\n업무별 인수인계 표가 나와요.\n\n비밀번호·개인정보는 빼고 붙이세요.\n저장해 두고 써 보세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "인수인계서\n==메모로== 초안 쓰기",
-      "sub": "업무·주기·파일 위치를 한 표로"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "인수인계 프롬프트",
-      "body": "아래 메모로 인수인계서를 표로 만들어 줘.\n열: 업무 | 주기 | 하는 순서 |\n파일 위치 | 연락할 곳 | 주의할 점\n메모에 없는 칸은 '확인 필요'로 두고\n빠진 정보는 나한테 질문 5개로 물어봐.\n[업무 메모 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-16-1137-howto",
-    "at": "2026-12-16T11:37:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "용역 계약서 20쪽, 끝까지 읽어도 어디가 불리한지 모르겠나요? 주민번호·계좌를 가린 사본을 올리고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg_jrUPFAVR",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-1137-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-16-1137-howto/02.png"
-    ],
-    "views": 88,
-    "likes": 0,
-    "replies": 1,
-    "sources": [
-     "https://shiftaimagazine.com/tutorial/contract-review/",
-     "https://www.klac.or.kr"
-    ],
-    "topic": "AI Threads",
-    "parts": [
-     "용역 계약서 20쪽, 끝까지 읽어도 어디가 불리한지 모르겠나요?\n\n주민번호·계좌를 가린 사본을 올리고\n아래 프롬프트를 쓰면\n위약금·손해배상·자동 갱신처럼\n다시 볼 조항만 표로 나와요.\n\n판단이 아니라 '확인할 곳 표시'예요.\n금액이 크면 서명 전에 전문가에게 보여 주세요.",
-     "자세한 순서: https://shiftaimagazine.com/tutorial/contract-review/?utm_source=threads\n\n조건이 맞으면 대한법률구조공단(국번 없이 132) 무료 법률상담도 받을 수 있어요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "계약서 서명 전\n==다시 볼 조항==만",
-      "sub": "위약금·배상·자동 갱신을 표로"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "계약서 점검 프롬프트",
-      "body": "나는 이 계약에서 [용역을 맡은 쪽]이야.\n내게 부담이 클 수 있는 조항을 표로 줘.\n열: 조항 번호 | 원문 | 쉬운 말 | 확인할 이유\n위약금·손해배상·자동 갱신·일방 해지는 꼭.\n법적 판단은 말고 확인할 곳만 표시해 줘."
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-17",
   "posts": [
    {
@@ -354,6 +272,87 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-18",
+  "posts": [
+   {
+    "id": "2026-12-18-0735-howto",
+    "at": "2026-12-18T07:35:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요? 할 일과 대략 기간만 적어 주면",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-18-0735-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-18-0735-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요?\n\n할 일과 대략 기간만 적어 주면\n클로드가 월별 일정표(간트 차트)를\n엑셀 파일로 만들어 줘요. 무료 요금제도 돼요.\n\n일정이 바뀌면 같은 대화에\n'3월 일정 2주 미뤄 줘'라고만 하세요.\n저장해 두고 써 보세요.",
+     "출처: Claude 도움말 https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "내년 업무 일정표\n==엑셀 파일==로 받기",
+      "sub": "월별 칸 색칠까지 자동(간트 차트)"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "일정표 프롬프트",
+      "body": "아래 할 일로 2027년 월별 일정표를\n엑셀 파일로 만들어 줘.\n열: 업무 | 담당 | 시작 | 끝,\n오른쪽에 1~12월 칸을 두고\n기간만큼 칸을 색칠해 줘.\n[할 일과 대략 기간 붙여넣기]"
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-18-1136-howto",
+    "at": "2026-12-18T11:36:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "송년회 총무, 회비 계산하고 공지 쓰다 하루 가셨나요? 인원·예산·후보 장소 메모만 붙이고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-18-1136-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-18-1136-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "송년회 총무, 회비 계산하고 공지 쓰다 하루 가셨나요?\n\n인원·예산·후보 장소 메모만 붙이고\n아래 프롬프트를 쓰면\n1인당 회비, 장소 비교표,\n단톡방 공지 문구가 한 번에 나와요.\n\n예약 전에 가격·인원은 가게에 다시 확인하세요.\n저장해 두고 써 보세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "송년회 총무\n==공지까지== 한 번에",
+      "sub": "회비·장소 비교·단톡 공지"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "송년회 준비 프롬프트",
+      "body": "아래 메모로 송년회 준비를 도와줘.\n1) 인원 [20명], 예산 [60만 원]의 1인당 회비\n2) 후보 장소 비교표(가격·거리·단체석)\n3) 날짜·장소·회비·계좌는 [ ]로 비운\n단톡방 공지 문구\n[후보 장소 메모 붙여넣기]"
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
+  "reels": []
+ },
  "comments": {
   "pending": 0,
   "items": [],
@@ -376,32 +375,6 @@
   "total": 19
  },
  "days": [
-  {
-   "date": "2026-12-10",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-12-10T07:35:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-10T11:36:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-12-11",
    "total": 2,
