@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T12:15:28+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-16T18:00:18+09:00",
+ "message": "12-16T18:00 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -23,15 +23,6 @@
    "note": null
   },
   {
-   "key": "2026-12-14/1800",
-   "title": "윈디 하루 10000km, 서울에서 달리면 스페인 마드리드쯤이에요 🔥",
-   "at": "2026-12-14T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "TXIPh5hX-sU",
-   "playlist": "게임 물리 검증",
-   "note": null
-  },
-  {
    "key": "2026-12-15/1800",
    "title": "마크 물 한 블록 무게, 진짜 물이면 약 1,000kg이에요 🪣",
    "at": "2026-12-15T18:00:00+09:00",
@@ -47,6 +38,15 @@
    "status": "scheduled",
    "videoId": "RIJ341K6Dy4",
    "playlist": "게임 물리 검증",
+   "note": null
+  },
+  {
+   "key": "2026-12-17/1800",
+   "title": "마크 엔드 포탈 12칸이 처음부터 다 차 있을 확률, 1조분의 1이에요 🟩",
+   "at": "2026-12-17T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "7YxE_ThqY4k",
+   "playlist": null,
    "note": null
   }
  ]
