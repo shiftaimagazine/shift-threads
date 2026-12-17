@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:32:39+09:00",
+ "updated": "2026-12-18T01:50:55+09:00",
  "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-17",
-   "at": "2026-12-17T10:00:00+09:00",
-   "slot": "10:00",
-   "kind": "new",
-   "title": "\"저 사진이랑 똑같죠?\" 챗GPT·제미나이·클로드·그록의 대답은? 💘",
-   "status": "scheduled",
-   "videoId": "N1HF6AcsV0o",
-   "note": null
-  }
- ]
+ "items": []
 }
