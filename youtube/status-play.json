@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:49:24+09:00",
+ "updated": "2026-12-17T23:40:28+09:00",
  "message": "올릴 PLAY 쇼츠 없음",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
@@ -20,15 +20,6 @@
    "status": "scheduled",
    "videoId": "Y43s5hF4eAQ",
    "playlist": null,
-   "note": null
-  },
-  {
-   "key": "2026-12-15/1800",
-   "title": "마크 물 한 블록 무게, 진짜 물이면 약 1,000kg이에요 🪣",
-   "at": "2026-12-15T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "qCBweDnfn0I",
-   "playlist": "게임 물리 검증",
    "note": null
   },
   {
