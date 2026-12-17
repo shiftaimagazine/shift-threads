@@ -1,12 +1,8 @@
 {
- "updated": "2026-12-17T00:56:28.023Z",
+ "updated": "2026-12-17T01:35:16.411Z",
  "repo": "shiftaimagazine/shift-threads",
- "followers": 94,
+ "followers": 96,
  "followersHistory": [
-  {
-   "date": "2026-10-30",
-   "followers": 74
-  },
   {
    "date": "2026-10-31",
    "followers": 74
@@ -182,6 +178,10 @@
   {
    "date": "2026-12-16",
    "followers": 94
+  },
+  {
+   "date": "2026-12-17",
+   "followers": 96
   }
  ],
  "today": {
@@ -199,9 +199,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-17-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-17-0738-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 303,
+    "likes": 0,
+    "replies": 2,
     "sources": [
      "https://support.microsoft.com/ko-kr/excel/run-a-macro-in-excel"
     ],
@@ -665,7 +665,7 @@
  "top": [
   {
    "hook": "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요?",
-   "views": 1326,
+   "views": 1998,
    "likes": 0,
    "replies": 0,
    "reposts": 1,
@@ -674,7 +674,7 @@
   },
   {
    "hook": "팀별로 받은 엑셀 7개, 양식이 다 달라서 복붙하고 계신가요?",
-   "views": 1308,
+   "views": 1319,
    "likes": 12,
    "replies": 1,
    "reposts": 1,
@@ -683,7 +683,7 @@
   },
   {
    "hook": "고객 명단 정리, '(주)'·'주식회사'·'㈜' 하나씩 고치고 계신가요?",
-   "views": 996,
+   "views": 997,
    "likes": 1,
    "replies": 2,
    "reposts": 1,
@@ -692,7 +692,7 @@
   },
   {
    "hook": "출장 가기 전, 예약 메일 뒤져서 일정표 만드시나요?",
-   "views": 518,
+   "views": 519,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -700,13 +700,13 @@
    "at": "2026-12-13T22:43:33+0000"
   },
   {
-   "hook": "견적서 두 개, 눈으로 항목 대조하고 계신가요?",
-   "views": 239,
-   "likes": 1,
-   "replies": 0,
+   "hook": "매주 같은 엑셀 정리, 손으로 20분씩 하고 계신가요?",
+   "views": 303,
+   "likes": 0,
+   "replies": 2,
    "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg01CNGD_y-",
-   "at": "2026-12-11T22:43:32+0000"
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhBtCwFD8ue",
+   "at": "2026-12-16T22:43:50+0000"
   }
  ]
 }
