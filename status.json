@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:18:00.252Z",
+ "updated": "2026-12-17T08:56:36.482Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 96,
  "followersHistory": [
@@ -354,9 +354,16 @@
   "reels": []
  },
  "comments": {
-  "pending": 0,
-  "items": [],
-  "updated": "2026-12-16T13:46:01.975Z"
+  "pending": 1,
+  "items": [
+   {
+    "user": "ai_beat_note",
+    "text": "사본에서 먼저 돌리라는 경고가 매크로 입문에 제일 중요하겠어요",
+    "at": "2026-12-16T23:36:56+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/DhBtCwFD8ue"
+   }
+  ],
+  "updated": "2026-12-17T08:56:36.436Z"
  },
  "replies": {
   "sent": [
