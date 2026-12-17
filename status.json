@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:21:12.328Z",
+ "updated": "2026-12-17T22:43:54.791Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 96,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요? 할 일과 대략 기간만 적어 주면",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhERz_PHSJ4",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-18-0735-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-18-0735-howto/02.png"
@@ -535,18 +535,18 @@
   {
    "date": "2026-12-18",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-18T07:35:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
