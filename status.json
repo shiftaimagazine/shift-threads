@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:49:43.263Z",
+ "updated": "2026-12-18T08:53:50.259Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 96,
  "followersHistory": [
@@ -347,8 +347,20 @@
   "reels": []
  },
  "comments": {
-  "pending": 1,
+  "pending": 3,
   "items": [
+   {
+    "user": "eojjeoda_toon",
+    "text": "1인당 회비에 단톡방 공지까지 나오면 총무 일 반은 덜겠네요. 당일 불참자 생기면 프롬프트 다시 돌려야 하나요?",
+    "at": "2026-12-18T03:04:10+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/DhEtRJYjqry"
+   },
+   {
+    "user": "ysyht123",
+    "text": "송년회 총무 일, 회비 계산하고 공지 쓰다 하루 가는 거 맞죠. 인원·예산·후보 장소 메모만 붙이면 1인당 회비랑 장소 비교표, 단톡방 공지까지 한 번에 나온다는 게 실무적이네요. 예약 전에 가격·인원은 가게에 다시 확인하라는 마지막 한 줄까지, 저장해두고 써먹어야겠어요",
+    "at": "2026-12-18T03:09:44+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/DhEtRJYjqry"
+   },
    {
     "user": "ai_beat_note",
     "text": "사본 먼저 돌리는 습관 하나면 사고 확 줄죠 ㅎ",
@@ -356,7 +368,7 @@
     "post": "https://www.threads.com/@shift_ai_magazine/post/DhBtCwFD8ue"
    }
   ],
-  "updated": "2026-12-17T17:21:02.900Z"
+  "updated": "2026-12-18T08:53:50.205Z"
  },
  "replies": {
   "sent": [
