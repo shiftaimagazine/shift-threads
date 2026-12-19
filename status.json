@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:07:33.590Z",
+ "updated": "2026-12-19T22:43:58.271Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 96,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "직원 8명 한 달 근무표, 휴무 희망일 맞추다 반나절 가셨나요? 직원 수·하루 필요 인원·희망 휴무일을 적고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhJbbwJiW-s",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-20-0737-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-20-0737-howto/02.png"
@@ -557,18 +557,18 @@
   {
    "date": "2026-12-20",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-20T07:37:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
@@ -627,15 +627,6 @@
    "at": "2026-12-14T22:43:24+0000"
   },
   {
-   "hook": "고객 명단 정리, '(주)'·'주식회사'·'㈜' 하나씩 고치고 계신가요?",
-   "views": 998,
-   "likes": 1,
-   "replies": 2,
-   "reposts": 1,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg3Z1d4GePC",
-   "at": "2026-12-12T22:43:26+0000"
-  },
-  {
    "hook": "매주 같은 엑셀 정리, 손으로 20분씩 하고 계신가요?",
    "views": 672,
    "likes": 0,
@@ -652,6 +643,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg5-oHvlvPz",
    "at": "2026-12-13T22:43:33+0000"
+  },
+  {
+   "hook": "회의 전날, 안건 정리하고 공지 메일 쓰는 데 30분 쓰셨나요?",
+   "views": 227,
+   "likes": 0,
+   "replies": 2,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg6aGbXnICR",
+   "at": "2026-12-14T02:43:37+0000"
   }
  ]
 }
