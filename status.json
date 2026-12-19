@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:40:55.258Z",
+ "updated": "2026-12-19T16:04:31.657Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 96,
  "followersHistory": [
@@ -185,87 +185,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-19",
-  "posts": [
-   {
-    "id": "2026-12-19-0738-howto",
-    "at": "2026-12-19T07:38:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "구매 품의서, 견적 받고 나서 양식 채우는 게 더 오래 걸리시나요? 견적서와 '왜 사야 하는지' 메모 몇 줄을 붙이고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhG2oS6ozgO",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-19-0738-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-19-0738-howto/02.png"
-    ],
-    "views": 70,
-    "likes": 0,
-    "replies": 0,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "구매 품의서, 견적 받고 나서 양식 채우는 게 더 오래 걸리시나요?\n\n견적서와 '왜 사야 하는지' 메모 몇 줄을 붙이고\n아래 프롬프트를 쓰면\n목적·구매 내용·금액·업체 선정 이유가\n품의서 순서대로 나와요.\n\n금액·수량은 견적서와 꼭 맞춰 보세요.\n저장해 두고 써 보세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "구매 품의서\n==견적서==로 초안",
-      "sub": "목적·금액·선정 이유까지"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "품의서 프롬프트",
-      "body": "아래 견적서와 메모로 구매 품의서를 써 줘.\n순서: 제목 → 목적 → 구매 내용\n(품목·수량·단가·금액 표) →\n업체 선정 이유 → 기대 효과.\n견적서에 없는 숫자는 쓰지 마.\n[견적서·메모 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-19-1137-howto",
-    "at": "2026-12-19T11:37:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "이력서 내기 전에, AI 심사위원 3명에게 먼저 떨어뜨려 보게 하세요. 이름·연락처를 지운 이력서를 붙이고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhHR4kOG4bs",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-19-1137-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-19-1137-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [
-     "https://shiftaimagazine.com/tutorial/resume-reject-panel/"
-    ],
-    "topic": "AI Threads",
-    "parts": [
-     "이력서 내기 전에, AI 심사위원 3명에게 먼저 떨어뜨려 보게 하세요.\n\n이름·연락처를 지운 이력서를 붙이고\n아래 프롬프트를 쓰면\n인사팀·팀장·임원이 각자\n탈락 이유를 하나씩 짚어 줘요.\n\n숫자가 빠진 줄은 AI가 먼저 되물어요.\n내 기록 속 진짜 숫자로만 답하세요.",
-     "자세한 순서: https://shiftaimagazine.com/tutorial/resume-reject-panel/?utm_source=threads"
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "이력서\n==탈락 심사단==에 먼저",
-      "sub": "떨어뜨릴 이유만 3가지 듣기"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "탈락 심사단 프롬프트",
-      "body": "너는 이 이력서를 떨어뜨리려는\n심사위원 3명이야(인사팀·현업 팀장·임원).\n각자 탈락 이유를 하나씩만 말해 줘.\n숫자가 빠진 건 나한테 먼저 물어봐.\n[이름·연락처 지운 이력서 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-20",
   "posts": [
    {
@@ -360,10 +279,98 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-21",
+  "posts": [
+   {
+    "id": "2026-12-21-0736-howto",
+    "at": "2026-12-21T07:36:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "전체 실적 엑셀, 지점별로 잘라서 '다른 이름으로 저장' 12번 하시나요? 원본 파일을 클로드에 올리고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-21-0736-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-21-0736-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "전체 실적 엑셀, 지점별로 잘라서 '다른 이름으로 저장' 12번 하시나요?\n\n원본 파일을 클로드에 올리고\n아래 프롬프트를 쓰면\n지점마다 엑셀 파일이 따로 만들어져요.\n무료 요금제도 돼요.\n\n파일별 행 수가 원본과 맞는지 보세요.\n고객 연락처 열은 지우고 올리세요.",
+     "출처: Claude 도움말 https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "실적 엑셀\n==지점별 파일==로",
+      "sub": "12번 저장하지 않고 한 번에"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "파일 나누기 프롬프트",
+      "body": "올린 엑셀을 [지점] 열 기준으로 나눠서\n지점마다 엑셀 파일을 하나씩 만들어 줘.\n파일 이름은 '지점명_12월 실적'.\n머리글과 열 순서는 원본 그대로,\n마지막에 파일별 행 수 표도 보여 줘."
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-21-1139-howto",
+    "at": "2026-12-21T11:39:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "외부 교육 다녀와서 결과 보고서, 뭘 배웠는지 벌써 가물가물하신가요? 강의 자료 PDF와 손 메모를 같이 올리고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-21-1139-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-21-1139-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "외부 교육 다녀와서 결과 보고서, 뭘 배웠는지 벌써 가물가물하신가요?\n\n강의 자료 PDF와 손 메모를 같이 올리고\n아래 프롬프트를 쓰면\n배운 것 3가지와 업무에 쓸 곳까지\n한 장짜리 보고서가 나와요.\n\n강의 자료를 AI에 올려도 되는지 먼저 확인하세요.\n저장해 두고 써 보세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "교육 결과 보고서\n==자료 PDF==로 한 장",
+      "sub": "배운 것 3가지 + 업무에 쓸 곳"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "결과 보고서 프롬프트",
+      "body": "올린 강의 자료와 내 메모로\n교육 결과 보고서를 한 장으로 써 줘.\n순서: 교육 개요(일시·기관은 [ ]) →\n배운 것 3가지 → 업무에 쓸 곳 2가지.\n자료에 없는 내용은 지어내지 마."
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
+  "reels": []
+ },
  "comments": {
-  "pending": 0,
-  "items": [],
-  "updated": "2026-12-19T08:41:34.164Z"
+  "pending": 1,
+  "items": [
+   {
+    "user": "ysyht123",
+    "text": "가격·인원 한 번 더 확인하는 거, 당일 당황 막는 제일 쉬운 방법이죠. 송년회 잘 치를게요, 감사해요!",
+    "at": "2026-12-19T15:50:49+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/DhEtRJYjqry"
+   }
+  ],
+  "updated": "2026-12-19T16:04:31.600Z"
  },
  "replies": {
   "sent": [
@@ -391,32 +398,6 @@
   "total": 23
  },
  "days": [
-  {
-   "date": "2026-12-13",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-12-13T07:38:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-13T11:39:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-12-14",
    "total": 2,
