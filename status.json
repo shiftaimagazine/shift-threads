@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:52:13.859Z",
+ "updated": "2026-12-19T02:42:42.408Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 96,
  "followersHistory": [
@@ -229,8 +229,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "이력서 내기 전에, AI 심사위원 3명에게 먼저 떨어뜨려 보게 하세요. 이름·연락처를 지운 이력서를 붙이고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhHR4kOG4bs",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-19-1137-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-19-1137-howto/02.png"
@@ -550,11 +550,11 @@
   {
    "date": "2026-12-19",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -567,7 +567,7 @@
     {
      "at": "2026-12-19T11:37:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
