@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T16:02:46+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-19T22:39:20+09:00",
+ "message": "12-19T22:39 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -23,11 +23,11 @@
    "note": null
   },
   {
-   "key": "2026-12-17/1800",
-   "title": "마크 엔드 포탈 12칸이 처음부터 다 차 있을 확률, 1조분의 1이에요 🟩",
-   "at": "2026-12-17T18:00:00+09:00",
+   "key": "2026-12-20/1800",
+   "title": "마크에서 분홍 양을 만나려면, 평균 610마리를 세야 해요 🐑",
+   "at": "2026-12-20T18:00:00+09:00",
    "status": "scheduled",
-   "videoId": "7YxE_ThqY4k",
+   "videoId": "gwtbS13UPvk",
    "playlist": null,
    "note": null
   }
