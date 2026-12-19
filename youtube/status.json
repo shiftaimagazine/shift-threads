@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:29:22+09:00",
+ "updated": "2026-12-20T00:34:09+09:00",
  "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-19",
-   "at": "2026-12-19T10:00:00+09:00",
-   "slot": "10:00",
-   "kind": "new",
-   "title": "자소서 AI티, 6문장 전부 걸렸어요 📝",
-   "status": "scheduled",
-   "videoId": "SC25kt54Pjo",
-   "note": null
-  }
- ]
+ "items": []
 }
