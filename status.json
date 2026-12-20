@@ -1,12 +1,8 @@
 {
- "updated": "2026-12-20T22:44:11.074Z",
+ "updated": "2026-12-20T23:48:50.032Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
-  {
-   "date": "2026-11-03",
-   "followers": 76
-  },
   {
    "date": "2026-11-04",
    "followers": 77
@@ -182,6 +178,10 @@
   {
    "date": "2026-12-20",
    "followers": 97
+  },
+  {
+   "date": "2026-12-21",
+   "followers": 97
   }
  ],
  "today": {
@@ -199,9 +199,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-21-0736-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-21-0736-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 85,
+    "likes": 0,
+    "replies": 1,
     "sources": [
      "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude"
     ],
@@ -518,12 +518,21 @@
   },
   {
    "hook": "매주 같은 엑셀 정리, 손으로 20분씩 하고 계신가요?",
-   "views": 673,
+   "views": 674,
    "likes": 0,
    "replies": 6,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhBtCwFD8ue",
    "at": "2026-12-16T22:43:50+0000"
+  },
+  {
+   "hook": "직원 8명 한 달 근무표, 휴무 희망일 맞추다 반나절 가셨나요?",
+   "views": 392,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhJbbwJiW-s",
+   "at": "2026-12-19T22:43:54+0000"
   },
   {
    "hook": "회의 전날, 안건 정리하고 공지 메일 쓰는 데 30분 쓰셨나요?",
@@ -533,15 +542,6 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg6aGbXnICR",
    "at": "2026-12-14T02:43:37+0000"
-  },
-  {
-   "hook": "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요?",
-   "views": 198,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DhERz_PHSJ4",
-   "at": "2026-12-17T22:43:37+0000"
   }
  ]
 }
