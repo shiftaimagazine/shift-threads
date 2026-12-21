@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:47:32.801Z",
+ "updated": "2026-12-21T12:25:51.432Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -267,7 +267,80 @@
  },
  "tomorrow": {
   "date": "2026-12-22",
-  "posts": [],
+  "posts": [
+   {
+    "id": "2026-12-22-0737-howto",
+    "at": "2026-12-22T07:37:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "사내 규정 PDF 30쪽, 같은 질문을 매번 받고 계신가요? 규정 파일을 올리고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-22-0737-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-22-0737-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "사내 규정 PDF 30쪽, 같은 질문을 매번 받고 계신가요?\n\n규정 파일을 올리고\n아래 프롬프트를 쓰면\n자주 묻는 질문 20개와 답이 표로 나와요.\n\n답마다 쪽 번호가 붙으니 원문 확인도 쉬워요.\n팀 게시판에 올려 두고 써 보세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "규정 PDF로\n==FAQ 20개== 만들기",
+      "sub": "같은 질문 그만 받기"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "FAQ 만들기 프롬프트",
+      "body": "올린 규정 문서로 직원이 자주 물을\n질문 20개와 답을 표로 만들어 줘.\n열: 질문 | 답(2문장) | 근거 쪽 번호\n문서에 없는 내용은 쓰지 말고\n애매한 건 '담당 부서 확인'으로."
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-22-1138-howto",
+    "at": "2026-12-22T11:38:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "고객 전화 끊고 나서, 응대 기록 쓰고 후속 메일까지 또 쓰시나요? 통화하며 적은 메모만 붙이고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-22-1138-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-22-1138-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "고객 전화 끊고 나서, 응대 기록 쓰고 후속 메일까지 또 쓰시나요?\n\n통화하며 적은 메모만 붙이고\n아래 프롬프트를 쓰면\n응대 기록 표와 후속 메일 초안이 같이 나와요.\n\n약속한 날짜·금액은 메모와 꼭 맞춰 보세요.\n고객 이름·연락처는 빼고 붙이세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "통화 메모로\n==응대 기록==까지",
+      "sub": "기록 표와 후속 메일 한 번에"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "통화 정리 프롬프트",
+      "body": "아래 통화 메모로 두 가지를 만들어 줘.\n1) 응대 기록: 요청 | 답한 내용 |\n   약속한 일 | 기한\n2) 고객에게 보낼 후속 메일(5문장)\n메모에 없는 약속은 쓰지 마.\n[통화 메모 붙여넣기]"
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
   "reels": []
  },
  "comments": {
@@ -485,15 +558,28 @@
   },
   {
    "date": "2026-12-22",
-   "total": 0,
+   "total": 2,
    "ok": 0,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 0,
-   "needCards": 0,
-   "cardsReady": 0,
-   "times": [],
+   "scheduled": 2,
+   "needCards": 2,
+   "cardsReady": 2,
+   "times": [
+    {
+     "at": "2026-12-22T07:37:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    },
+    {
+     "at": "2026-12-22T11:38:00+09:00",
+     "format": "howto",
+     "status": "scheduled",
+     "cards": 2
+    }
+   ],
    "reels": []
   }
  ],
