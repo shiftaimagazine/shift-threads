@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:57:19.527Z",
+ "updated": "2026-12-21T02:43:41.431Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -232,8 +232,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "외부 교육 다녀와서 결과 보고서, 뭘 배웠는지 벌써 가물가물하신가요? 강의 자료 PDF와 손 메모를 같이 올리고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhMbqm8DdsV",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-21-1139-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-21-1139-howto/02.png"
@@ -460,11 +460,11 @@
   {
    "date": "2026-12-21",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -477,7 +477,7 @@
     {
      "at": "2026-12-21T11:39:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
@@ -535,13 +535,13 @@
    "at": "2026-12-19T22:43:54+0000"
   },
   {
-   "hook": "회의 전날, 안건 정리하고 공지 메일 쓰는 데 30분 쓰셨나요?",
-   "views": 227,
+   "hook": "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요?",
+   "views": 200,
    "likes": 0,
-   "replies": 2,
+   "replies": 1,
    "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg6aGbXnICR",
-   "at": "2026-12-14T02:43:37+0000"
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhERz_PHSJ4",
+   "at": "2026-12-17T22:43:37+0000"
   }
  ]
 }
