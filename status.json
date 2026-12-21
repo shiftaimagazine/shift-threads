@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:51:22.352Z",
+ "updated": "2026-12-21T22:44:07.797Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "사내 규정 PDF 30쪽, 같은 질문을 매번 받고 계신가요? 규정 파일을 올리고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhOlCrCj4vR",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-22-0737-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-22-0737-howto/02.png"
@@ -457,18 +457,18 @@
   {
    "date": "2026-12-22",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-22T07:37:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
@@ -505,15 +505,6 @@
    "at": "2026-12-15T22:43:17+0000"
   },
   {
-   "hook": "팀별로 받은 엑셀 7개, 양식이 다 달라서 복붙하고 계신가요?",
-   "views": 1325,
-   "likes": 12,
-   "replies": 1,
-   "reposts": 1,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg8jbE0myBi",
-   "at": "2026-12-14T22:43:24+0000"
-  },
-  {
    "hook": "매주 같은 엑셀 정리, 손으로 20분씩 하고 계신가요?",
    "views": 674,
    "likes": 0,
@@ -539,6 +530,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhERz_PHSJ4",
    "at": "2026-12-17T22:43:37+0000"
+  },
+  {
+   "hook": "줄글로 쓴 보고서, '~함·~임' 개조식으로 다시 고치고 계신가요?",
+   "views": 146,
+   "likes": 1,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg8-3m_Cdzs",
+   "at": "2026-12-15T02:43:25+0000"
   }
  ]
 }
