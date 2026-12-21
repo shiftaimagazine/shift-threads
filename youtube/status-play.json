@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T16:57:33+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-22T02:18:16+09:00",
+ "message": "12-22T02:18 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -29,6 +29,15 @@
    "status": "scheduled",
    "videoId": "gwtbS13UPvk",
    "playlist": null,
+   "note": null
+  },
+  {
+   "key": "2026-12-22/1800",
+   "title": "메가갸라도스 타고 서울에서 독도까지, 약 21분이면 도착해요 🌊",
+   "at": "2026-12-22T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "PmSz4eGLTx4",
+   "playlist": "게임 물리 검증",
    "note": null
   }
  ]
