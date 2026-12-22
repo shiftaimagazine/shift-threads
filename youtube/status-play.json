@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T17:01:35+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-23T00:21:32+09:00",
+ "message": "12-23T00:21 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -23,21 +23,21 @@
    "note": null
   },
   {
-   "key": "2026-12-20/1800",
-   "title": "마크에서 분홍 양을 만나려면, 평균 610마리를 세야 해요 🐑",
-   "at": "2026-12-20T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "gwtbS13UPvk",
-   "playlist": null,
-   "note": null
-  },
-  {
    "key": "2026-12-22/1800",
    "title": "메가갸라도스 타고 서울에서 독도까지, 약 21분이면 도착해요 🌊",
    "at": "2026-12-22T18:00:00+09:00",
    "status": "scheduled",
    "videoId": "PmSz4eGLTx4",
    "playlist": "게임 물리 검증",
+   "note": null
+  },
+  {
+   "key": "2026-12-23/1800",
+   "title": "마크 치킨 조키, 평균 좀비 400마리째에 한 번 나와요 🐔",
+   "at": "2026-12-23T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "q_fzK1G6Pdc",
+   "playlist": null,
    "note": null
   }
  ]
