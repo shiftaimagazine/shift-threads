@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:20:07.496Z",
+ "updated": "2026-12-22T22:43:50.706Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "주소가 한 칸에 다 들어간 명단, 시·구·동 나누다 한 시간 가셨나요? 주소 열만 복사해 붙이고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhRJzaOlg36",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-23-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-23-0738-howto/02.png"
@@ -457,18 +457,18 @@
   {
    "date": "2026-12-23",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-23T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
@@ -495,15 +495,6 @@
   }
  ],
  "top": [
-  {
-   "hook": "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요?",
-   "views": 2004,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 1,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg_IM9gjMvD",
-   "at": "2026-12-15T22:43:17+0000"
-  },
   {
    "hook": "매주 같은 엑셀 정리, 손으로 20분씩 하고 계신가요?",
    "views": 674,
@@ -539,6 +530,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhERz_PHSJ4",
    "at": "2026-12-17T22:43:37+0000"
+  },
+  {
+   "hook": "송년회 총무, 회비 계산하고 공지 쓰다 하루 가셨나요?",
+   "views": 131,
+   "likes": 0,
+   "replies": 5,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhEtRJYjqry",
+   "at": "2026-12-18T02:43:31+0000"
   }
  ]
 }
