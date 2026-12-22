@@ -1,12 +1,8 @@
 {
- "updated": "2026-12-21T22:44:07.797Z",
+ "updated": "2026-12-22T02:22:45.892Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
-  {
-   "date": "2026-11-04",
-   "followers": 77
-  },
   {
    "date": "2026-11-05",
    "followers": 77
@@ -182,6 +178,10 @@
   {
    "date": "2026-12-21",
    "followers": 97
+  },
+  {
+   "date": "2026-12-22",
+   "followers": 97
   }
  ],
  "today": {
@@ -199,9 +199,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-22-0737-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-22-0737-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 20,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -497,7 +497,7 @@
  "top": [
   {
    "hook": "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요?",
-   "views": 2003,
+   "views": 2004,
    "likes": 0,
    "replies": 0,
    "reposts": 1,
@@ -515,12 +515,21 @@
   },
   {
    "hook": "직원 8명 한 달 근무표, 휴무 희망일 맞추다 반나절 가셨나요?",
-   "views": 392,
+   "views": 393,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhJbbwJiW-s",
    "at": "2026-12-19T22:43:54+0000"
+  },
+  {
+   "hook": "전체 실적 엑셀, 지점별로 잘라서 '다른 이름으로 저장' 12번 하시나요?",
+   "views": 246,
+   "likes": 0,
+   "replies": 1,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhMAOlkH4di",
+   "at": "2026-12-20T22:43:53+0000"
   },
   {
    "hook": "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요?",
@@ -530,15 +539,6 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhERz_PHSJ4",
    "at": "2026-12-17T22:43:37+0000"
-  },
-  {
-   "hook": "줄글로 쓴 보고서, '~함·~임' 개조식으로 다시 고치고 계신가요?",
-   "views": 146,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg8-3m_Cdzs",
-   "at": "2026-12-15T02:43:25+0000"
   }
  ]
 }
