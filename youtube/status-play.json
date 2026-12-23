@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T16:55:51+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-24T00:15:54+09:00",
+ "message": "12-24T00:15 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -38,6 +38,15 @@
    "status": "scheduled",
    "videoId": "q_fzK1G6Pdc",
    "playlist": null,
+   "note": null
+  },
+  {
+   "key": "2026-12-24/1800",
+   "title": "핵을 상점에서 파는 로블록스 총게임, SHIFT PLAY가 직접 만들었어요 🎯",
+   "at": "2026-12-24T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "6ict75pEZp4",
+   "playlist": "게임 가계부",
    "note": null
   }
  ]
