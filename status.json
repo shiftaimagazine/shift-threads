@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:43:23.569Z",
+ "updated": "2026-12-23T02:43:48.834Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -229,8 +229,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "신입이 올 때마다 같은 업무를 처음부터 말로 설명하시나요? 내가 하는 순서를 대충 적어 붙이고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhRlRBnDhnO",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-23-1137-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-23-1137-howto/02.png"
@@ -457,11 +457,11 @@
   {
    "date": "2026-12-23",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -474,7 +474,7 @@
     {
      "at": "2026-12-23T11:37:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
