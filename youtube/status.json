@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:47:15+09:00",
+ "updated": "2026-12-24T00:05:07+09:00",
  "message": "올릴 쇼츠 없음",
  "limit": {
   "hit": false,
@@ -8,16 +8,5 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": [
-  {
-   "date": "2026-12-23",
-   "at": "2026-12-23T10:00:00+09:00",
-   "slot": "10:00",
-   "kind": "new",
-   "title": "클로드에 내 글투 가르치기, 내 글 3개면 끝 ✍️",
-   "status": "scheduled",
-   "videoId": "x4QtapS0IIA",
-   "note": null
-  }
- ]
+ "items": []
 }
