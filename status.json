@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:19:33.418Z",
+ "updated": "2026-12-23T09:12:52.097Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -268,9 +268,16 @@
   "reels": []
  },
  "comments": {
-  "pending": 0,
-  "items": [],
-  "updated": "2026-12-22T18:20:07.452Z"
+  "pending": 1,
+  "items": [
+   {
+    "user": "index_note_kr",
+    "text": "이 방식의 핵심은 AI가 되묻는 단계인 것 같아요. 숙련자는 '예외 상황에선 누구한테 확인받는가'를 당연하게 여기고 메모에서 빼먹거든요. 매뉴얼 초안이 나오면 신입에게 실제로 한 번 시켜 보고 막히는 지점을 반영해야 완성본이 됩니다. 초안 10분, 검증 1회가 실제 비용이겠네요.",
+    "at": "2026-12-23T03:20:38+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/DhRlRBnDhnO"
+   }
+  ],
+  "updated": "2026-12-23T09:12:52.053Z"
  },
  "replies": {
   "sent": [
