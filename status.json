@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:27:09.222Z",
+ "updated": "2026-12-23T17:54:13.780Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -185,84 +185,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-23",
-  "posts": [
-   {
-    "id": "2026-12-23-0738-howto",
-    "at": "2026-12-23T07:38:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "주소가 한 칸에 다 들어간 명단, 시·구·동 나누다 한 시간 가셨나요? 주소 열만 복사해 붙이고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhRJzaOlg36",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-23-0738-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-23-0738-howto/02.png"
-    ],
-    "views": 236,
-    "likes": 0,
-    "replies": 0,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "주소가 한 칸에 다 들어간 명단, 시·구·동 나누다 한 시간 가셨나요?\n\n주소 열만 복사해 붙이고\n아래 프롬프트를 쓰면\n시·구·동·나머지 주소가 칸별로 나뉜 표가 나와요.\n\n엑셀에 그대로 붙이고 몇 줄만 원본과 맞춰 보세요.\n이름·연락처 열은 빼고 붙이세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "주소 한 칸을\n==시·구·동==으로",
-      "sub": "명단 주소 칸별로 나누기"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "주소 나누기 프롬프트",
-      "body": "아래 주소 목록을 표로 나눠 줘.\n열: 시·도 | 시·군·구 | 읍·면·동 | 나머지\n줄 순서는 원본 그대로 두고\n나누기 애매한 줄은 '확인 필요'로.\n엑셀에 붙일 수 있게 표로만 줘."
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-23-1137-howto",
-    "at": "2026-12-23T11:37:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "신입이 올 때마다 같은 업무를 처음부터 말로 설명하시나요? 내가 하는 순서를 대충 적어 붙이고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhRlRBnDhnO",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-23-1137-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-23-1137-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "신입이 올 때마다 같은 업무를 처음부터 말로 설명하시나요?\n\n내가 하는 순서를 대충 적어 붙이고\n아래 프롬프트를 쓰면\n단계별 업무 매뉴얼 초안이 나와요.\n\n빠진 단계는 AI가 먼저 되물어요.\n저장해 두고 팀 폴더에 올려 보세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "업무 순서 메모로\n==매뉴얼== 초안",
-      "sub": "신입 설명 한 번으로 끝내기"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "매뉴얼 프롬프트",
-      "body": "아래 메모로 신입용 업무 매뉴얼을 써 줘.\n단계마다 번호 | 할 일 | 쓰는 파일·화면 |\n자주 하는 실수 한 줄을 넣고\n순서가 빠진 것 같으면 먼저 물어봐.\n[업무 순서 메모 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-24",
   "posts": [
    {
@@ -340,6 +262,11 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-25",
+  "posts": [],
+  "reels": []
+ },
  "comments": {
   "pending": 1,
   "items": [
@@ -378,32 +305,6 @@
   "total": 24
  },
  "days": [
-  {
-   "date": "2026-12-17",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-12-17T07:38:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-17T11:39:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-12-18",
    "total": 2,
@@ -584,6 +485,19 @@
      "cards": 2
     }
    ],
+   "reels": []
+  },
+  {
+   "date": "2026-12-25",
+   "total": 0,
+   "ok": 0,
+   "failed": 0,
+   "expired": 0,
+   "waiting": 0,
+   "scheduled": 0,
+   "needCards": 0,
+   "cardsReady": 0,
+   "times": [],
    "reels": []
   }
  ],
