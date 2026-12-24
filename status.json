@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:12:30.300Z",
+ "updated": "2026-12-24T22:43:59.465Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "월간 보고, 숫자 표는 있는데 '전월 대비 몇 % 늘었다' 문장 쓰는 데 30분 가시나요? 이번 달·지난달 숫자 표를 붙이고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhWTaRKH27g",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-25-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-25-0738-howto/02.png"
@@ -457,18 +457,18 @@
   {
    "date": "2026-12-25",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-25T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
@@ -523,15 +523,6 @@
    "at": "2026-12-20T22:43:53+0000"
   },
   {
-   "hook": "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요?",
-   "views": 201,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DhERz_PHSJ4",
-   "at": "2026-12-17T22:43:37+0000"
-  },
-  {
    "hook": "송년회 총무, 회비 계산하고 공지 쓰다 하루 가셨나요?",
    "views": 131,
    "likes": 0,
@@ -539,6 +530,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhEtRJYjqry",
    "at": "2026-12-18T02:43:31+0000"
+  },
+  {
+   "hook": "구매 품의서, 견적 받고 나서 양식 채우는 게 더 오래 걸리시나요?",
+   "views": 114,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhG2oS6ozgO",
+   "at": "2026-12-18T22:43:49+0000"
   }
  ]
 }
