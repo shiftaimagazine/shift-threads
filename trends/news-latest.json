@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T18:14:36.849Z",
- "kstDate": "2026-12-24",
+ "updated": "2026-12-24T17:56:27.713Z",
+ "kstDate": "2026-12-25",
  "windowHours": 48,
  "note": "글쓰기 작업용 뉴스 후보. 쓰기로 한 소식은 반드시 link 원문을 열어 숫자·날짜를 확인할 것. summary 는 피드 요약이라 사실 확인 근거로 쓰지 않음.",
  "items": [
@@ -29,70 +29,230 @@
    "kind": "official",
    "lang": "en",
    "official": true,
+   "title": "A Sonnet for Another Machine",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "published": "2026-12-23T00:00:00.000Z",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control."
+  },
+  {
+   "source": "OpenAI",
+   "kind": "official",
+   "lang": "en",
+   "official": true,
    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
    "link": "https://openai.com/index/chatgpt-financial-services-updates",
    "published": "2026-12-22T19:00:00.000Z",
    "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
   },
   {
-   "source": "Google Research",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "Embedding-free topic discovery in Google Shopping",
-   "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
-   "published": "2026-12-22T15:57:40.000Z",
-   "summary": "Machine Intelligence"
-  },
-  {
-   "source": "Google DeepMind",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "Bringing real-time security oversight to AI agents",
-   "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-   "published": "2026-12-22T14:02:46.000Z",
-   "summary": "An early assessment of Google DeepMind’s built-in security oversight agent."
-  },
-  {
-   "source": "OpenAI",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "An update on OpenAI’s approach to safety cases",
-   "link": "https://openai.com/index/openai-safety-cases-update",
-   "published": "2026-12-22T12:00:00.000Z",
-   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
-  },
-  {
-   "source": "OpenAI",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "Opening an OpenAI Office in Canada",
-   "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-   "published": "2026-12-22T00:00:00.000Z",
-   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents."
-  },
-  {
    "source": "AI타임스",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=218789",
-   "published": "2026-12-23T18:17:58.000Z",
-   "summary": "내년 맞춤형 AI 가속기 출하량이 처음으로 AI GPU를 넘어설 것이라는 전망이 나왔다. 구글과 아마존 등 대형 클라우드 업체들이 자체 AI 칩 도입을 늘리면서, 특히 구글은 AI 가속기 출하량과 고대역폭메모리(HBM) 수요 모두에서 엔비디아에 근접할 것으로 예상됐다.대만 시장조사업체 디지타임스 리서치는 21일 공개한 보고서에서 내년 글로벌 클라우드 AI 가속기용 HBM 비트 수요가 올해 대비 76.7% 증가하고, 맞춤형 AI 가속기 출하량이 처음으로 GPU를 넘어설 것으로 전망했다.디지타임스 리서치가 지난 10월 공개한 출하량 전"
+   "title": "GPT-에이다, '편집 가능' 애니메이션·게임 공개...\"제작 방식 바뀔 것\"",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218848",
+   "published": "2026-12-24T17:50:00.000Z",
+   "summary": "오픈AI가 차세대 모델 'GPT-에이다(GPT-Ada)'로 제작한 애니메이션과 게임을 잇달아 공개했다. 단순히 영상이나 이미지를 생성하는 데 그치지 않고 캐릭터와 배경, 움직임 등을 개별적으로 수정할 수 있는 3D 세계를 구축한다는 점에서 영화와 게임 제작 방식이 크게 달라질 것이라는 전망이 나온다.오픈AI는 23일(현지시간) 공식 홈페이지와 X를 통해 인간 제작진과 GPT-에이다가 함께 제작한 약 2분 분량의 애니메이션과 여러 제작 실험을 공개했다. 지난 21일 일부 기업과 연구기관을 대상으로 최첨단 모델을 제공하는 '보이저(Vo"
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Why tech made us feel insane this year",
+   "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "published": "2026-12-24T16:01:28.000Z",
+   "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline."
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "published": "2026-12-24T15:00:00.000Z",
+   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things."
   },
   {
    "source": "긱뉴스",
    "kind": "community",
    "lang": "ko",
    "official": false,
-   "title": "Anthropic, Claude 5.6부터 JSON 스키마 준수를 보장하지 않고 실패한 응답에도 과금한다고 발표",
-   "link": "https://news.hada.io/topic?id=39572&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "published": "2026-12-23T17:37:27.000Z",
-   "summary": "Anthropic이 Claude 5.6부터 API의 구조화 출력 기능에서 지정한 JSON 스키마 준수 보장 을 철회함 Anthropic API를 직접 호출하면 스키마를 지키지 못해도 요청은 성공으로 처리되며, 공식 SDK가 자동으로 재시도하지 않아 앱에서 응답마다 실패 여부를 확인해야 함 스키마를 지키지 못한 응답에도 요금이 부과 되며, Claude가 JSON 출력이나 도구 호출 전에 생성했지만 API로 반환하지 않은 텍스트에도 요금이 부과될 수 있음 반환되지 않는 토큰도 응답 한도에 포함돼 Anthropic은 출력이 중간에 잘리지 않도록 max_tokens 를 기존"
+   "title": "네덜란드 법원, Meta 스마트 안경 판매 금지와 개인정보 처리 제한 명령",
+   "link": "https://news.hada.io/topic?id=39636&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "published": "2026-12-24T13:43:16.000Z",
+   "summary": "암스테르담 법원이 Meta Platforms Technologies Ireland에 직접 또는 제3자를 통해 네덜란드 일반 소비자에게 Meta 스마트 안경을 판매하는 행위 를 금지함 별도 가처분 판결에서는 Meta Platforms Ireland가 안경으로 수집한 네덜란드 거주자의 개인정보를 유효한 법적 근거 없이 처리하지 못하도록 명령함 일반 사진과 동영상 촬영 시에는 LED가 깜빡이지만, AI 비서가 질문에 답하기 위해 주변을 촬영할 때는 LED가 켜지지 않음 법원은 사용자가 직접 촬영과 업로드를 결정하더라도 기기 설계와 기본 설정을 결정하는 Meta의 개인정보 "
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "published": "2026-12-24T13:08:03.000Z",
+   "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees"
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "The night sky is not your server farm",
+   "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+   "published": "2026-12-24T12:00:00.000Z",
+   "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received ["
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "published": "2026-12-24T11:33:09.000Z",
+   "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 796 # Comments: 482"
+  },
+  {
+   "source": "와이어드 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+   "published": "2026-12-24T11:00:00.000Z",
+   "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?"
+  },
+  {
+   "source": "와이어드 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+   "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+   "published": "2026-12-24T11:00:00.000Z",
+   "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, are yearning for something bigger."
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "published": "2026-12-24T10:50:37.000Z",
+   "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some "
+  },
+  {
+   "source": "MIT 테크놀로지 리뷰",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "AI is giving people an extreme case of future shock",
+   "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "published": "2026-12-24T10:00:00.000Z",
+   "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI "
+  },
+  {
+   "source": "바이라인네트워크",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[그게 뭔가요] AI 취약점에 점수 매기는 ‘AIVSS’",
+   "link": "https://byline.network/2026/12/24-683/",
+   "published": "2026-12-24T08:22:00.000Z",
+   "summary": "인공지능(AI) 에이전트의 등장으로 소프트웨어 취약점의 평가 범위도 넓어지고 있다. AI 에이전트 역시 소프트웨어의 일종이지만 스스로 작업을 계획하고 실행하는 특성이 있다. 이 과정에서 외부 도구를 호출하거나 다른 에이전트와 협업할 때 발생하는 보안 위험까지 고려해야 한다. 그렇다면 AI 에이전트의 이런 특성을 취약점 평가에 어떻게 반영할 수 있을까. 이런 고민에서 출발한 게 국제 비영리 보안단체 오와스프(OWASP, 오픈소스 웹 애플리케이션 보안 프로젝트)가 지난 22일 공개한 ‘AI 취약점 평가 시스템(AIVSS)’ 1.0이다. 기존 CVSS에 AI 에이전트의 행"
+  },
+  {
+   "source": "바이라인네트워크",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[단독] 토스페이먼츠의 AI 영업사원, 법적 문제 없나",
+   "link": "https://byline.network/2026/12/1223-9/",
+   "published": "2026-12-24T07:57:18.000Z",
+   "summary": "비바리퍼블리카(토스)의 전자지급결제대행(PG) 자회사 토스페이먼츠가 인공지능(AI) 상담원을 활용해 가맹점 대상 영업전화를 진행하고 있다. AI 상담원이 직접 전화를 걸어 PG 서비스 도입이나 기존 결제 서비스 전환을 권유하는 방식이다. AI 활용이 고객 응대를 넘어 기업의 영업 영역으로 확대되면서 이용자의 거절 의사 처리와 법적 책임을 둘러싼 과제도 제기된다."
+  },
+  {
+   "source": "바이라인네트워크",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "인간 아닌 AI를 위한 프로그래밍 언어 ‘래틀’",
+   "link": "https://byline.network/2026/12/24-669/",
+   "published": "2026-12-24T02:25:59.000Z",
+   "summary": "인간 대신 AI가 소프트웨어 코드를 작성하는 시대에 이르자, 아예 인간보다 AI를 우선하는 프로그래밍 언어가 등장하기 시작했다. 프로그래밍 언어는 그동안 인간의 더 쉽고 효율적인 소프트웨어 개발에 초점을 맞춰 발전해왔는데, AI가 인간을 대신해 코드를 작성하는 시대에 같은 접근법을 유지할 것이냐는 고민이다. 프런티어 AI 모델을 개발사 앤트로픽이 이 질문에 새로운 프로그래밍 언어 ‘래틀(Rattle)’이란 답안을 제출했다. 개발자들은 기대와 호기심만큼 강한 거부감을 드러냈다."
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "published": "2026-12-23T22:19:38.000Z",
+   "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X."
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "Anthropic's \"shadow company\" of AI agents",
+   "link": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+   "published": "2026-12-23T20:58:30.000Z",
+   "summary": "Article URL: https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/ Comments URL: https://news.ycombinator.com/item?id=51028795 Points: 100 # Comments: 93"
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+   "link": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+   "published": "2026-12-23T19:56:25.000Z",
+   "summary": "Article URL: https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes Comments URL: https://news.ycombinator.com/item?id=51028083 Points: 204 # Comments: 95"
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "published": "2026-12-23T18:51:10.000Z",
+   "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab."
+  },
+  {
+   "source": "아스테크니카 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+   "published": "2026-12-23T18:30:32.000Z",
+   "summary": "Without good prompts, AI writes too many words too quickly."
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+   "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+   "published": "2026-12-23T18:12:10.000Z",
+   "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them."
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "published": "2026-12-23T17:46:50.000Z",
+   "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 478 # Comments: 227"
   },
   {
    "source": "아스테크니카 AI",
@@ -175,16 +335,6 @@
    "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it d"
   },
   {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "와디즈, 2027 펀딩 트렌드 전망…“이색 굿즈·생활 밀착형 AI 뜬다”",
-   "link": "https://www.etnews.com/20261223000500",
-   "published": "2026-12-23T14:28:13.000Z",
-   "summary": "와디즈가 내년 크라우드펀딩 시장에서 친숙한 브랜드를 활용한 이색 굿즈와 생활 밀착형 인공지능(AI) 제품이 인기를 끌 것으로 전망했다. 와디즈는 올해 1월 1일부터 이달 18일까지 개설된 펀딩 프로젝트 1만4273개를 분석해 2027년 5대 펀딩 트렌드를 선정했다고 23일 밝혔다. 특히 기존 브랜드와 지식재산(IP)을 색다른 상품에 접목하는 '딴짓 브랜딩'에 주목했다. 올해 펀딩 참여 건수 상위 5개 프로젝트 가운데 3개가 식품 브랜드를 활용한"
-  },
-  {
    "source": "더버지 AI",
    "kind": "media",
    "lang": "en",
@@ -195,24 +345,14 @@
    "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experien"
   },
   {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "클로드서 국내 판례 기반 답변…로앤컴퍼니 '슈퍼로이어' 연동",
-   "link": "https://www.etnews.com/20261223000497",
-   "published": "2026-12-23T14:01:19.000Z",
-   "summary": "앤트로픽의 생성형 인공지능(AI) '클로드'에서 국내 판례 552만건을 토대로 법률 쟁점을 분석하고 검토 의견서까지 작성할 수 있게 됐다. 로앤컴퍼니는 클로드와 법률 AI 서비스 '슈퍼로이어'를 연동하는 '슈퍼로이어 MCP 커넥터'를 출시했다고 23일 밝혔다. AI 모델과 외부 서비스를 연결하는 표준 규격인 모델 컨텍스트 프로토콜(MCP)을 활용했다. 슈퍼로이어는 클로드 커넥터 디렉터리 내 법률 부문에 인증 커넥터로 이름을 올렸다. 이용자가 클"
-  },
-  {
    "source": "해커뉴스 (AI, 100점↑)",
    "kind": "community",
    "lang": "en",
    "official": false,
-   "title": "The Great AI Freakout Is Coming",
+   "title": "The great AI freakout is coming",
    "link": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
    "published": "2026-12-23T13:24:42.000Z",
-   "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 116 # Comments: 202"
+   "summary": "Article URL: https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/ Comments URL: https://news.ycombinator.com/item?id=51022760 Points: 206 # Comments: 339"
   },
   {
    "source": "바이라인네트워크",
@@ -245,26 +385,6 @@
    "summary": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus Imagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Your family is likely"
   },
   {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "韓 AI 경쟁력 美·中 이어 3위…'AI 주권' 확보 과제",
-   "link": "https://www.etnews.com/20261223000493",
-   "published": "2026-12-23T11:28:45.000Z",
-   "summary": "한국이 인공지능(AI) 국가 경쟁력 평가에서 미국과 중국에 이어 세계 3위에 올랐다. AI 특허와 생성형 AI 활용 속도, 독자 모델 개발 등에서 경쟁력을 확보했지만 데이터와 인프라 부문은 각각 16위에 머물렀다. AI를 개발하고 활용하는 역량에 비해 이를 독립적으로 운영하고 통제할 기반은 상대적으로 취약하다는 분석이다. 서한준 네덜란드 트벤터대 교수는 신간 '소버린 AI'(에이베다 퍼블리싱)를 통해 세계 46개국의 AI 경쟁력을 비교·분석한"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "국립과천과학관에 '출연연' 로봇 떴다...연구성과 7건 한자리에",
-   "link": "https://www.etnews.com/20261223000491",
-   "published": "2026-12-23T10:58:40.000Z",
-   "summary": "정부출연연구기관(출연연)의 로봇 연구성과를 모은 상설 전시 공간이 국립과천과학관에 마련됐다. 국가과학기술연구회(NST·이사장 김영식)은 국립과천과학관 1층 미래상상SF관에 'NST-출연연 로봇연구실'을 개관했다고 23일 밝혔다. 로봇연구실은 내년까지 상설 전시로 운영되며, 별도 예약 없이 누구나 관람할 수 있다. 주요 전시품은 △드럼 로봇 모펫(한국과학기술연구원) △감정을 표현하는 얼굴형 로봇 레이(한국과학기술연구원) △교감형 반려 로봇 페페("
-  },
-  {
    "source": "더버지 AI",
    "kind": "media",
    "lang": "en",
@@ -275,16 +395,6 @@
    "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source Vi"
   },
   {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "씨에스리, 경찰 특화 AI 에이전트 개발 성과로 과기정통부 장관 표창",
-   "link": "https://www.etnews.com/20261223000487",
-   "published": "2026-12-23T10:32:14.000Z",
-   "summary": "인공지능(AI) 전문기업 씨에스리가 경찰청과 공동 추진한 치안 특화 AI 에이전트 개발 성과를 인정받아 부총리 겸 과학기술정보통신부 장관 표창을 받았다. 씨에스리는 지난 18일 서울 마포구 누리꿈스퀘어에서 열린 '공공AX 및 AI민생 10대 프로젝트 성과공유회'에서 장관 표창을 수상했다고 밝혔다. 과학기술정보통신부와 정보통신산업진흥원(NIPA)이 주최한 이번 행사는 2026년 공공부문 AI 전환(AX) 사업의 주요 성과를 공유하기 위해 마련됐다"
-  },
-  {
    "source": "와이어드 AI",
    "kind": "media",
    "lang": "en",
@@ -293,76 +403,6 @@
    "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
    "published": "2026-12-23T10:30:00.000Z",
    "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating."
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "위세아이텍, 에스컬레이터 AI 예지보전 국책과제 성공적 마무리",
-   "link": "https://www.etnews.com/20261223000486",
-   "published": "2026-12-23T10:27:07.000Z",
-   "summary": "인공지능(AI)·데이터 플랫폼 전문기업 위세아이텍(대표 김다산·이제동)은 주관기관으로 수행한 '역주행 사고 방지를 위한 에스컬레이터 및 예지보전 시스템 개발' 국가 연구개발사업의 3차년도 공인 성능시험에서 평가 항목 5개 모두 목표치를 초과 달성했다고 23일 밝혔다. 이번 과제는 산업통상자원부와 한국산업기술기획평가원(KEIT)이 추진하는 기계장비산업기술개발사업이다. 2024년 4월부터 2026년 12월까지 33개월간 약 45억원 규모로 진행됐다"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "제논 “멀티·퍼스널 에이전트, 기업 AI 시장 주도할 것”",
-   "link": "https://www.etnews.com/20261223000481",
-   "published": "2026-12-23T10:13:29.000Z",
-   "summary": "고석태 제논 대표는 23일 서울 서초구 양재 엘타워에서 'AI 익스피리언스 데이'를 열고 기업 인공지능(AI) 시장의 3대 키워드로 멀티 에이전트, 퍼스널 에이전트, 에이전트 마켓플레이스를 제시했다. 고 대표는 AI 도입 여부가 아닌 AI를 활용해 어떤 성과를 창출하느냐가 기업 경쟁력을 좌우할 것으로 전망했다. 개별 업무에 AI 에이전트를 도입하는 것을 넘어 기업 데이터와 업무 시스템을 유기적으로 연결하고 조직 전반의 업무 방식을 재편해야 한다"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "일레븐랩스, 회의 기록·음성 인식 AI 앱 '일레븐AI' 공개",
-   "link": "https://www.etnews.com/20261223000480",
-   "published": "2026-12-23T10:12:24.000Z",
-   "summary": "일레븐랩스는 회의 기록과 음성 인식 기능을 통합한 인공지능(AI) 데스크톱 앱 '일레븐AI'를 공개했다고 23일 밝혔다. 일레븐AI는 맥용 얼리 액세스 버전으로 출시됐다. 일레븐AI는 회의 내용을 AI 도구를 활용해 문서로 기록하도록 지원한다. 온라인·대면 회의 내용을 기록하고 회의록, 요약본, 업무 목록, 이메일 초안 등을 생성한다. 일레븐랩스의 음성 인식 모델 '스크라이브'를 적용했다. 화자를 구분해 음성을 인식하고 인물 이름이나 기업 내부"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "인핸스 “AI 이용자 67%, 조직 AI 활용은 개인·동료 수준”",
-   "link": "https://www.etnews.com/20261223000479",
-   "published": "2026-12-23T10:11:58.000Z",
-   "summary": "인핸스는 국내 기업의 인공지능(AI) 활용 실태를 담은 보고서 '기업 AI 현황'을 23일 발간했다. 국내 기업·기관 종사자 1035명을 설문 조사하고 AI 프로젝트 경험자 166명을 심층 조사했다. 전체 응답자의 85.6%는 매일 또는 거의 모든 업무에서 AI를 사용한다고 답했다. 이들 중 66.7%는 소속 조직의 AI 활용이 개인적 사용이나 동료 간 활용법 공유 수준에 머물러 있다고 응답했다. 부서의 표준 업무 절차나 업무 시스템을 통해 A"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "ETRI, 피지컬 AI 국제표준 개발 주도한다...ISO 프로젝트 리더 수임",
-   "link": "https://www.etnews.com/20261223000472",
-   "published": "2026-12-23T09:28:55.000Z",
-   "summary": "국내 연구진이 피지컬 인공지능(AI) 국제표준 개발에 나선다. 경남 지역에서의 제조기업 기술 적용 경험을 활용, 피지컬 AI 기술 경쟁력 강화에 나선다. 한국전자통신연구원(ETRI)은 지난달 중국 항저우에서 열린 국제표준화기구(ISO) 자동화 시스템 및 통합 기술위원회(ISO/TC 184) 총회에서 '디지털 제조를 위한 피지컬 AI 프레임워크' 기술보고서(TR) 개발 승인을 받았다고 밝혔다. 아울러 ETRI는 이번 회의에서 기술보고서 개발을 총"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "IPTV 직접채널 허용·약관 신고 개선…방미통위 유료방송 발전방안 공개",
-   "link": "https://www.etnews.com/20261223000456",
-   "published": "2026-12-23T09:20:00.000Z",
-   "summary": "방송미디어통신위원회가 IPTV의 직접사용채널 허용과 종합유선방송사업자(SO) 지역채널의 IPTV 재송신 허용을 검토한다. 시청데이터 활용과 방송 분야 AI 전환을 위한 지원책을 마련하고, 이용약관 신고도 간소화할 예정이다. 방미통위는 23일 제60차 전체회의에서 이같은 내용의 '유료방송미디어 경쟁력 강화방안'을 보고했다. 방안은 △미래 성장 기반 확충 △중소방송 경쟁력 강화 및 제도적 안전망 마련 △규제 합리화를 3대 전략으로 제시했다. 방미통"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "KAIST, 'AI 네이티브' 교육 혁신 속도낸다...수업·평가부터 학생 선발까지 재구성",
-   "link": "https://www.etnews.com/20261223000470",
-   "published": "2026-12-23T09:15:06.000Z",
-   "summary": "한국과학기술원(KAIST·총장 배충식)이 인공지능(AI) 시대의 대학 교육 전반을 새롭게 설계한다. 내년 봄학기부터 수업 활동별 AI 활용 기준을 강의계획서에 명시하기로 하는 등 혁신에 속도를 내고 있다. KAIST는 지난 22일 오후 대전 본원에서 '제1회 KAIST AI 교육 라운드테이블'을 개최하고, 교학부총장을 위원장으로 하는 'AI시대 교육 및 평가 모델 수립위원회'를 발족했다고 23일 밝혔다. 배충식 총장은 “학생들이 스스로 생각하는"
   },
   {
    "source": "해커뉴스 (AI, 100점↑)",
@@ -442,7 +482,7 @@
    "title": "AI is worse for the climate than previously known",
    "link": "https://skepticalscience.com/ai-worse-for-climate.html",
    "published": "2026-12-22T21:02:33.000Z",
-   "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 241 # Comments: 161"
+   "summary": "Article URL: https://skepticalscience.com/ai-worse-for-climate.html Comments URL: https://news.ycombinator.com/item?id=51013474 Points: 247 # Comments: 165"
   },
   {
    "source": "테크크런치 AI",
@@ -455,16 +495,6 @@
    "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise."
   },
   {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Mathematicians challenge OpenAI to show its receipts",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-   "published": "2026-12-22T19:43:10.000Z",
-   "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the late"
-  },
-  {
    "source": "해커뉴스 (AI, 100점↑)",
    "kind": "community",
    "lang": "en",
@@ -472,7 +502,7 @@
    "title": "I do not consent to be governed by AI corporations",
    "link": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
    "published": "2026-12-22T19:28:08.000Z",
-   "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 477 # Comments: 241"
+   "summary": "Article URL: https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/ Comments URL: https://news.ycombinator.com/item?id=51011848 Points: 504 # Comments: 261"
   },
   {
    "source": "와이어드 AI",
@@ -483,256 +513,6 @@
    "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
    "published": "2026-12-22T18:00:43.000Z",
    "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws."
-  },
-  {
-   "source": "아스테크니카 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-   "link": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-   "published": "2026-12-22T17:20:26.000Z",
-   "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\""
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-   "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-   "published": "2026-12-22T16:41:50.000Z",
-   "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-   "link": "https://mistral.ai/news/mistral-discovery/",
-   "published": "2026-12-22T15:58:09.000Z",
-   "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 1545 # Comments: 324"
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-   "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-   "published": "2026-12-22T15:45:15.000Z",
-   "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Are we in the middle of the next crypto war?",
-   "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-   "published": "2026-12-22T15:00:00.000Z",
-   "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-   "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-   "published": "2026-12-22T13:33:18.000Z",
-   "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "published": "2026-12-22T13:27:18.000Z",
-   "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \""
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-   "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-   "published": "2026-12-22T11:00:00.000Z",
-   "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Filmmakers should take note."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Meta Muses can now talk to each other",
-   "link": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-   "published": "2026-12-22T10:41:22.000Z",
-   "summary": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties ar"
-  },
-  {
-   "source": "MIT 테크놀로지 리뷰",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "AI in science: 5 existential questions, answered",
-   "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-   "published": "2026-12-22T10:00:00.000Z",
-   "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It "
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "“알아서 취약점 찾고 검증까지” 고려대가 만든 AI 보안 도구 ‘벌파인더’",
-   "link": "https://byline.network/2026/12/22-647/",
-   "published": "2026-12-22T09:01:59.000Z",
-   "summary": "고려대학교 AI보안연구소(AISRI, 소장 이상근)가 인공지능(AI)으로 소프트웨어(SW) 취약점을 찾고 실제 프로그램에서 오류를 재현하는 과정을 자동화한 ‘벌파인더(VulFinder)’를 개발했다. 벌파인더는 여러 AI 에이전트가 소스코드 분석부터 오류 재현까지 작업을 나눠 맡도록 설계한 프레임워크다. 고려대 연구진은 22일 서울 HJ비즈니스센터 광화문점에서 열린 ‘에이전틱 AI 기반 SW 취약점 자동탐지 프레임워크 기술발표회’에서 “오는 23일 벌파인더를 깃허브에 오픈소스로 공개하고 외부 개발자·보안 연구자들과 검증 결과와 개선안을 공유하며 기능을 보완해 나갈 계"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "“앞으로 3년이 골든타임”…피지컬AI에 2조원 투입하는 정부",
-   "link": "https://byline.network/2026/12/3829490283409238/",
-   "published": "2026-12-22T05:36:05.000Z",
-   "summary": "이소라 과학기술정보통신부(과기정통부) 정보통신산업정책과장은 21일 서울 중구 더그랜드롯데 서울에서 열린 ‘피지컬AI 얼라이언스 총회 및 성과보고회’에서 이같이 말했다."
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "피클이 나 대신 계좌이체를 요청한다면…우리은행의 고민",
-   "link": "https://byline.network/2026/12/1221-6/",
-   "published": "2026-12-22T03:54:32.000Z",
-   "summary": "옥일진 우리은행 AX혁신그룹장(부행장)은 21일 자체 개발한 인공지능(AI) 에이전트 외에 피클(Pickle)과 같은 외부 AI 에이전트를 은행 업무에 연동할 계획이 있는지를 묻는 질문에 외부 에이전트의 은행 접근 범위에 대한 검토가 필요하다고 밝혔다. 향후 다양한 외부 AI 에이전트가 등장해 고객을 대신해 은행에 정보 조회나 거래를 요청할 수 있는 만큼, 이를 어디까지 수용할지 정책적 판단이 필요하다는 설명이다. 관련 서비스가 아직 초기 단계인 만큼 시장 상황을 지켜보겠다는 입장이다."
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "작은 브랜드는 어떻게 더 큰 사업을 만들까",
-   "link": "https://byline.network/2026/12/21_29182773-4/",
-   "published": "2026-12-22T03:43:03.000Z",
-   "summary": "미국 코스트코에 처음으로 납품하면서 손해를 3억원이나 본 식품회사가 있습니다. 반려견 간식을 대만에 수출하기 위해 바이어와 76통의 이메일을 주고받은 회사도 있고요. 부모님이 수십 년간 쌓아온 한과 제조 노하우를 인공지능(AI)으로 매뉴얼화하는 회사도 있습니다. 모두 자신만의 상품을 만들어 판매해 온 작은 브랜드들이 사업을 한 단계 더 키우는 과정에서 겪은 일입니다. 국내를 넘어 새로운 고객을 확보하기 위해 해외 시장의 문을 두드리는가 하면, 한정된 인력과 자원으로 더 많은 일을 해내기 위해 AI를 활용하고 있는데요. 지난 17일 서울 코엑스에서 디지털상공인연합이 주"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
-   "link": "https://iacr.org/policy/ai_statement.html",
-   "published": "2026-12-21T22:56:11.000Z",
-   "summary": "Article URL: https://iacr.org/policy/ai_statement.html Comments URL: https://news.ycombinator.com/item?id=50998800 Points: 109 # Comments: 23"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "[주간 리포트] AI 에이전트, 새로운 시장의 탄생",
-   "link": "https://byline.network/2026/12/21-650/",
-   "published": "2026-12-21T22:38:44.000Z",
-   "summary": "바이라인 주간 프리미엄 트렌드 리포트 501호가 발간됐습니다. 이번 호 딥다이브에서는 ‘AI 에이전트, 새로운 시장의 탄생’을 다뤘습니다. 지난 한 주 동안 놓치지 말았어야 할 국내외 IT 이슈들이 무엇이 있었는지 ▲전기·전자 ▲인터넷·콘텐츠·게임 ▲커머스·물류 ▲디지털 금융 ▲AI·엔터프라이즈 IT 등 분야별 핫토픽과 옐로스토리, 딥다이브에서 확인하세요."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "published": "2026-12-21T21:55:48.000Z",
-   "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-   "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-   "published": "2026-12-21T21:52:38.000Z",
-   "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI."
-  },
-  {
-   "source": "아스테크니카 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
-   "link": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-   "published": "2026-12-21T21:44:38.000Z",
-   "summary": "Developers are turning free data export into shareable cards."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "published": "2026-12-21T21:35:40.000Z",
-   "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
-  },
-  {
-   "source": "아스테크니카 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "When AI can outthink us, what still makes humans special?",
-   "link": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-   "published": "2026-12-21T21:08:03.000Z",
-   "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision."
-  },
-  {
-   "source": "아스테크니카 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Robots build solar farms as US solar power growth faces labor shortage",
-   "link": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-   "published": "2026-12-21T20:29:59.000Z",
-   "summary": "One robot can install 600 solar panels per day in tandem with a human coworker."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-   "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-   "published": "2026-12-21T20:14:47.000Z",
-   "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-   "link": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-   "published": "2026-12-21T19:30:00.000Z",
-   "summary": "Pricing will remain the same for both models."
-  },
-  {
-   "source": "MIT 테크놀로지 리뷰",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Why biologists sense an AI reckoning ahead",
-   "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-   "published": "2026-12-21T19:26:41.000Z",
-   "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Cla"
   }
  ]
 }
