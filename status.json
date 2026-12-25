@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:26:20.048Z",
+ "updated": "2026-12-25T16:51:43.075Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -185,84 +185,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-25",
-  "posts": [
-   {
-    "id": "2026-12-25-0738-howto",
-    "at": "2026-12-25T07:38:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "월간 보고, 숫자 표는 있는데 '전월 대비 몇 % 늘었다' 문장 쓰는 데 30분 가시나요? 이번 달·지난달 숫자 표를 붙이고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhWTaRKH27g",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-25-0738-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-25-0738-howto/02.png"
-    ],
-    "views": 335,
-    "likes": 0,
-    "replies": 0,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "월간 보고, 숫자 표는 있는데 '전월 대비 몇 % 늘었다' 문장 쓰는 데 30분 가시나요?\n\n이번 달·지난달 숫자 표를 붙이고\n아래 프롬프트를 쓰면\n증감을 짚은 보고 문장 3~5줄이 나와요.\n\n계산한 식도 같이 달라고 해서\n숫자는 표와 한 번 맞춰 보세요.\n저장해 두고 매달 표만 바꿔 쓰세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "숫자 표를\n==보고 문장==으로",
-      "sub": "전월 대비 증감 3줄 정리"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "증감 문장 프롬프트",
-      "body": "아래 표로 월간 보고 문장 3~5줄을 써 줘.\n전월 대비 크게 바뀐 항목부터\n'○○ 12% 증가(100→112)'처럼 숫자를 같이 넣고\n문장마다 계산한 식을 괄호로 달아 줘.\n[이번 달·지난달 표 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-25-1137-howto",
-    "at": "2026-12-25T11:37:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "매주 회의마다 '지난번에 그거 누가 하기로 했죠?' 다시 묻고 계신가요? 지난 회의록 몇 개를 한 번에 붙이고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhWu2kmlM71",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-25-1137-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-25-1137-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "매주 회의마다 '지난번에 그거 누가 하기로 했죠?' 다시 묻고 계신가요?\n\n지난 회의록 몇 개를 한 번에 붙이고\n아래 프롬프트를 쓰면\n아직 안 끝난 일만 모은 미결 과제 목록이 나와요.\n\n담당자·처음 나온 날짜까지 붙어서\n다음 회의 첫 안건으로 바로 쓸 수 있어요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "회의록 몇 개로\n==미결 과제== 목록",
-      "sub": "누가 하기로 했는지 다시 안 묻기"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "미결 과제 프롬프트",
-      "body": "아래 회의록들에서 하기로 했는데\n끝났다는 말이 없는 일만 뽑아 표로 줘.\n열: 할 일 | 담당자 | 처음 나온 회의 날짜 | 마감\n담당자가 안 정해진 일은 '담당 미정'으로.\n[회의록 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-26",
   "posts": [
    {
@@ -340,6 +262,11 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-27",
+  "posts": [],
+  "reels": []
+ },
  "comments": {
   "pending": 0,
   "items": [],
@@ -371,32 +298,6 @@
   "total": 24
  },
  "days": [
-  {
-   "date": "2026-12-19",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-12-19T07:38:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-19T11:37:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-12-20",
    "total": 2,
@@ -577,6 +478,19 @@
      "cards": 2
     }
    ],
+   "reels": []
+  },
+  {
+   "date": "2026-12-27",
+   "total": 0,
+   "ok": 0,
+   "failed": 0,
+   "expired": 0,
+   "waiting": 0,
+   "scheduled": 0,
+   "needCards": 0,
+   "cardsReady": 0,
+   "times": [],
    "reels": []
   }
  ],
