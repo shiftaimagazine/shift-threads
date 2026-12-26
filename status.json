@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:20:27.401Z",
+ "updated": "2026-12-26T02:43:55.242Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -229,8 +229,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "연말 휴가 전날, 부재중 자동 회신 문구 쓰다 퇴근이 늦어지시나요? 휴가 기간·급한 일 연락처만 적고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhZTqm3EZ6l",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-26-1137-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-26-1137-howto/02.png"
@@ -457,11 +457,11 @@
   {
    "date": "2026-12-26",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -474,7 +474,7 @@
     {
      "at": "2026-12-26T11:37:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
