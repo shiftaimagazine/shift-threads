@@ -34,6 +34,9 @@ const PLAYLISTS = [   // 제목·캡션에서 코너 고르기 (기존 재생목
   { name: '현실에 나타난다면', re: /(현실에 (오|나타)|나타나면|출근하면|에 앉으면|에 오면)/ },
 ];
 
+// 2026-12-26: 개발기처럼 AI로 만든 사람이 나오는 편은 캡션의 '※ 진행자는 AI로 만든 인물이에요' 줄을 보고 유튜브 '변경·합성 콘텐츠' 표시를 켬
+const AI_PERSON = /AI로 만든 (인물|사람|진행자)/;
+
 const dir = path.join(ROOT, 'youtube');
 fs.mkdirSync(dir, { recursive: true });
 const postedFile = path.join(dir, 'posted-play.json'), statusFile = path.join(dir, 'status-play.json');
@@ -111,7 +114,7 @@ function fromCaption(raw, fallbackTitle) {
   return { title, description, tags: tags.map(t => t.slice(1)) };
 }
 function playlistFor(title, caption, hhmm) {
-  if (hhmm === '1200' && !/계산/.test(caption)) return '희한한 신작';
+  if (hhmm === '1200' && !/계산/.test(caption) && !AI_PERSON.test(caption)) return '희한한 신작';   // 개발기는 신작 소개가 아님
   for (const src of [title, caption]) for (const p of PLAYLISTS) if (p.re.test(src)) return p.name;
   return null;
 }
@@ -201,8 +204,8 @@ for (const it of [...onTime, ...late].filter(i => i.at).sort((a, b) => a.at - b.
     if (dup) { posted[it.key] = { videoId: dup, title: c.title, at: kstIso(), note: '같은 제목이 이미 채널에 있어 올리지 않음' }; console.log(`건너뜀(이미 있음): ${it.key} → ${dup}`); continue; }
     const pl = playlistFor(c.title, unesc(cap), it.hhmm);
     const meta = { snippet: { title: c.title, description: c.description, categoryId: '20', defaultLanguage: 'ko', defaultAudioLanguage: 'ko', tags: c.seo ? c.tags : ['SHIFT PLAY', '게임', 'Shorts', ...c.tags].slice(0, 12) },
-      status: { privacyStatus: 'private', publishAt: new Date(it.at).toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: false } };
-    console.log(`── ${it.key} → ${kstIso(new Date(it.at))}${it.at !== it.publishAt ? ' (자리 옮김)' : ''} "${c.title}" · 재생목록 ${pl || '없음'}`);
+      status: { privacyStatus: 'private', publishAt: new Date(it.at).toISOString(), selfDeclaredMadeForKids: false, containsSyntheticMedia: AI_PERSON.test(unesc(cap)) } };
+    console.log(`── ${it.key} → ${kstIso(new Date(it.at))}${it.at !== it.publishAt ? ' (자리 옮김)' : ''} "${c.title}" · 재생목록 ${pl || '없음'}${meta.status.containsSyntheticMedia ? ' (AI 표시)' : ''}`);
     if (DRY) { n++; continue; }
     const buf = await driveGet(it.fileId);
     if (buf.length < 50e3) throw new Error(`영상 파일이 너무 작음 (${buf.length} bytes) — 드라이브 동기화 전일 수 있음`);
