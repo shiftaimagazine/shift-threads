@@ -114,7 +114,7 @@ function fromCaption(raw, fallbackTitle) {
   return { title, description, tags: tags.map(t => t.slice(1)) };
 }
 function playlistFor(title, caption, hhmm) {
-  if (hhmm === '1200' && !/계산/.test(caption)) return '희한한 신작';
+  if (hhmm === '1200' && !/계산/.test(caption) && !AI_PERSON.test(caption)) return '희한한 신작';   // 개발기는 신작 소개가 아님
   for (const src of [title, caption]) for (const p of PLAYLISTS) if (p.re.test(src)) return p.name;
   return null;
 }
