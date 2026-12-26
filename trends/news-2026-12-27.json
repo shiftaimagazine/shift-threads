@@ -1,0 +1,158 @@
+{
+ "updated": "2026-12-26T16:58:56.441Z",
+ "kstDate": "2026-12-27",
+ "windowHours": 48,
+ "note": "글쓰기 작업용 뉴스 후보. 쓰기로 한 소식은 반드시 link 원문을 열어 숫자·날짜를 확인할 것. summary 는 피드 요약이라 사실 확인 근거로 쓰지 않음.",
+ "items": [
+  {
+   "source": "AI타임스",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "텍사스, AI 결혼·재산 소유 금지 추진...\"인간 아닌 제품\"",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+   "published": "2026-12-26T20:52:36.000Z",
+   "summary": "미국 텍사스주에서 AI의 결혼과 재산 소유, 독립적인 계약 체결 등을 금지하는 법안이 발의됐다. AI가 인간처럼 자율적으로 행동하거나 실제로 의식을 갖추더라도 법적 인격을 인정하지 않고, 피해 발생 시 개인과 기업에 책임을 묻겠다는 취지다.텍사스주 의회에 따르면 공화당 소속 앤절라 팩스턴 주 상원의원은 지난 18일(현지시간) 'AI 책임법(AI Accountability Act)'으로 불리는 상원 법안 594호(SB 594)를 발의했다고 전했다.법안은 AI 시스템을 주법상 개인이나 법인, 법적 인격체로 인정하지 않는다고 명시했다."
+  },
+  {
+   "source": "긱뉴스",
+   "kind": "community",
+   "lang": "ko",
+   "official": false,
+   "title": "2026년, 엔지니어 성과 평가는 달라졌을까?",
+   "link": "https://news.hada.io/topic?id=39735&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "published": "2026-12-26T13:05:02.000Z",
+   "summary": "Will Larson(\"Staff Engineer\" 저자)이 Imprint 엔지니어링 리더들과 성과 평가를 논의하며 합의한 기준을, 경력 초기 엔지니어가 어떻게 익힐지와 함께 정리한 글 배경: AI로 평가서를 대충 만들어 낼 수 있게 됐고, 잘 쓴 평가서조차 \"좋은 엔지니어\"에 대한 기대가 모호하게 바뀌어 혼란스러움 정렬(Alignment) : 우선순위와 접근 방식을 이해하고 동료와 맞춰 움직이는 능력 빠르면서 정렬된 사람은 영향력이 매우 크지만, 빠른데 정렬되지 않은 사람은 매우 파괴적임 연습법: \"우선순위가 뭔가요?\" 대신 직접 만든 목록을 들고 \"이 순 …"
+  },
+  {
+   "source": "와이어드 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+   "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+   "published": "2026-12-26T10:30:00.000Z",
+   "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan."
+  },
+  {
+   "source": "와이어드 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "You’ll Need to Update Your Phone More Often Now",
+   "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+   "published": "2026-12-26T10:00:00.000Z",
+   "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying."
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "외국인 '팔자'에도 개미는 또 빚냈다…'빚투' 26조원 돌파",
+   "link": "https://www.etnews.com/20261226000061",
+   "published": "2026-12-26T09:22:04.000Z",
+   "summary": "국내 증시에서 외국인 투자자들의 매도세가 이어지는 가운데 개인투자자들의 '빚투'(빚내서 투자)가 다시 늘고 있다. 인공지능(AI) 관련주에 대한 투자심리가 위축되면서 비반도체 업종과 중소형주로 투자 자금이 몰리는 모습이다. 26일 금융투자협회에 따르면 지난 23일 기준 유가증권시장과 코스닥시장의 신용거래융자 잔고는 26조372억원으로 집계됐다. 지난 7월 증시가 조정 국면에 접어들면서 감소세를 보였던 신용융자 잔고는 이달 2일 24조5000억원"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "“슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 역할”",
+   "link": "https://www.etnews.com/20261226000047",
+   "published": "2026-12-26T08:00:30.000Z",
+   "summary": "미국 서버 제조기업 슈퍼마이크로 컴퓨터(SMCI)가 엔비디아 인공지능(AI) 칩의 대중국 밀반출에서 핵심 역할을 한 것으로 나타났다는 뉴욕타임즈 보도가 나왔다. 뉴욕타임즈는 최근 무역 데이터와 법원 문서 등을 검토해 엔비디아와 33년간 우호적 관계를 유지해 온 슈퍼마이크로가 동남아시아 위장 기업에 물량을 공급하며 수출 통제 우회 통로 역할을 했다고 보도했다. 엔비디아와 슈퍼마이크로는 1993년 실리콘밸리에서 각각 창업했으며, 이후 칩 공급사와"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+   "link": "https://www.etnews.com/20261226000046",
+   "published": "2026-12-26T07:43:31.000Z",
+   "summary": "미국 의회를 통과한 대(對)중국 반도체 수출통제 강화법이 미중 간 인공지능(AI) 기술 격차를 최소 2개월 더 벌리는 효과를 낼 것이라는 분석이 나왔다. 미국 뉴욕타임스는 25일(현지시간) 전직 국가안보 당국자와 전문가 의견, 자체 분석을 종합해 이같이 보도했다. 기존에 앤트로픽, 오픈AI, 구글 등 미국 기업 최첨단 AI 모델이 현재 중국보다 성능 면에서 약 6개월 앞서 있는 상황에서 새 법이 이 격차를 최소 2개월 더 확대할 것이란 전망이다"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "엔비디아, 올해 AI 생태계에 93조원 투입했다…내년엔 '속도 조절' 전망",
+   "link": "https://www.etnews.com/20261226000045",
+   "published": "2026-12-26T07:38:40.000Z",
+   "summary": "엔비디아가 올해 글로벌 AI 개발사와 데이터센터 인프라 기업에 최소 700억달러(약 93조4000억원)를 투자한 것으로 나타났다. 자사 하드웨어·소프트웨어 생태계 영향력을 공고히 하려는 공격적 행보지만, 신용등급 하향과 대내외 리스크가 겹치면서 내년에는 투자 속도를 조절할 것이라는 전망이 우세하다. 지난 24일(현지시간) 미 CNBC가 스타트업·벤처투자 데이터 제공업체 딜룸(Dealroom) 자료를 인용해 보도한 바에 따르면, 엔비디아는 올해"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "北 해커, 제미나이·챗GPT 등 美 AI로 암호화폐 탈취",
+   "link": "https://www.etnews.com/20261226000043",
+   "published": "2026-12-26T07:02:37.000Z",
+   "summary": "북한 해커들이 4억달러가 넘는 가상자산을 빼돌리는 과정에서 챗GPT와 제미나이 등 미국 빅테크의 생성형 인공지능(AI)을 활용한 것으로 나타났다. 25일(현지시간) 미국 월스트리트저널(WSJ)에 따르면 북한 해커들이 제미나이·챗GPT 등을 이용해 얼굴 사진과 파일, 암호화폐 등을 훔쳤다. WSJ은 지난해 11월부터 1년간 해커들이 열람한 웹페이지 3만건 이상의 방문 기록과 검색어, AI 챗봇 대화 제목 등을 분석했다. 이 과정에서 오픈AI의 챗"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "“AI 직원이 캐럴 부른다”…한컴, AI 워크포스 플랫폼 '노마디안' 활용 이색 마케팅",
+   "link": "https://www.etnews.com/20261226000041",
+   "published": "2026-12-26T06:50:00.000Z",
+   "summary": "한컴은 인공지능(AI) 워크포스 플랫폼 '노마디안'을 크리스마스 캐럴로 소개했다. 한컴은 노마디안 공식 유튜브 채널을 통해 '열두 가지 버전의 메리'라는 제목의 캐럴 영상을 공개했다고 26일 밝혔다. AI로 만든 노래를 17개 트랙으로 변주해 한 편에 엮었다. 본편과 쇼츠를 합산한 조회수는 26일 오전 9시 기준 102만회를 기록했다. AI 직원 열두 명을 노래의 주인공으로 세우고, 혼자서도 팀을 거느리고 일할 수 있다는 메시지를 귀에 익은 '"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[ET시선]피지컬 AI 원년에 부쳐",
+   "link": "https://www.etnews.com/20261224000014",
+   "published": "2026-12-26T06:01:00.000Z",
+   "summary": "“정부의 로봇 공공구매가 앞으로 우리나라의 먹거리를 결정하는 데 중요한 계기가 될 수 있습니다. 당장 기대에 미치지 못하는 부분이 있더라도 조금은 이해하고 기다려 주셨으면 합니다.” 새해 로봇과 피지컬 인공지능(AI) 시장 전망을 묻는 질문에 한 휴머노이드 로봇 스타트업 대표가 조심스럽게 꺼낸 당부다. 공공구매를 계기로 로봇 산업이 본격적인 성장기를 맞을 것이라는 기대와 함께 초기 도입 과정에서 불거질 성능 등에 대한 논란이 자칫 산업의 성장"
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "published": "2026-12-25T23:25:29.000Z",
+   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond."
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "published": "2026-12-25T12:00:00.000Z",
+   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]"
+  },
+  {
+   "source": "테크크런치 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "published": "2026-12-24T22:32:42.000Z",
+   "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital."
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "published": "2026-12-24T18:00:00.000Z",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]"
+  }
+ ]
+}
