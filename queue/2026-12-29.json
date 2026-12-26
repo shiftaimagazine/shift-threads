@@ -1,0 +1,59 @@
+[
+ {
+  "id": "2026-12-29-0737-howto",
+  "at": "2026-12-29T07:37:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "group": "표",
+  "commons": "File:20170922-OSEC-LSC-0276 (23482995758).jpg",
+  "parts": [
+   "재고 실사는 끝났는데, 장부랑 한 줄씩 맞추는 일이 남았죠.\n\n장부와 실사표를 같이 올리면\n수량이 다른 품목만 남겨서\n차이가 큰 순서로 세워 줘요.\n한쪽에만 있는 품목도 따로 나오고요.\n\n왜 차이 났는지는 사람이 봐야 하니\n이유 칸은 비워 달라고 하세요.",
+   "회사 파일을 AI에 올리기 어렵다면, 브라우저 안에서 두 표를 비교해 주는 무료 도구도 있어요. 값이 다른 줄만 따로 볼 수 있고 가입은 없어요.\nhttps://shiftaimagazine.com/tools/excel-compare/?utm_source=threads"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "재고 실사표\n==다른 줄==만 보기",
+    "sub": "장부 수량과 실사 수량 맞추기"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "재고 대조 프롬프트",
+    "body": "장부와 실사표를 품목코드로 맞춰 줘.\n수량이 다른 품목만 표로 남겨 줘.\n열: 품목 | 장부 | 실사 | 차이 | 이유(빈칸)\n차이가 큰 순서로 놓고\n한쪽에만 있는 품목은 표를 따로 만들어 줘."
+   }
+  ],
+  "sources": [
+   "https://shiftaimagazine.com/tools/excel-compare/"
+  ]
+ },
+ {
+  "id": "2026-12-29-1138-howto",
+  "at": "2026-12-29T11:38:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "group": "표",
+  "commons": "File:Electronic Price Tags (1192182535).jpg",
+  "parts": [
+   "내년 단가표, 품목마다 계산기 두드리고 있나요?\n\n올해 단가와 내년 단가, 두 열만 붙이면\n인상 금액과 인상률이 채워진 표로 돌려줘요.\n거래처에 보낼 안내문까지 같이요.\n\n10% 넘게 오른 품목을 맨 위로 모아 두면\n문의가 올 만한 품목이 먼저 보여요."
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "내년 단가표\n==인상률==까지 한 번에",
+    "sub": "거래처 안내문도 같이 받기"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "단가표 프롬프트",
+    "body": "아래 표에 인상 금액과 인상률 열을 넣어 줘.\n인상률은 소수 첫째 자리까지.\n10% 넘게 오른 품목은 맨 위로 모으고\n거래처에 보낼 안내문도 5줄로 써 줘.\n[품목 | 올해 단가 | 내년 단가 붙여넣기]"
+   }
+  ],
+  "sources": []
+ }
+]

@@ -1,0 +1,59 @@
+[
+ {
+  "id": "2026-12-31-0736-howto",
+  "at": "2026-12-31T07:36:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "group": "표",
+  "commons": "File:Aurora electronic calculator DT210 02.jpg",
+  "parts": [
+   "결산표에서 이상한 숫자 찾느라 스크롤만 계속 내리고 계세요?\n\n월별 표를 올리고\n평소보다 크게 튄 칸, 합계가 안 맞는 줄,\n숫자처럼 보이지만 글자로 저장된 칸을 찾아 달라고 하세요.\n셀 위치와 이유가 목록으로 나와요.\n\n값은 고치지 말라고 꼭 적어 두세요.\n고치는 건 원본 보면서 직접 해야 해요.",
+   "엑셀 파일 올리기 전 정리부터 계산 확인까지, 자세한 순서: https://shiftaimagazine.com/tutorial/excel-data-analysis/?utm_source=threads"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "결산표에서\n==튀는 숫자==만 찾기",
+    "sub": "셀 위치와 이유까지 목록으로"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "결산 점검 프롬프트",
+    "body": "올린 결산표에서 확인할 칸만 찾아 줘.\n1) 다른 달보다 크게 튄 값\n2) 합계와 안 맞는 줄\n3) 숫자인데 글자로 저장된 칸\n셀 위치 | 값 | 이유를 표로 주고\n값은 하나도 고치지 마."
+   }
+  ],
+  "sources": [
+   "https://shiftaimagazine.com/tutorial/excel-data-analysis/"
+  ]
+ },
+ {
+  "id": "2026-12-31-1138-howto",
+  "at": "2026-12-31T11:38:00+09:00",
+  "format": "howto",
+  "type": "carousel",
+  "topic": "AI Threads",
+  "group": "표",
+  "commons": "File:Hand in filing cabinet.jpg",
+  "parts": [
+   "최종, 최종2, 진짜최종. 올해 폴더 이대로 넘기실 건가요?\n\n파일을 전부 선택하고 Ctrl+Shift+C를 누르면\n파일 경로가 목록으로 복사돼요(윈도우 11).\n이 목록을 붙여 넣으면 날짜_업무_버전 규칙으로\n새 이름을 만들어 옛 이름 옆에 적어 줘요.\n\n어느 게 진짜 최종인지는 AI도 몰라요.\n그것만 직접 골라 주세요."
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "tag": "Copy Prompt",
+    "title": "최종, 최종2\n==새 파일명== 표로",
+    "sub": "옛 이름 옆에 새 이름 나란히"
+   },
+   {
+    "kind": "text",
+    "label": "복사해서 쓰기",
+    "title": "파일명 정리 프롬프트",
+    "body": "아래 파일 목록으로 새 이름 표를 만들어 줘.\n열: 지금 이름 | 새 이름 | 확인할 점\n규칙: 날짜(YYMMDD)_업무_버전(v1, v2)\n날짜를 모르면 비워 두고\n같은 문서로 보이는 파일은 나란히 놓아 줘.\n[파일 목록 붙여넣기]"
+   }
+  ],
+  "sources": []
+ }
+]
