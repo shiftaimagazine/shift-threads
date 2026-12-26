@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T15:27:50+09:00",
- "message": "12-26T15:27 PLAY 쇼츠 1편 예약 (미리보기)",
+ "updated": "2026-12-26T15:32:01+09:00",
+ "message": "12-26T15:32 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -42,10 +42,10 @@
   },
   {
    "key": "2026-12-27/1200",
-   "title": "로블록스 개발기 1화 접속자 0명",
+   "title": "로블록스 게임을 만들었는데 접속자가 0명이에요 😭",
    "at": "2026-12-27T12:00:00+09:00",
-   "status": "pending",
-   "videoId": null,
+   "status": "scheduled",
+   "videoId": "a_w9LdJvvpg",
    "playlist": null,
    "note": null
   }
