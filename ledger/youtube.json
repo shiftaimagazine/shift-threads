@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-25T00:50:58.594Z",
- "date": "2026-12-25",
+ "updated": "2026-12-26T00:38:36.389Z",
+ "date": "2026-12-26",
  "channels": {
   "ai": {
    "key": "ai",
    "name": "시프트 AI",
    "id": "UCWzwTQoe0q2IdwZV6BuopVw",
    "subs": 19,
-   "totalViews": 46116,
+   "totalViews": 46247,
    "videoCount": 75,
    "videos": [
     {
@@ -16,7 +16,7 @@
      "at": "2026-12-23T01:00:24Z",
      "date": "2026-12-23",
      "sec": 27,
-     "views": 55,
+     "views": 56,
      "likes": 0,
      "comments": 0
     },
@@ -26,7 +26,7 @@
      "at": "2026-12-22T01:00:10Z",
      "date": "2026-12-22",
      "sec": 29,
-     "views": 83,
+     "views": 84,
      "likes": 1,
      "comments": 0
     },
@@ -66,7 +66,7 @@
      "at": "2026-12-16T01:00:32Z",
      "date": "2026-12-16",
      "sec": 27,
-     "views": 25,
+     "views": 27,
      "likes": 0,
      "comments": 0
     },
@@ -126,7 +126,7 @@
      "at": "2026-12-09T01:00:15Z",
      "date": "2026-12-09",
      "sec": 23,
-     "views": 420,
+     "views": 422,
      "likes": 0,
      "comments": 0
     },
@@ -156,7 +156,7 @@
      "at": "2026-12-06T11:00:01Z",
      "date": "2026-12-06",
      "sec": 23,
-     "views": 246,
+     "views": 249,
      "likes": 0,
      "comments": 0
     },
@@ -176,7 +176,7 @@
      "at": "2026-12-04T12:30:05Z",
      "date": "2026-12-04",
      "sec": 26,
-     "views": 1175,
+     "views": 1179,
      "likes": 3,
      "comments": 0
     },
@@ -186,7 +186,7 @@
      "at": "2026-12-01T00:00:14Z",
      "date": "2026-12-01",
      "sec": 26,
-     "views": 1264,
+     "views": 1269,
      "likes": 5,
      "comments": 0
     },
@@ -196,7 +196,7 @@
      "at": "2026-11-30T00:00:05Z",
      "date": "2026-11-30",
      "sec": 27,
-     "views": 1623,
+     "views": 1656,
      "likes": 14,
      "comments": 1
     },
@@ -236,7 +236,7 @@
      "at": "2026-11-26T11:28:00Z",
      "date": "2026-11-26",
      "sec": 22,
-     "views": 1061,
+     "views": 1074,
      "likes": 13,
      "comments": 0
     },
@@ -546,7 +546,7 @@
      "at": "2026-11-01T03:30:12Z",
      "date": "2026-11-01",
      "sec": 18,
-     "views": 764,
+     "views": 772,
      "likes": 2,
      "comments": 0
     },
@@ -636,7 +636,7 @@
      "at": "2026-10-29T00:00:08Z",
      "date": "2026-10-29",
      "sec": 25,
-     "views": 960,
+     "views": 967,
      "likes": 5,
      "comments": 0
     },
@@ -656,7 +656,7 @@
      "at": "2026-10-28T03:30:02Z",
      "date": "2026-10-28",
      "sec": 54,
-     "views": 730,
+     "views": 731,
      "likes": 4,
      "comments": 0
     },
@@ -666,7 +666,7 @@
      "at": "2026-10-28T00:00:16Z",
      "date": "2026-10-28",
      "sec": 40,
-     "views": 1723,
+     "views": 1724,
      "likes": 9,
      "comments": 0
     },
@@ -686,7 +686,7 @@
      "at": "2026-10-27T03:30:05Z",
      "date": "2026-10-27",
      "sec": 35,
-     "views": 1054,
+     "views": 1055,
      "likes": 1,
      "comments": 0
     },
@@ -726,7 +726,7 @@
      "at": "2026-10-26T03:30:06Z",
      "date": "2026-10-26",
      "sec": 37,
-     "views": 1324,
+     "views": 1326,
      "likes": 1,
      "comments": 0
     },
@@ -736,7 +736,7 @@
      "at": "2026-10-26T01:00:34Z",
      "date": "2026-10-26",
      "sec": 19,
-     "views": 1567,
+     "views": 1594,
      "likes": 5,
      "comments": 0
     },
@@ -746,7 +746,7 @@
      "at": "2026-10-25T09:00:37Z",
      "date": "2026-10-25",
      "sec": 39,
-     "views": 1846,
+     "views": 1854,
      "likes": 2,
      "comments": 0
     },
@@ -756,19 +756,19 @@
      "at": "2026-10-25T01:00:24Z",
      "date": "2026-10-25",
      "sec": 38,
-     "views": 1352,
+     "views": 1356,
      "likes": 4,
      "comments": 0
     }
    ],
    "summary": {
-    "settledN": 5,
-    "settledMedian": 83,
+    "settledN": 4,
+    "settledMedian": 70,
     "beforeN": 6,
-    "beforeMedian": 80,
-    "uploads7": 4,
+    "beforeMedian": 494,
+    "uploads7": 3,
     "lastDate": "2026-12-23",
-    "quietDays": 2
+    "quietDays": 3
    }
   },
   "play": {
@@ -776,7 +776,7 @@
    "name": "시프트 플레이",
    "id": "UCjZ398yiclS8zPeJ-kbEWYg",
    "subs": 14,
-   "totalViews": 52797,
+   "totalViews": 54032,
    "videoCount": 42,
    "videos": [
     {
@@ -785,7 +785,7 @@
      "at": "2026-12-24T09:00:30Z",
      "date": "2026-12-24",
      "sec": 24,
-     "views": 713,
+     "views": 982,
      "likes": 1,
      "comments": 0
     },
@@ -795,8 +795,8 @@
      "at": "2026-12-23T09:00:35Z",
      "date": "2026-12-23",
      "sec": 26,
-     "views": 936,
-     "likes": 1,
+     "views": 1140,
+     "likes": 2,
      "comments": 0
     },
     {
@@ -805,8 +805,8 @@
      "at": "2026-12-22T09:00:25Z",
      "date": "2026-12-22",
      "sec": 27,
-     "views": 425,
-     "likes": 3,
+     "views": 439,
+     "likes": 4,
      "comments": 2
     },
     {
@@ -815,7 +815,7 @@
      "at": "2026-12-20T09:00:26Z",
      "date": "2026-12-20",
      "sec": 25,
-     "views": 10,
+     "views": 11,
      "likes": 0,
      "comments": 0
     },
@@ -825,7 +825,7 @@
      "at": "2026-12-17T09:00:12Z",
      "date": "2026-12-17",
      "sec": 28,
-     "views": 1160,
+     "views": 1161,
      "likes": 7,
      "comments": 0
     },
@@ -835,7 +835,7 @@
      "at": "2026-12-16T09:00:05Z",
      "date": "2026-12-16",
      "sec": 24,
-     "views": 1145,
+     "views": 1146,
      "likes": 1,
      "comments": 1
     },
@@ -845,7 +845,7 @@
      "at": "2026-12-15T09:00:06Z",
      "date": "2026-12-15",
      "sec": 26,
-     "views": 1776,
+     "views": 1782,
      "likes": 15,
      "comments": 2
     },
@@ -855,7 +855,7 @@
      "at": "2026-12-14T09:00:03Z",
      "date": "2026-12-14",
      "sec": 27,
-     "views": 1726,
+     "views": 1727,
      "likes": 2,
      "comments": 1
     },
@@ -875,7 +875,7 @@
      "at": "2026-12-12T09:00:25Z",
      "date": "2026-12-12",
      "sec": 23,
-     "views": 1794,
+     "views": 1798,
      "likes": 5,
      "comments": 0
     },
@@ -905,7 +905,7 @@
      "at": "2026-12-09T09:00:36Z",
      "date": "2026-12-09",
      "sec": 28,
-     "views": 1549,
+     "views": 1550,
      "likes": 7,
      "comments": 0
     },
@@ -915,7 +915,7 @@
      "at": "2026-12-09T03:00:19Z",
      "date": "2026-12-09",
      "sec": 25,
-     "views": 1903,
+     "views": 1909,
      "likes": 13,
      "comments": 0
     },
@@ -925,7 +925,7 @@
      "at": "2026-12-08T03:00:01Z",
      "date": "2026-12-08",
      "sec": 25,
-     "views": 1956,
+     "views": 1957,
      "likes": 8,
      "comments": 0
     },
@@ -935,7 +935,7 @@
      "at": "2026-12-07T09:00:18Z",
      "date": "2026-12-07",
      "sec": 27,
-     "views": 1465,
+     "views": 1466,
      "likes": 6,
      "comments": 2
     },
@@ -945,7 +945,7 @@
      "at": "2026-12-05T09:00:34Z",
      "date": "2026-12-05",
      "sec": 23,
-     "views": 1766,
+     "views": 1767,
      "likes": 2,
      "comments": 0
     },
@@ -955,7 +955,7 @@
      "at": "2026-12-01T09:00:18Z",
      "date": "2026-12-01",
      "sec": 30,
-     "views": 780,
+     "views": 782,
      "likes": 3,
      "comments": 1
     },
@@ -965,7 +965,7 @@
      "at": "2026-11-30T09:00:34Z",
      "date": "2026-11-30",
      "sec": 19,
-     "views": 1632,
+     "views": 1634,
      "likes": 6,
      "comments": 0
     },
@@ -985,7 +985,7 @@
      "at": "2026-11-29T03:00:37Z",
      "date": "2026-11-29",
      "sec": 23,
-     "views": 1081,
+     "views": 1083,
      "likes": 4,
      "comments": 0
     },
@@ -1045,7 +1045,7 @@
      "at": "2026-11-18T06:00:12Z",
      "date": "2026-11-18",
      "sec": 26,
-     "views": 1502,
+     "views": 1504,
      "likes": 5,
      "comments": 0
     },
@@ -1055,7 +1055,7 @@
      "at": "2026-11-18T00:00:14Z",
      "date": "2026-11-18",
      "sec": 28,
-     "views": 800,
+     "views": 802,
      "likes": 1,
      "comments": 0
     },
@@ -1065,7 +1065,7 @@
      "at": "2026-11-17T09:00:26Z",
      "date": "2026-11-17",
      "sec": 28,
-     "views": 1424,
+     "views": 1425,
      "likes": 9,
      "comments": 0
     },
@@ -1075,7 +1075,7 @@
      "at": "2026-11-17T06:00:00Z",
      "date": "2026-11-17",
      "sec": 23,
-     "views": 1504,
+     "views": 1505,
      "likes": 7,
      "comments": 0
     },
@@ -1095,7 +1095,7 @@
      "at": "2026-11-17T00:00:29Z",
      "date": "2026-11-17",
      "sec": 26,
-     "views": 1442,
+     "views": 1444,
      "likes": 2,
      "comments": 1
     },
@@ -1145,7 +1145,7 @@
      "at": "2026-11-10T09:00:18Z",
      "date": "2026-11-10",
      "sec": 27,
-     "views": 1255,
+     "views": 1263,
      "likes": 5,
      "comments": 0
     },
@@ -1155,7 +1155,7 @@
      "at": "2026-11-10T04:34:51Z",
      "date": "2026-11-10",
      "sec": 28,
-     "views": 1603,
+     "views": 1604,
      "likes": 5,
      "comments": 0
     },
@@ -1175,7 +1175,7 @@
      "at": "2026-11-09T03:00:21Z",
      "date": "2026-11-09",
      "sec": 29,
-     "views": 1494,
+     "views": 1496,
      "likes": 5,
      "comments": 0
     },
@@ -1202,25 +1202,25 @@
    ],
    "summary": {
     "settledN": 4,
-    "settledMedian": 681,
+    "settledMedian": 711,
     "beforeN": 7,
-    "beforeMedian": 1536,
+    "beforeMedian": 1267,
     "uploads7": 4,
     "lastDate": "2026-12-24",
-    "quietDays": 1
+    "quietDays": 2
    }
   }
  },
  "errors": [],
  "threads": {
   "followers": 97,
-  "updated": "2026-12-25T00:40:18.622Z",
-  "views7": 2286,
+  "updated": "2026-12-26T00:31:26.166Z",
+  "views7": 2342,
   "posts7": 14,
   "medianByFormat14": {
    "howto": {
     "n": 28,
-    "median": 166
+    "median": 144
    }
   },
   "tips": [
@@ -1228,7 +1228,7 @@
     "id": "2026-12-16-0736-howto",
     "date": "2026-12-16",
     "hook": "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요?",
-    "views": 2009,
+    "views": 2010,
     "likes": 0,
     "link": "https://www.threads.com/@shift_ai_magazine/post/Dg_IM9gjMvD"
    },
