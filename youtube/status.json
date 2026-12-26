@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T11:32:04+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2026-12-26T15:23:37+09:00",
+ "message": "12-26T15:23 쇼츠 3편 예약 (미리보기)",
  "limit": {
   "hit": false,
   "at": null,
@@ -8,5 +8,36 @@
  },
  "backlogLeft": 0,
  "via": "youtube-api",
- "items": []
+ "items": [
+  {
+   "date": "2026-12-26",
+   "at": "2026-12-26T18:00:00+09:00",
+   "slot": "18:00",
+   "kind": "new",
+   "title": "이브에 AI 넷 단톡방에 \"나 혼자야\" 보내면 (챗GPT · 제미나이 · 클로드 · 그록) 🎄",
+   "status": "pending",
+   "videoId": null,
+   "note": null
+  },
+  {
+   "date": "2026-12-27",
+   "at": "2026-12-27T10:00:00+09:00",
+   "slot": "10:00",
+   "kind": "new",
+   "title": "막차 3분 전에 지갑을 주웠어요. 탈까요, 주인을 찾을까요? (챗GPT · 제미나이 · 클로드 · 그록) 🚇",
+   "status": "pending",
+   "videoId": null,
+   "note": null
+  },
+  {
+   "date": "2026-12-27",
+   "at": "2026-12-27T18:00:00+09:00",
+   "slot": "18:00",
+   "kind": "new",
+   "title": "AI 단톡방에 \"새해 목표 3일 만에 포기했어\" 보내면 (챗GPT · 제미나이 · 클로드 · 그록) 🏋️",
+   "status": "pending",
+   "videoId": null,
+   "note": null
+  }
+ ]
 }
