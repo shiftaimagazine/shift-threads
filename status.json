@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:01:54.029Z",
+ "updated": "2026-12-27T22:44:08.432Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "1월에 끝나는 계약, 몇 건인지 바로 답할 수 있나요? 계약 목록 엑셀을 올리면",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DheB0OkiQLY",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-28-0736-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-28-0736-howto/02.png"
@@ -533,18 +533,18 @@
   {
    "date": "2026-12-28",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-28T07:36:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
@@ -716,15 +716,6 @@
    "at": "2026-12-24T22:43:55+0000"
   },
   {
-   "hook": "전체 실적 엑셀, 지점별로 잘라서 '다른 이름으로 저장' 12번 하시나요?",
-   "views": 248,
-   "likes": 0,
-   "replies": 1,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DhMAOlkH4di",
-   "at": "2026-12-20T22:43:53+0000"
-  },
-  {
    "hook": "매주 회의마다 '지난번에 그거 누가 하기로 했죠?' 다시 묻고 계신가요?",
    "views": 172,
    "likes": 0,
@@ -732,6 +723,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhWu2kmlM71",
    "at": "2026-12-25T02:43:40+0000"
+  },
+  {
+   "hook": "남은 연차, 아직 달력 넘기면서 세고 있다면",
+   "views": 170,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhbdBZZgbPy",
+   "at": "2026-12-26T22:44:05+0000"
   }
  ]
 }
