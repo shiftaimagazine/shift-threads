@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-27T16:51:07+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-27T23:53:30+09:00",
+ "message": "12-27T23:53 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
-  {
-   "key": "2026-11-21/1800",
-   "title": "마크 흙집 한 채, 현실 공사비로 지으면 3,725만 원 = 최저임금 월급 17달치 🧱",
-   "at": "2026-11-25T12:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "8bel_VPeXdo",
-   "playlist": "게임 가계부",
-   "note": null
-  },
   {
    "key": "2026-12-05/1800+2",
    "title": "포켓몬 이로치 두 번 연속 만날 확률, 로또 1등보다 약 2배 어려워요 ✨",
@@ -47,6 +38,15 @@
    "status": "scheduled",
    "videoId": "J68_LLxpJ40",
    "playlist": "게임 물리 검증",
+   "note": null
+  },
+  {
+   "key": "2026-12-28/1800",
+   "title": "🗺️ 마크 서버 목록에 뜨는 그 풍경, 진짜 있는 곳이었어요",
+   "at": "2026-12-28T18:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "PU0lNd6Q3U8",
+   "playlist": null,
    "note": null
   }
  ]
