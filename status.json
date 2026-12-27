@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:43:02.345Z",
+ "updated": "2026-12-27T16:38:56.071Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 97,
  "followersHistory": [
@@ -185,84 +185,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-27",
-  "posts": [
-   {
-    "id": "2026-12-27-0738-howto",
-    "at": "2026-12-27T07:38:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "남은 연차, 아직 달력 넘기면서 세고 있다면 팀원별 부여 일수랑 쓴 날짜만 표로 붙여 보세요.",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhbdBZZgbPy",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-27-0738-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-27-0738-howto/02.png"
-    ],
-    "views": 170,
-    "likes": 0,
-    "replies": 0,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "남은 연차, 아직 달력 넘기면서 세고 있다면\n\n팀원별 부여 일수랑 쓴 날짜만 표로 붙여 보세요.\n누가 며칠 썼고 며칠 남았는지\n한 줄씩 정리해서 돌려줘요.\n반차는 0.5일로 세 달라고 적으면 되고요.\n\n이름은 A, B로 바꿔서 올리는 게 안전해요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "남은 연차\n==표 하나==로 세기",
-      "sub": "부여 일수, 쓴 날짜만 있으면 끝"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "연차 정리 프롬프트",
-      "body": "아래 기록으로 사람별 연차 표를 만들어 줘.\n열: 이름 | 부여 | 사용 | 잔여 | 쓴 날짜\n반차는 0.5일로 계산해 줘.\n날짜가 겹치거나 이상한 줄은 따로 적어 줘.\n[부여 일수와 쓴 날짜 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-27-1138-howto",
-    "at": "2026-12-27T11:38:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "발표 자료는 30장인데, 보고는 한 장으로 달라고 하시죠. PPT 파일을 그대로 올리고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/Dhb4dQSFEHV",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-27-1138-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-27-1138-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "발표 자료는 30장인데, 보고는 한 장으로 달라고 하시죠.\n\nPPT 파일을 그대로 올리고\n한 장 보고로 줄여 달라고 하면\n결론, 근거 숫자, 결정해야 할 일 순서로 나와요.\n숫자마다 몇 번 슬라이드에서 나왔는지\n적어 달라고 하면 확인도 금방이에요.\n\n보고 전에 그 번호만 따라가며 맞춰 보세요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "PPT 30장을\n==한 장 보고==로",
-      "sub": "결론, 숫자, 결정할 일만 남기기"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "한 장 보고 프롬프트",
-      "body": "올린 발표 자료를 A4 한 장 보고로 줄여 줘.\n순서: 결론 2줄 | 근거 숫자 3개 | 결정할 일\n숫자 옆에 슬라이드 번호를 적어 줘.\n자료에 없는 내용은 넣지 말고\n빠진 정보는 맨 아래에 질문으로 적어 줘."
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-28",
   "posts": [
    {
@@ -340,6 +262,87 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-29",
+  "posts": [
+   {
+    "id": "2026-12-29-0737-howto",
+    "at": "2026-12-29T07:37:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "재고 실사는 끝났는데, 장부랑 한 줄씩 맞추는 일이 남았죠. 장부와 실사표를 같이 올리면",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-29-0737-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-29-0737-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://shiftaimagazine.com/tools/excel-compare/"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "재고 실사는 끝났는데, 장부랑 한 줄씩 맞추는 일이 남았죠.\n\n장부와 실사표를 같이 올리면\n수량이 다른 품목만 남겨서\n차이가 큰 순서로 세워 줘요.\n한쪽에만 있는 품목도 따로 나오고요.\n\n왜 차이 났는지는 사람이 봐야 하니\n이유 칸은 비워 달라고 하세요.",
+     "회사 파일을 AI에 올리기 어렵다면, 브라우저 안에서 두 표를 비교해 주는 무료 도구도 있어요. 값이 다른 줄만 따로 볼 수 있고 가입은 없어요.\nhttps://shiftaimagazine.com/tools/excel-compare/?utm_source=threads"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "재고 실사표\n==다른 줄==만 보기",
+      "sub": "장부 수량과 실사 수량 맞추기"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "재고 대조 프롬프트",
+      "body": "장부와 실사표를 품목코드로 맞춰 줘.\n수량이 다른 품목만 표로 남겨 줘.\n열: 품목 | 장부 | 실사 | 차이 | 이유(빈칸)\n차이가 큰 순서로 놓고\n한쪽에만 있는 품목은 표를 따로 만들어 줘."
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-29-1138-howto",
+    "at": "2026-12-29T11:38:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "내년 단가표, 품목마다 계산기 두드리고 있나요? 올해 단가와 내년 단가, 두 열만 붙이면",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-29-1138-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-29-1138-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "내년 단가표, 품목마다 계산기 두드리고 있나요?\n\n올해 단가와 내년 단가, 두 열만 붙이면\n인상 금액과 인상률이 채워진 표로 돌려줘요.\n거래처에 보낼 안내문까지 같이요.\n\n10% 넘게 오른 품목을 맨 위로 모아 두면\n문의가 올 만한 품목이 먼저 보여요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "내년 단가표\n==인상률==까지 한 번에",
+      "sub": "거래처 안내문도 같이 받기"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "단가표 프롬프트",
+      "body": "아래 표에 인상 금액과 인상률 열을 넣어 줘.\n인상률은 소수 첫째 자리까지.\n10% 넘게 오른 품목은 맨 위로 모으고\n거래처에 보낼 안내문도 5줄로 써 줘.\n[품목 | 올해 단가 | 내년 단가 붙여넣기]"
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
+  "reels": []
+ },
  "comments": {
   "pending": 0,
   "items": [],
@@ -371,32 +374,6 @@
   "total": 24
  },
  "days": [
-  {
-   "date": "2026-12-21",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-12-21T07:36:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-21T11:39:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-12-22",
    "total": 2,
