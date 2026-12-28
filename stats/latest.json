@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-26T23:59:00.815Z",
- "followers": 97,
+ "updated": "2026-12-28T00:12:51.531Z",
+ "followers": 98,
  "posts": [
+  {
+   "at": "2026-12-27T22:44:05+0000",
+   "id": "2026-12-28-0736-howto",
+   "format": "howto",
+   "type": "carousel",
+   "hook": "1월에 끝나는 계약, 몇 건인지 바로 답할 수 있나요?",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DheB0OkiQLY",
+   "views": 214,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "score": 0
+  },
+  {
+   "at": "2026-12-27T02:43:49+0000",
+   "id": "2026-12-27-1138-howto",
+   "format": "howto",
+   "type": "carousel",
+   "hook": "발표 자료는 30장인데, 보고는 한 장으로 달라고 하시죠.",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/Dhb4dQSFEHV",
+   "views": 603,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 1,
+   "score": 5
+  },
   {
    "at": "2026-12-26T22:44:05+0000",
    "id": "2026-12-27-0738-howto",
@@ -9,7 +39,7 @@
    "type": "carousel",
    "hook": "남은 연차, 아직 달력 넘기면서 세고 있다면",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhbdBZZgbPy",
-   "views": 170,
+   "views": 245,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -24,7 +54,7 @@
    "type": "carousel",
    "hook": "연말 휴가 전날, 부재중 자동 회신 문구 쓰다 퇴근이 늦어지시나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhZTqm3EZ6l",
-   "views": 463,
+   "views": 472,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -39,7 +69,7 @@
    "type": "carousel",
    "hook": "수정본 문서 받았는데, 어디가 바뀌었는지 두 파일 나란히 놓고 찾고 계신가요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhY4LbPm0De",
-   "views": 41,
+   "views": 42,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -204,13 +234,13 @@
    "type": "carousel",
    "hook": "ChatGPT 답을 한글·카톡에 붙였더니 **, ## 기호가 줄줄이 따라오나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhJ25HMmxAf",
-   "views": 74,
+   "views": 75,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 41
+   "score": 40
   },
   {
    "at": "2026-12-19T22:43:54+0000",
@@ -309,13 +339,13 @@
    "type": "carousel",
    "hook": "매주 같은 엑셀 정리, 손으로 20분씩 하고 계신가요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhBtCwFD8ue",
-   "views": 675,
+   "views": 678,
    "likes": 0,
    "replies": 6,
    "reposts": 0,
    "quotes": 0,
    "shares": 2,
-   "score": 36
+   "score": 35
   },
   {
    "at": "2026-12-16T02:43:21+0000",
@@ -354,7 +384,7 @@
    "type": "carousel",
    "hook": "줄글로 쓴 보고서, '~함·~임' 개조식으로 다시 고치고 계신가요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg8-3m_Cdzs",
-   "views": 156,
+   "views": 157,
    "likes": 1,
    "replies": 0,
    "reposts": 0,
@@ -369,7 +399,7 @@
    "type": "carousel",
    "hook": "팀별로 받은 엑셀 7개, 양식이 다 달라서 복붙하고 계신가요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg8jbE0myBi",
-   "views": 1326,
+   "views": 1327,
    "likes": 12,
    "replies": 1,
    "reposts": 1,
@@ -391,36 +421,6 @@
    "quotes": 0,
    "shares": 0,
    "score": 26
-  },
-  {
-   "at": "2026-12-13T22:43:33+0000",
-   "id": "2026-12-14-0735-howto",
-   "format": "howto",
-   "type": "carousel",
-   "hook": "출장 가기 전, 예약 메일 뒤져서 일정표 만드시나요?",
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg5-oHvlvPz",
-   "views": 521,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "score": 2
-  },
-  {
-   "at": "2026-12-13T02:43:31+0000",
-   "id": "2026-12-13-1139-howto",
-   "format": "howto",
-   "type": "carousel",
-   "hook": "같은 안내 메일을 거래처 10곳에 맞춤으로 보내야 하시나요?",
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg31StOjJgU",
-   "views": 78,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "quotes": 0,
-   "shares": 0,
-   "score": 0
   }
  ]
 }
