@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:27:47.707Z",
+ "updated": "2026-12-28T19:00:07.395Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 98,
  "followersHistory": [
@@ -185,84 +185,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-28",
-  "posts": [
-   {
-    "id": "2026-12-28-0736-howto",
-    "at": "2026-12-28T07:36:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "1월에 끝나는 계약, 몇 건인지 바로 답할 수 있나요? 계약 목록 엑셀을 올리면",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DheB0OkiQLY",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-28-0736-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-28-0736-howto/02.png"
-    ],
-    "views": 214,
-    "likes": 0,
-    "replies": 0,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "1월에 끝나는 계약, 몇 건인지 바로 답할 수 있나요?\n\n계약 목록 엑셀을 올리면\n만료일 빠른 순서로 다시 줄 세우고\n며칠 남았는지까지 계산해 줘요.\n자동 연장되는 건은 따로 빼 달라고 하세요.\n\n해지 통보 기한은 만료일보다 앞에 있으니\n그 날짜는 계약서에서 꼭 다시 보시고요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "1월 만료 계약\n==남은 날짜==순으로",
-      "sub": "자동 연장 건은 따로 모으기"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "계약 만료 프롬프트",
-      "body": "올린 계약 목록에서 3월까지 끝나는 건만 골라 줘.\n열: 거래처 | 계약명 | 만료일 | 남은 날 | 담당자\n오늘은 [날짜]야. 만료일 빠른 순서로 놓고\n자동 연장 건은 맨 위에 따로 모아 줘.\n날짜가 비었거나 이상한 줄도 알려 줘."
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-28-1137-howto",
-    "at": "2026-12-28T11:37:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "\"그 건 어디까지 됐어?\" 한마디에 메일 40통 다시 읽는 날 있죠. 오간 메일을 통째로 붙이고",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhedRYem5Jw",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-28-1137-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-28-1137-howto/02.png"
-    ],
-    "views": null,
-    "likes": null,
-    "replies": null,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "\"그 건 어디까지 됐어?\" 한마디에 메일 40통 다시 읽는 날 있죠.\n\n오간 메일을 통째로 붙이고\n진행 상황 보고로 바꿔 달라고 하세요.\n지금 상태, 정해진 것, 아직 답이 필요한 것으로\n나눠서 열 줄 안에 정리해 줘요.\n\n줄 끝에 날짜와 보낸 사람까지 적어 달라고 하면\n다시 물어봐도 바로 답할 수 있어요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "메일 40통을\n==진행 보고== 10줄로",
-      "sub": "지금 상태, 정해진 것, 남은 답"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "진행 보고 프롬프트",
-      "body": "아래 메일로 진행 상황 보고를 10줄 안에 써 줘.\n순서: 지금 상태 | 정해진 것 | 답 기다리는 것\n줄 끝에 (날짜, 보낸 사람)을 붙여 줘.\n서로 말이 다른 부분은 둘 다 적어 줘.\n[메일 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-29",
   "posts": [
    {
@@ -343,6 +265,84 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-30",
+  "posts": [
+   {
+    "id": "2026-12-30-0738-howto",
+    "at": "2026-12-30T07:38:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "법인카드 내역 100줄, 계정과목 하나씩 고르는 중이라면 날짜, 가맹점, 금액, 메모를 붙이고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-30-0738-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-30-0738-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "법인카드 내역 100줄, 계정과목 하나씩 고르는 중이라면\n\n날짜, 가맹점, 금액, 메모를 붙이고\n우리 회사 계정과목 목록을 같이 주세요.\n줄마다 계정과목을 채워 주고\n헷갈리는 줄은 이유를 적어 따로 빼 줘요.\n\n카드번호는 꼭 지우고 올리세요.\n마지막 확인은 회계 담당자가 하고요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "카드 내역 100줄\n==계정과목== 채우기",
+      "sub": "헷갈리는 줄만 따로 보기"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "계정과목 프롬프트",
+      "body": "아래 카드 내역에 계정과목 열을 채워 줘.\n과목은 이 목록에서만 골라: [과목 목록]\n확실하지 않은 줄은 '확인 필요'로 두고\n왜 헷갈리는지 한 줄로 적어 줘.\n마지막에 과목별 합계도 붙여 줘.\n[날짜 | 가맹점 | 금액 | 메모 붙여넣기]"
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-30-1137-howto",
+    "at": "2026-12-30T11:37:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "연말정산 서류 아직 안 낸 분, 올해도 한 명씩 따로 연락하시나요? 작년 안내문과 올해 서류 목록을 붙이면",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-30-1137-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-30-1137-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "연말정산 서류 아직 안 낸 분, 올해도 한 명씩 따로 연락하시나요?\n\n작년 안내문과 올해 서류 목록을 붙이면\n직원 공지 한 통,\n제출 여부를 적는 체크표,\n빠뜨린 분께 보낼 문구까지 나와요.\n\n공제 기준은 해마다 바뀌어요.\n금액과 조건은 국세청 안내를 보고 넣으세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "연말정산 안내\n==체크표==까지 한 번에",
+      "sub": "공지, 체크표, 다시 부탁하는 문구"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "서류 안내 프롬프트",
+      "body": "연말정산 서류 안내를 세 가지로 만들어 줘.\n1) 전 직원 공지\n2) 이름별 제출 체크표\n3) 빠진 서류를 다시 부탁하는 짧은 문구\n금액·공제 조건은 쓰지 말고 [확인]으로 둬.\n[작년 안내문과 올해 서류 목록 붙여넣기]"
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
+  "reels": []
+ },
  "comments": {
   "pending": 0,
   "items": [],
@@ -374,32 +374,6 @@
   "total": 24
  },
  "days": [
-  {
-   "date": "2026-12-22",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-12-22T07:37:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-22T11:38:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-12-23",
    "total": 2,
