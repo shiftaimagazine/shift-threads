@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:15:00.139Z",
+ "updated": "2026-12-29T22:43:53.168Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 98,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "법인카드 내역 100줄, 계정과목 하나씩 고르는 중이라면 날짜, 가맹점, 금액, 메모를 붙이고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhjLX7GGcX-",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-30-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-30-0738-howto/02.png"
@@ -533,18 +533,18 @@
   {
    "date": "2026-12-30",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-30T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
@@ -655,15 +655,6 @@
    "at": "2026-12-26T02:43:51+0000"
   },
   {
-   "hook": "주소가 한 칸에 다 들어간 명단, 시·구·동 나누다 한 시간 가셨나요?",
-   "views": 454,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DhRJzaOlg36",
-   "at": "2026-12-22T22:43:46+0000"
-  },
-  {
    "hook": "월간 보고, 숫자 표는 있는데 '전월 대비 몇 % 늘었다' 문장 쓰는 데 30분 가시나요?",
    "views": 426,
    "likes": 0,
@@ -680,6 +671,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DheB0OkiQLY",
    "at": "2026-12-27T22:44:05+0000"
+  },
+  {
+   "hook": "남은 연차, 아직 달력 넘기면서 세고 있다면",
+   "views": 246,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhbdBZZgbPy",
+   "at": "2026-12-26T22:44:05+0000"
   }
  ]
 }
