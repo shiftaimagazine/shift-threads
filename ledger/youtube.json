@@ -1,22 +1,42 @@
 {
- "updated": "2026-12-28T00:19:16.269Z",
- "date": "2026-12-28",
+ "updated": "2026-12-29T03:15:52.314Z",
+ "date": "2026-12-29",
  "channels": {
   "ai": {
    "key": "ai",
    "name": "시프트 AI",
    "id": "UCWzwTQoe0q2IdwZV6BuopVw",
-   "subs": 20,
-   "totalViews": 47324,
-   "videoCount": 78,
+   "subs": 21,
+   "totalViews": 49934,
+   "videoCount": 80,
    "videos": [
+    {
+     "id": "WlRszba6H5U",
+     "title": "'거의 다 왔어'라는 친구, AI 넷한테 찾아 달라고 했더니 | 챗GPT(ChatGPT) 📞",
+     "at": "2026-12-29T01:00:16Z",
+     "date": "2026-12-29",
+     "sec": 50,
+     "views": 9,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "nKVlgzHwEuo",
+     "title": "AI 넷에게 \"1부터 10만까지 세어 줘\" 진짜 시켜 봤어요 (챗GPT · 제미나이 · 클로드 · 그록) 🔢",
+     "at": "2026-12-28T01:00:06Z",
+     "date": "2026-12-28",
+     "sec": 50,
+     "views": 1117,
+     "likes": 1,
+     "comments": 0
+    },
     {
      "id": "dNf1r9uHLXo",
      "title": "AI 단톡방에 \"새해 목표 3일 만에 포기했어\" 보내면 (챗GPT · 제미나이 · 클로드 · 그록) 🏋️",
      "at": "2026-12-27T09:00:03Z",
      "date": "2026-12-27",
      "sec": 58,
-     "views": 1,
+     "views": 2,
      "likes": 0,
      "comments": 0
     },
@@ -26,8 +46,8 @@
      "at": "2026-12-27T01:00:27Z",
      "date": "2026-12-27",
      "sec": 45,
-     "views": 1135,
-     "likes": 2,
+     "views": 1185,
+     "likes": 3,
      "comments": 1
     },
     {
@@ -36,7 +56,7 @@
      "at": "2026-12-26T09:00:05Z",
      "date": "2026-12-26",
      "sec": 56,
-     "views": 763,
+     "views": 849,
      "likes": 4,
      "comments": 0
     },
@@ -56,7 +76,7 @@
      "at": "2026-12-22T01:00:10Z",
      "date": "2026-12-22",
      "sec": 29,
-     "views": 86,
+     "views": 89,
      "likes": 1,
      "comments": 0
     },
@@ -106,7 +126,7 @@
      "at": "2026-12-14T01:00:14Z",
      "date": "2026-12-14",
      "sec": 27,
-     "views": 1099,
+     "views": 1100,
      "likes": 2,
      "comments": 0
     },
@@ -116,7 +136,7 @@
      "at": "2026-12-13T01:00:15Z",
      "date": "2026-12-13",
      "sec": 27,
-     "views": 895,
+     "views": 896,
      "likes": 1,
      "comments": 0
     },
@@ -196,7 +216,7 @@
      "at": "2026-12-05T05:30:38Z",
      "date": "2026-12-05",
      "sec": 30,
-     "views": 409,
+     "views": 408,
      "likes": 0,
      "comments": 0
     },
@@ -206,7 +226,7 @@
      "at": "2026-12-04T12:30:05Z",
      "date": "2026-12-04",
      "sec": 26,
-     "views": 1193,
+     "views": 1206,
      "likes": 3,
      "comments": 0
     },
@@ -216,7 +236,7 @@
      "at": "2026-12-01T00:00:14Z",
      "date": "2026-12-01",
      "sec": 26,
-     "views": 1301,
+     "views": 1320,
      "likes": 5,
      "comments": 0
     },
@@ -226,8 +246,8 @@
      "at": "2026-11-30T00:00:05Z",
      "date": "2026-11-30",
      "sec": 27,
-     "views": 1753,
-     "likes": 15,
+     "views": 1795,
+     "likes": 16,
      "comments": 1
     },
     {
@@ -246,7 +266,7 @@
      "at": "2026-11-28T00:00:29Z",
      "date": "2026-11-28",
      "sec": 25,
-     "views": 317,
+     "views": 318,
      "likes": 1,
      "comments": 0
     },
@@ -266,7 +286,7 @@
      "at": "2026-11-26T11:28:00Z",
      "date": "2026-11-26",
      "sec": 22,
-     "views": 1112,
+     "views": 1129,
      "likes": 13,
      "comments": 0
     },
@@ -316,7 +336,7 @@
      "at": "2026-11-18T00:00:22Z",
      "date": "2026-11-18",
      "sec": 27,
-     "views": 478,
+     "views": 479,
      "likes": 2,
      "comments": 0
     },
@@ -406,7 +426,7 @@
      "at": "2026-11-06T09:00:51Z",
      "date": "2026-11-06",
      "sec": 31,
-     "views": 223,
+     "views": 225,
      "likes": 4,
      "comments": 0
     },
@@ -436,7 +456,7 @@
      "at": "2026-11-05T03:30:19Z",
      "date": "2026-11-05",
      "sec": 49,
-     "views": 195,
+     "views": 196,
      "likes": 1,
      "comments": 0
     },
@@ -446,7 +466,7 @@
      "at": "2026-11-05T03:30:19Z",
      "date": "2026-11-05",
      "sec": 49,
-     "views": 195,
+     "views": 196,
      "likes": 1,
      "comments": 0
     },
@@ -501,16 +521,6 @@
      "comments": 0
     },
     {
-     "id": "yua2zzSgUO0",
-     "title": "반려동물 AI 앱 400개에 숨은 딥페이크 기능 😨",
-     "at": "2026-11-03T09:00:38Z",
-     "date": "2026-11-03",
-     "sec": 40,
-     "views": 99,
-     "likes": 0,
-     "comments": 0
-    },
-    {
      "id": "n7rfuXdY-Yc",
      "title": "AI 4명이 27시간 만에 마인크래프트 엔딩 🐉",
      "at": "2026-11-03T03:30:06Z",
@@ -519,6 +529,16 @@
      "views": 113,
      "likes": 0,
      "comments": 0
+    },
+    {
+     "id": "X_tNmaTvN4g",
+     "title": "중국 AI Kimi K3.1 Pro, Claude와 0.7점 차 👀",
+     "at": "2026-11-02T09:00:28Z",
+     "date": "2026-11-02",
+     "sec": 43,
+     "views": 635,
+     "likes": 2,
+     "comments": 1
     },
     {
      "id": "FZKnVzq8Yjc",
@@ -556,7 +576,7 @@
      "at": "2026-11-01T03:30:12Z",
      "date": "2026-11-01",
      "sec": 18,
-     "views": 813,
+     "views": 833,
      "likes": 2,
      "comments": 0
     },
@@ -566,7 +586,7 @@
      "at": "2026-11-01T01:00:08Z",
      "date": "2026-11-01",
      "sec": 43,
-     "views": 277,
+     "views": 278,
      "likes": 0,
      "comments": 0
     },
@@ -576,7 +596,7 @@
      "at": "2026-10-31T09:00:23Z",
      "date": "2026-10-31",
      "sec": 36,
-     "views": 405,
+     "views": 407,
      "likes": 0,
      "comments": 2
     },
@@ -586,7 +606,7 @@
      "at": "2026-10-31T03:30:15Z",
      "date": "2026-10-31",
      "sec": 20,
-     "views": 1227,
+     "views": 1228,
      "likes": 2,
      "comments": 0
     },
@@ -616,7 +636,7 @@
      "at": "2026-10-30T03:30:06Z",
      "date": "2026-10-30",
      "sec": 44,
-     "views": 755,
+     "views": 756,
      "likes": 5,
      "comments": 0
     },
@@ -656,7 +676,7 @@
      "at": "2026-10-29T00:03:37Z",
      "date": "2026-10-29",
      "sec": 42,
-     "views": 193,
+     "views": 194,
      "likes": 1,
      "comments": 0
     },
@@ -666,7 +686,7 @@
      "at": "2026-10-29T00:00:08Z",
      "date": "2026-10-29",
      "sec": 25,
-     "views": 1008,
+     "views": 1028,
      "likes": 5,
      "comments": 0
     },
@@ -686,7 +706,7 @@
      "at": "2026-10-28T03:30:02Z",
      "date": "2026-10-28",
      "sec": 54,
-     "views": 731,
+     "views": 732,
      "likes": 4,
      "comments": 0
     },
@@ -696,7 +716,7 @@
      "at": "2026-10-28T00:00:16Z",
      "date": "2026-10-28",
      "sec": 40,
-     "views": 1729,
+     "views": 1733,
      "likes": 9,
      "comments": 0
     },
@@ -726,7 +746,7 @@
      "at": "2026-10-27T00:00:26Z",
      "date": "2026-10-27",
      "sec": 22,
-     "views": 1208,
+     "views": 1209,
      "likes": 1,
      "comments": 0
     },
@@ -766,7 +786,7 @@
      "at": "2026-10-26T01:00:34Z",
      "date": "2026-10-26",
      "sec": 19,
-     "views": 1683,
+     "views": 1737,
      "likes": 6,
      "comments": 0
     },
@@ -776,7 +796,7 @@
      "at": "2026-10-25T09:00:37Z",
      "date": "2026-10-25",
      "sec": 39,
-     "views": 1880,
+     "views": 1900,
      "likes": 2,
      "comments": 0
     },
@@ -786,38 +806,68 @@
      "at": "2026-10-25T01:00:24Z",
      "date": "2026-10-25",
      "sec": 38,
-     "views": 1357,
+     "views": 1361,
      "likes": 4,
      "comments": 0
     }
    ],
    "summary": {
-    "settledN": 4,
-    "settledMedian": 416,
-    "beforeN": 5,
-    "beforeMedian": 895,
-    "uploads7": 5,
-    "lastDate": "2026-12-27",
-    "quietDays": 1
+    "settledN": 6,
+    "settledMedian": 417,
+    "beforeN": 4,
+    "beforeMedian": 474,
+    "uploads7": 6,
+    "lastDate": "2026-12-29",
+    "quietDays": 0
    }
   },
   "play": {
    "key": "play",
    "name": "시프트 플레이",
    "id": "UCjZ398yiclS8zPeJ-kbEWYg",
-   "subs": 19,
-   "totalViews": 56385,
-   "videoCount": 45,
+   "subs": 22,
+   "totalViews": 61447,
+   "videoCount": 48,
    "videos": [
+    {
+     "id": "-6v1oFCKJrI",
+     "title": "에임봇 키우기 [FPS] 새 트레일러 | 로블록스 Buy Aimbot",
+     "at": "2026-12-28T19:25:33Z",
+     "date": "2026-12-29",
+     "sec": 38,
+     "views": 5,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "wb3Gm67vWPk",
+     "title": "한밤의 편의점 타이쿤 트레일러 | 로블록스 Midnight Mart Tycoon",
+     "at": "2026-12-28T19:23:22Z",
+     "date": "2026-12-29",
+     "sec": 39,
+     "views": 0,
+     "likes": 0,
+     "comments": 0
+    },
+    {
+     "id": "PU0lNd6Q3U8",
+     "title": "🗺️ 마크 서버 목록에 뜨는 그 풍경, 진짜 있는 곳이었어요",
+     "at": "2026-12-28T09:00:33Z",
+     "date": "2026-12-28",
+     "sec": 42,
+     "views": 1690,
+     "likes": 23,
+     "comments": 1
+    },
     {
      "id": "J68_LLxpJ40",
      "title": "🧨 마크 흑요석 집, TNT 1,000개로 덮으면 버틸까요?",
      "at": "2026-12-27T09:00:15Z",
      "date": "2026-12-27",
      "sec": 34,
-     "views": 903,
-     "likes": 6,
-     "comments": 0
+     "views": 1276,
+     "likes": 7,
+     "comments": 1
     },
     {
      "id": "a_w9LdJvvpg",
@@ -825,9 +875,9 @@
      "at": "2026-12-27T03:00:32Z",
      "date": "2026-12-27",
      "sec": 37,
-     "views": 1577,
-     "likes": 16,
-     "comments": 3
+     "views": 1795,
+     "likes": 21,
+     "comments": 5
     },
     {
      "id": "kXBF8OE2o_M",
@@ -835,7 +885,7 @@
      "at": "2026-12-26T09:00:21Z",
      "date": "2026-12-26",
      "sec": 22,
-     "views": 2121,
+     "views": 2238,
      "likes": 7,
      "comments": 0
     },
@@ -845,7 +895,7 @@
      "at": "2026-12-24T09:00:30Z",
      "date": "2026-12-24",
      "sec": 24,
-     "views": 1232,
+     "views": 1243,
      "likes": 5,
      "comments": 0
     },
@@ -855,7 +905,7 @@
      "at": "2026-12-23T09:00:35Z",
      "date": "2026-12-23",
      "sec": 26,
-     "views": 1181,
+     "views": 1184,
      "likes": 2,
      "comments": 0
     },
@@ -865,7 +915,7 @@
      "at": "2026-12-22T09:00:25Z",
      "date": "2026-12-22",
      "sec": 27,
-     "views": 461,
+     "views": 463,
      "likes": 4,
      "comments": 2
     },
@@ -885,7 +935,7 @@
      "at": "2026-12-17T09:00:12Z",
      "date": "2026-12-17",
      "sec": 28,
-     "views": 1171,
+     "views": 1172,
      "likes": 7,
      "comments": 0
     },
@@ -915,7 +965,7 @@
      "at": "2026-12-14T09:00:03Z",
      "date": "2026-12-14",
      "sec": 27,
-     "views": 1729,
+     "views": 1731,
      "likes": 2,
      "comments": 1
     },
@@ -925,7 +975,7 @@
      "at": "2026-12-13T09:00:09Z",
      "date": "2026-12-13",
      "sec": 24,
-     "views": 1270,
+     "views": 1271,
      "likes": 4,
      "comments": 0
     },
@@ -935,7 +985,7 @@
      "at": "2026-12-12T09:00:25Z",
      "date": "2026-12-12",
      "sec": 23,
-     "views": 1801,
+     "views": 1802,
      "likes": 5,
      "comments": 0
     },
@@ -965,7 +1015,7 @@
      "at": "2026-12-09T09:00:36Z",
      "date": "2026-12-09",
      "sec": 28,
-     "views": 1551,
+     "views": 1552,
      "likes": 7,
      "comments": 0
     },
@@ -975,7 +1025,7 @@
      "at": "2026-12-09T03:00:19Z",
      "date": "2026-12-09",
      "sec": 25,
-     "views": 1912,
+     "views": 1913,
      "likes": 13,
      "comments": 0
     },
@@ -985,7 +1035,7 @@
      "at": "2026-12-08T03:00:01Z",
      "date": "2026-12-08",
      "sec": 25,
-     "views": 1962,
+     "views": 1967,
      "likes": 8,
      "comments": 0
     },
@@ -1115,7 +1165,7 @@
      "at": "2026-11-18T00:00:14Z",
      "date": "2026-11-18",
      "sec": 28,
-     "views": 804,
+     "views": 805,
      "likes": 1,
      "comments": 0
     },
@@ -1125,7 +1175,7 @@
      "at": "2026-11-17T09:00:26Z",
      "date": "2026-11-17",
      "sec": 28,
-     "views": 1425,
+     "views": 1426,
      "likes": 9,
      "comments": 0
     },
@@ -1135,7 +1185,7 @@
      "at": "2026-11-17T06:00:00Z",
      "date": "2026-11-17",
      "sec": 23,
-     "views": 1511,
+     "views": 1513,
      "likes": 7,
      "comments": 0
     },
@@ -1145,7 +1195,7 @@
      "at": "2026-11-17T03:00:07Z",
      "date": "2026-11-17",
      "sec": 26,
-     "views": 1463,
+     "views": 1464,
      "likes": 11,
      "comments": 0
     },
@@ -1155,7 +1205,7 @@
      "at": "2026-11-17T00:00:29Z",
      "date": "2026-11-17",
      "sec": 26,
-     "views": 1445,
+     "views": 1446,
      "likes": 2,
      "comments": 1
     },
@@ -1195,7 +1245,7 @@
      "at": "2026-11-16T00:00:10Z",
      "date": "2026-11-16",
      "sec": 29,
-     "views": 1996,
+     "views": 1997,
      "likes": 12,
      "comments": 2
     },
@@ -1205,7 +1255,7 @@
      "at": "2026-11-10T09:00:18Z",
      "date": "2026-11-10",
      "sec": 27,
-     "views": 1279,
+     "views": 1280,
      "likes": 7,
      "comments": 0
     },
@@ -1215,7 +1265,7 @@
      "at": "2026-11-10T04:34:51Z",
      "date": "2026-11-10",
      "sec": 28,
-     "views": 1608,
+     "views": 1609,
      "likes": 5,
      "comments": 0
     },
@@ -1235,7 +1285,7 @@
      "at": "2026-11-09T03:00:21Z",
      "date": "2026-11-09",
      "sec": 29,
-     "views": 1499,
+     "views": 1501,
      "likes": 5,
      "comments": 0
     },
@@ -1261,26 +1311,26 @@
     }
    ],
    "summary": {
-    "settledN": 5,
-    "settledMedian": 1181,
+    "settledN": 6,
+    "settledMedian": 1260,
     "beforeN": 5,
-    "beforeMedian": 1270,
-    "uploads7": 6,
-    "lastDate": "2026-12-27",
-    "quietDays": 1
+    "beforeMedian": 1172,
+    "uploads7": 8,
+    "lastDate": "2026-12-29",
+    "quietDays": 0
    }
   }
  },
  "errors": [],
  "threads": {
   "followers": 98,
-  "updated": "2026-12-28T00:12:51.531Z",
-  "views7": 3099,
+  "updated": "2026-12-29T03:11:54.220Z",
+  "views7": 3052,
   "posts7": 14,
   "medianByFormat14": {
    "howto": {
     "n": 28,
-    "median": 165
+    "median": 115
    }
   },
   "tips": [
@@ -1288,17 +1338,9 @@
     "id": "2026-12-16-0736-howto",
     "date": "2026-12-16",
     "hook": "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요?",
-    "views": 2010,
+    "views": 2012,
     "likes": 0,
     "link": "https://www.threads.com/@shift_ai_magazine/post/Dg_IM9gjMvD"
-   },
-   {
-    "id": "2026-12-15-0737-howto",
-    "date": "2026-12-15",
-    "hook": "팀별로 받은 엑셀 7개, 양식이 다 달라서 복붙하고 계신가요?",
-    "views": 1327,
-    "likes": 12,
-    "link": "https://www.threads.com/@shift_ai_magazine/post/Dg8jbE0myBi"
    },
    {
     "id": "2026-12-17-0738-howto",
@@ -1312,7 +1354,7 @@
     "id": "2026-12-27-1138-howto",
     "date": "2026-12-27",
     "hook": "발표 자료는 30장인데, 보고는 한 장으로 달라고 하시죠.",
-    "views": 603,
+    "views": 624,
     "likes": 0,
     "link": "https://www.threads.com/@shift_ai_magazine/post/Dhb4dQSFEHV"
    },
@@ -1323,6 +1365,14 @@
     "views": 472,
     "likes": 0,
     "link": "https://www.threads.com/@shift_ai_magazine/post/DhZTqm3EZ6l"
+   },
+   {
+    "id": "2026-12-23-0738-howto",
+    "date": "2026-12-23",
+    "hook": "주소가 한 칸에 다 들어간 명단, 시·구·동 나누다 한 시간 가셨나요?",
+    "views": 454,
+    "likes": 0,
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhRJzaOlg36"
    }
   ]
  }
