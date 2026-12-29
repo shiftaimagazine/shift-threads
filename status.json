@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:06:04.217Z",
+ "updated": "2026-12-29T17:59:59.285Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 98,
  "followersHistory": [
@@ -185,87 +185,6 @@
   }
  ],
  "today": {
-  "date": "2026-12-29",
-  "posts": [
-   {
-    "id": "2026-12-29-0737-howto",
-    "at": "2026-12-29T07:37:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "재고 실사는 끝났는데, 장부랑 한 줄씩 맞추는 일이 남았죠. 장부와 실사표를 같이 올리면",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhgqQt_GTq_",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-29-0737-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-29-0737-howto/02.png"
-    ],
-    "views": 12,
-    "likes": 0,
-    "replies": 1,
-    "sources": [
-     "https://shiftaimagazine.com/tools/excel-compare/"
-    ],
-    "topic": "AI Threads",
-    "parts": [
-     "재고 실사는 끝났는데, 장부랑 한 줄씩 맞추는 일이 남았죠.\n\n장부와 실사표를 같이 올리면\n수량이 다른 품목만 남겨서\n차이가 큰 순서로 세워 줘요.\n한쪽에만 있는 품목도 따로 나오고요.\n\n왜 차이 났는지는 사람이 봐야 하니\n이유 칸은 비워 달라고 하세요.",
-     "회사 파일을 AI에 올리기 어렵다면, 브라우저 안에서 두 표를 비교해 주는 무료 도구도 있어요. 값이 다른 줄만 따로 볼 수 있고 가입은 없어요.\nhttps://shiftaimagazine.com/tools/excel-compare/?utm_source=threads"
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "재고 실사표\n==다른 줄==만 보기",
-      "sub": "장부 수량과 실사 수량 맞추기"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "재고 대조 프롬프트",
-      "body": "장부와 실사표를 품목코드로 맞춰 줘.\n수량이 다른 품목만 표로 남겨 줘.\n열: 품목 | 장부 | 실사 | 차이 | 이유(빈칸)\n차이가 큰 순서로 놓고\n한쪽에만 있는 품목은 표를 따로 만들어 줘."
-     }
-    ],
-    "photoFrom": null
-   },
-   {
-    "id": "2026-12-29-1138-howto",
-    "at": "2026-12-29T11:38:00+09:00",
-    "format": "howto",
-    "type": "carousel",
-    "hook": "내년 단가표, 품목마다 계산기 두드리고 있나요? 올해 단가와 내년 단가, 두 열만 붙이면",
-    "status": "ok",
-    "link": "https://www.threads.com/@shift_ai_magazine/post/DhhCDOuDZCK",
-    "cards": [
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-29-1138-howto/01.png",
-     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-29-1138-howto/02.png"
-    ],
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "sources": [],
-    "topic": "AI Threads",
-    "parts": [
-     "내년 단가표, 품목마다 계산기 두드리고 있나요?\n\n올해 단가와 내년 단가, 두 열만 붙이면\n인상 금액과 인상률이 채워진 표로 돌려줘요.\n거래처에 보낼 안내문까지 같이요.\n\n10% 넘게 오른 품목을 맨 위로 모아 두면\n문의가 올 만한 품목이 먼저 보여요."
-    ],
-    "slides": [
-     {
-      "kind": "cover",
-      "tag": "Copy Prompt",
-      "title": "내년 단가표\n==인상률==까지 한 번에",
-      "sub": "거래처 안내문도 같이 받기"
-     },
-     {
-      "kind": "text",
-      "label": "복사해서 쓰기",
-      "title": "단가표 프롬프트",
-      "body": "아래 표에 인상 금액과 인상률 열을 넣어 줘.\n인상률은 소수 첫째 자리까지.\n10% 넘게 오른 품목은 맨 위로 모으고\n거래처에 보낼 안내문도 5줄로 써 줘.\n[품목 | 올해 단가 | 내년 단가 붙여넣기]"
-     }
-    ],
-    "photoFrom": null
-   }
-  ],
-  "reels": []
- },
- "tomorrow": {
   "date": "2026-12-30",
   "posts": [
    {
@@ -343,6 +262,87 @@
   ],
   "reels": []
  },
+ "tomorrow": {
+  "date": "2026-12-31",
+  "posts": [
+   {
+    "id": "2026-12-31-0736-howto",
+    "at": "2026-12-31T07:36:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "결산표에서 이상한 숫자 찾느라 스크롤만 계속 내리고 계세요? 월별 표를 올리고",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-31-0736-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-31-0736-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [
+     "https://shiftaimagazine.com/tutorial/excel-data-analysis/"
+    ],
+    "topic": "AI Threads",
+    "parts": [
+     "결산표에서 이상한 숫자 찾느라 스크롤만 계속 내리고 계세요?\n\n월별 표를 올리고\n평소보다 크게 튄 칸, 합계가 안 맞는 줄,\n숫자처럼 보이지만 글자로 저장된 칸을 찾아 달라고 하세요.\n셀 위치와 이유가 목록으로 나와요.\n\n값은 고치지 말라고 꼭 적어 두세요.\n고치는 건 원본 보면서 직접 해야 해요.",
+     "엑셀 파일 올리기 전 정리부터 계산 확인까지, 자세한 순서: https://shiftaimagazine.com/tutorial/excel-data-analysis/?utm_source=threads"
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "결산표에서\n==튀는 숫자==만 찾기",
+      "sub": "셀 위치와 이유까지 목록으로"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "결산 점검 프롬프트",
+      "body": "올린 결산표에서 확인할 칸만 찾아 줘.\n1) 다른 달보다 크게 튄 값\n2) 합계와 안 맞는 줄\n3) 숫자인데 글자로 저장된 칸\n셀 위치 | 값 | 이유를 표로 주고\n값은 하나도 고치지 마."
+     }
+    ],
+    "photoFrom": null
+   },
+   {
+    "id": "2026-12-31-1138-howto",
+    "at": "2026-12-31T11:38:00+09:00",
+    "format": "howto",
+    "type": "carousel",
+    "hook": "최종, 최종2, 진짜최종. 올해 폴더 이대로 넘기실 건가요? 파일을 전부 선택하고 Ctrl+Shift+C를 누르면",
+    "status": "scheduled",
+    "link": null,
+    "cards": [
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-31-1138-howto/01.png",
+     "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-31-1138-howto/02.png"
+    ],
+    "views": null,
+    "likes": null,
+    "replies": null,
+    "sources": [],
+    "topic": "AI Threads",
+    "parts": [
+     "최종, 최종2, 진짜최종. 올해 폴더 이대로 넘기실 건가요?\n\n파일을 전부 선택하고 Ctrl+Shift+C를 누르면\n파일 경로가 목록으로 복사돼요(윈도우 11).\n이 목록을 붙여 넣으면 날짜_업무_버전 규칙으로\n새 이름을 만들어 옛 이름 옆에 적어 줘요.\n\n어느 게 진짜 최종인지는 AI도 몰라요.\n그것만 직접 골라 주세요."
+    ],
+    "slides": [
+     {
+      "kind": "cover",
+      "tag": "Copy Prompt",
+      "title": "최종, 최종2\n==새 파일명== 표로",
+      "sub": "옛 이름 옆에 새 이름 나란히"
+     },
+     {
+      "kind": "text",
+      "label": "복사해서 쓰기",
+      "title": "파일명 정리 프롬프트",
+      "body": "아래 파일 목록으로 새 이름 표를 만들어 줘.\n열: 지금 이름 | 새 이름 | 확인할 점\n규칙: 날짜(YYMMDD)_업무_버전(v1, v2)\n날짜를 모르면 비워 두고\n같은 문서로 보이는 파일은 나란히 놓아 줘.\n[파일 목록 붙여넣기]"
+     }
+    ],
+    "photoFrom": null
+   }
+  ],
+  "reels": []
+ },
  "comments": {
   "pending": 0,
   "items": [],
@@ -374,32 +374,6 @@
   "total": 24
  },
  "days": [
-  {
-   "date": "2026-12-23",
-   "total": 2,
-   "ok": 2,
-   "failed": 0,
-   "expired": 0,
-   "waiting": 0,
-   "scheduled": 0,
-   "needCards": 2,
-   "cardsReady": 2,
-   "times": [
-    {
-     "at": "2026-12-23T07:38:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    },
-    {
-     "at": "2026-12-23T11:37:00+09:00",
-     "format": "howto",
-     "status": "ok",
-     "cards": 2
-    }
-   ],
-   "reels": []
-  },
   {
    "date": "2026-12-24",
    "total": 2,
