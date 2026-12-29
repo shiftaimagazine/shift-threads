@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:51:57+09:00",
+ "updated": "2026-12-30T01:00:33+09:00",
  "message": "올릴 PLAY 쇼츠 없음",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
@@ -11,15 +11,6 @@
    "status": "scheduled",
    "videoId": "Y43s5hF4eAQ",
    "playlist": null,
-   "note": null
-  },
-  {
-   "key": "2026-12-27/1800",
-   "title": "🧨 마크 흑요석 집, TNT 1,000개로 덮으면 버틸까요?",
-   "at": "2026-12-27T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "J68_LLxpJ40",
-   "playlist": "게임 물리 검증",
    "note": null
   },
   {
