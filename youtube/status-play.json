@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T09:58:29+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-30T17:43:13+09:00",
+ "message": "12-30T17:43 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -38,6 +38,15 @@
    "status": "scheduled",
    "videoId": "Ek5SJp1nGto",
    "playlist": null,
+   "note": null
+  },
+  {
+   "key": "2026-12-31/1000",
+   "title": "🎆 단추 한 번 누를 때마다 폭죽이 2배",
+   "at": "2026-12-31T10:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "6a496qbFjgU",
+   "playlist": "게임 가계부",
    "note": null
   }
  ]
