@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:45:23.282Z",
+ "updated": "2026-12-30T22:44:07.386Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 98,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "결산표에서 이상한 숫자 찾느라 스크롤만 계속 내리고 계세요? 월별 표를 올리고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhlwKtWGZGN",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-31-0736-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-31-0736-howto/02.png"
@@ -533,18 +533,18 @@
   {
    "date": "2026-12-31",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2026-12-31T07:36:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
