@@ -1,12 +1,8 @@
 {
- "updated": "2026-12-29T23:37:07.770Z",
+ "updated": "2026-12-30T01:33:16.369Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 98,
  "followersHistory": [
-  {
-   "date": "2026-11-12",
-   "followers": 76
-  },
   {
    "date": "2026-11-13",
    "followers": 76
@@ -182,6 +178,10 @@
   {
    "date": "2026-12-29",
    "followers": 98
+  },
+  {
+   "date": "2026-12-30",
+   "followers": 98
   }
  ],
  "today": {
@@ -199,9 +199,9 @@
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-30-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2026-12-30-0738-howto/02.png"
     ],
-    "views": null,
-    "likes": null,
-    "replies": null,
+    "views": 185,
+    "likes": 0,
+    "replies": 0,
     "sources": [],
     "topic": "AI Threads",
     "parts": [
@@ -665,7 +665,7 @@
   },
   {
    "hook": "1월에 끝나는 계약, 몇 건인지 바로 답할 수 있나요?",
-   "views": 301,
+   "views": 306,
    "likes": 0,
    "replies": 0,
    "reposts": 0,

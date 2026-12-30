@@ -1,7 +1,22 @@
 {
- "updated": "2026-12-29T03:11:54.220Z",
+ "updated": "2026-12-30T01:33:16.314Z",
  "followers": 98,
  "posts": [
+  {
+   "at": "2026-12-29T22:43:49+0000",
+   "id": "2026-12-30-0738-howto",
+   "format": "howto",
+   "type": "carousel",
+   "hook": "법인카드 내역 100줄, 계정과목 하나씩 고르는 중이라면",
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhjLX7GGcX-",
+   "views": 185,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "quotes": 0,
+   "shares": 0,
+   "score": 0
+  },
   {
    "at": "2026-12-29T02:43:41+0000",
    "id": "2026-12-29-1138-howto",
@@ -9,7 +24,7 @@
    "type": "carousel",
    "hook": "내년 단가표, 품목마다 계산기 두드리고 있나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhhCDOuDZCK",
-   "views": 1,
+   "views": 27,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -24,13 +39,13 @@
    "type": "carousel",
    "hook": "재고 실사는 끝났는데, 장부랑 한 줄씩 맞추는 일이 남았죠.",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhgqQt_GTq_",
-   "views": 12,
+   "views": 17,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
    "quotes": 0,
    "shares": 0,
-   "score": 250
+   "score": 176
   },
   {
    "at": "2026-12-28T02:44:00+0000",
@@ -39,7 +54,7 @@
    "type": "carousel",
    "hook": "\"그 건 어디까지 됐어?\" 한마디에 메일 40통 다시 읽는 날 있죠.",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhedRYem5Jw",
-   "views": 31,
+   "views": 33,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -54,7 +69,7 @@
    "type": "carousel",
    "hook": "1월에 끝나는 계약, 몇 건인지 바로 답할 수 있나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DheB0OkiQLY",
-   "views": 301,
+   "views": 306,
    "likes": 0,
    "replies": 0,
    "reposts": 0,
@@ -354,7 +369,7 @@
    "type": "carousel",
    "hook": "내년 업무 계획, 엑셀 칸 하나하나 색칠해서 일정표 만드시나요?",
    "link": "https://www.threads.com/@shift_ai_magazine/post/DhERz_PHSJ4",
-   "views": 203,
+   "views": 204,
    "likes": 0,
    "replies": 1,
    "reposts": 0,
@@ -406,21 +421,6 @@
    "quotes": 0,
    "shares": 0,
    "score": 29
-  },
-  {
-   "at": "2026-12-15T22:43:17+0000",
-   "id": "2026-12-16-0736-howto",
-   "format": "howto",
-   "type": "carousel",
-   "hook": "연말 인사이동, 인수인계서 아직 한 줄도 못 쓰셨나요?",
-   "link": "https://www.threads.com/@shift_ai_magazine/post/Dg_IM9gjMvD",
-   "views": 2012,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 1,
-   "quotes": 0,
-   "shares": 4,
-   "score": 8
   }
  ]
 }
