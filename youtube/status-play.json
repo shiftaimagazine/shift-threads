@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T17:43:13+09:00",
- "message": "12-30T17:43 PLAY 쇼츠 1편 예약",
+ "updated": "2026-12-31T00:37:07+09:00",
+ "message": "올릴 PLAY 쇼츠 없음",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -10,15 +10,6 @@
    "at": "2026-12-08T12:00:00+09:00",
    "status": "scheduled",
    "videoId": "Y43s5hF4eAQ",
-   "playlist": null,
-   "note": null
-  },
-  {
-   "key": "2026-12-28/1800",
-   "title": "🗺️ 마크 서버 목록에 뜨는 그 풍경, 진짜 있는 곳이었어요",
-   "at": "2026-12-28T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "PU0lNd6Q3U8",
    "playlist": null,
    "note": null
   },
