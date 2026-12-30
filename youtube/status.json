@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T21:13:02+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2026-12-31T00:28:29+09:00",
+ "message": "12-31T00:28 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -10,13 +10,13 @@
  "via": "youtube-api",
  "items": [
   {
-   "date": "2026-12-30",
-   "at": "2026-12-30T10:00:00+09:00",
+   "date": "2026-12-31",
+   "at": "2026-12-31T10:00:00+09:00",
    "slot": "10:00",
    "kind": "new",
-   "title": "술 안 마셨는데 N빵 6만 원? AI 넷이 재판해 봄 ⚖️",
+   "title": "AI 넷한테 새해 운세 물어봤더니 🔮",
    "status": "scheduled",
-   "videoId": "lLmHk7ZSa5g",
+   "videoId": "IqHKaYkbLOw",
    "note": null
   }
  ]
