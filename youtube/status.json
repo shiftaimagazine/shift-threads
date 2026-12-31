@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T21:41:16+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2027-01-01T00:37:45+09:00",
+ "message": "01-01T00:37 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -10,13 +10,13 @@
  "via": "youtube-api",
  "items": [
   {
-   "date": "2026-12-31",
-   "at": "2026-12-31T10:00:00+09:00",
+   "date": "2027-01-01",
+   "at": "2027-01-01T10:00:00+09:00",
    "slot": "10:00",
    "kind": "new",
-   "title": "AI 넷한테 새해 운세 물어봤더니 🔮",
+   "title": "구명보트에 자리가 하나 모자란다면? AI 넷의 선택 🚢",
    "status": "scheduled",
-   "videoId": "IqHKaYkbLOw",
+   "videoId": "hUk6TlzeTZg",
    "note": null
   }
  ]
