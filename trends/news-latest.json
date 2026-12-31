@@ -1,48 +1,168 @@
 {
- "updated": "2026-12-30T18:43:55.577Z",
- "kstDate": "2026-12-31",
+ "updated": "2026-12-31T19:02:42.050Z",
+ "kstDate": "2027-01-01",
  "windowHours": 48,
  "note": "글쓰기 작업용 뉴스 후보. 쓰기로 한 소식은 반드시 link 원문을 열어 숫자·날짜를 확인할 것. summary 는 피드 요약이라 사실 확인 근거로 쓰지 않음.",
  "items": [
   {
-   "source": "Google AI 블로그",
-   "kind": "official",
+   "source": "테크크런치 AI",
+   "kind": "media",
    "lang": "en",
-   "official": true,
-   "title": "60 of our biggest announcements in 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-   "published": "2026-12-29T15:00:00.000Z",
-   "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp\">A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+   "official": false,
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "published": "2026-12-31T18:30:00.000Z",
+   "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
   },
   {
-   "source": "Google AI 블로그",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "The latest AI news we announced in December 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-   "published": "2026-12-29T15:00:00.000Z",
-   "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from December 2026"
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[신년사]도성훈 인천교육감, '화이부동'…인간 중심 AI 미래교육 실현",
+   "link": "https://www.etnews.com/20270101000014",
+   "published": "2026-12-31T18:13:02.000Z",
+   "summary": "도성훈 인천광역시교육감이 2027년 인천교육의 핵심 화두로 '화이부동(和而不同·서로 다름을 인정하며 조화를 이룸)'을 제시하고 인간 중심의 인공지능(AI) 교육과 디지털 교육격차 해소에 역량을 집중하겠다고 밝혔다. 도 교육감은 1일 신년사에서 “기술이 몇 초 만에 정답을 내놓는 시대에, 인천교육이 길러야 할 사람은 정해진 답을 빨리 찾는 사람이 아니라 스스로 판단하는 '생각의 주권자'”라며 학생의 주체적인 사고와 공동체적 가치를 강조했다. 올해"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[신년사]안민석 경기교육감 “대한민국 교육의 새판”…AI 교육 혁신",
+   "link": "https://www.etnews.com/20270101000013",
+   "published": "2026-12-31T17:55:23.000Z",
+   "summary": "안민석 경기도교육감이 2027년을 인공지능(AI) 시대에 대응한 교육대전환과 교권 회복의 원년으로 삼고 사람 중심의 미래교육 체계 구축에 나서겠다고 밝혔다. 안 교육감은 1일 신년사에서 “우리 교육은 한 번도 겪지 못한 변화의 물결 앞에 서 있다”며 “저출생과 AI 시대에 맞는 교육의 새판이 필요하다”고 강조했다. 지난해 주요 성과로는 학생 주도의 스마트폰 사용 자제 운동인 '폰프리 스쿨'과 독서·예술·체육(RAS) 교육 확대, 경기도 및 경기"
   },
   {
    "source": "AI타임스",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "AI 에이전트, 토큰 사용량의 79% 차지...오픈 모델 비중도 78%로",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=219007",
-   "published": "2026-12-30T18:37:07.000Z",
-   "summary": "AI 에이전트가 토큰 소비의 주역으로 떠오르면서 저렴한 오픈 모델의 이용도 급증한 것으로 나타났다. AI 모델 중개 플랫폼 오픈라우터에서 에이전트의 토큰 사용 비중은 1년 사이 19%에서 79%로, 오픈 웨이트 모델의 비중은 31%에서 78%로 늘었다.오픈라우터가 지난 8일 공개한 '2026년 AI 현황(State of AI 2026)' 보고서는 지난해 12월부터 올해 11월까지 플랫폼에서 발생한 3130조개의 토큰과 2090억건의 요청을 분석한 결과다.지난 2월6일은 AI 에이전트가 인간 사용자보다 많은 토큰을 소비한 첫날로 기록"
+   "title": "MS 개발자, 앱 개발을 '잔디 깎기'에 비유...\"코딩 기술 거의 쓸모없어\"",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=219078",
+   "published": "2026-12-31T17:45:15.000Z",
+   "summary": "마이크로소프트(MS)의 베테랑 개발자가 AI 시대의 소프트웨어 개발을 특별한 기술이 필요 없는 '잔디 깎기'에 비유했다. AI가 전문 개발자의 기술적 가치는 물론 소프트웨어 자체의 상품 가치까지 떨어뜨리고 있다는 회의론이 잇따르는 가운데, 게임 업계를 떠나겠다고 선언한 개발자까지 등장했다.MS에서 개발자 지원 업무를 담당하는 버크 홀랜드는 29일(현지시간) 개인 블로그에 '나는 이제 소프트웨어와 결별했다(I'm done with software)'라는 제목의 글을 공개했다. 그는 깃허브 코파일럿의 여러 기능 출시를 지원해 온 개발자"
   },
   {
    "source": "긱뉴스",
    "kind": "community",
    "lang": "ko",
    "official": false,
-   "title": "캘리포니아주가 챗봇 대신 사람과 상담할 권리를 보장한다",
-   "link": "https://news.hada.io/topic?id=40020&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "published": "2026-12-30T17:32:21.000Z",
-   "summary": "캘리포니아주가 미국 최초로 고객에게 사람과 직접 상담할 권리 를 보장하는 법률 을 2027년 1월 1일부터 시행함 연 매출 5억 달러 초과 민간 기업 이 대상이며 병원 등은 적용 대상에서 제외됨 고객이 요청하면 15분 안에 상담원을 연결 하거나 나중에 상담할 시간을 예약해야 함 챗봇을 사람인 것처럼 소개해서는 안 되며, 고객이 사람으로 오인할 가능성이 있으면 챗봇임을 밝혀야 함 규정을 위반한 기업에는 위반 건당 최대 1만 달러의 제재금이 부과될 수 있음 자동응답을 벗어나 상담원과 연결될 권리 캘리포니아주는 미국 최초로 고객 …"
+   "title": "캘리포니아, 숨은 워터마크를 넣지 않는 무료 AI 도구도 배포 금지",
+   "link": "https://news.hada.io/topic?id=40087&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "published": "2026-12-31T17:42:28.000Z",
+   "summary": "2027년 1월 1일부터 캘리포니아주에서 호스팅 플랫폼은 이미지, 동영상, 오디오 생성 AI가 결과물에 숨은 워터마크를 넣지 않는다는 사실을 알면 해당 도구를 배포할 수 없음 소스 코드나 모델 가중치를 내려받을 수 있는 GitHub와 Hugging Face 같은 플랫폼이 대상이며, 무료 모델과 오픈소스 모델도 포함 됨 기존 월간 사용자 100만 명 초과 기준이 사라져 캘리포니아 주민에게 모델을 공개하는 개인 개발자도 기술적으로 가능한 범위에서 워터마크를 넣어야 함 워터마크에는 모델 제공자 이름과 생성 일시, 고유 식별자를 넣어야 하며 …"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[신년사] 김영훈 노동장관 “AI 대전환 일자리 기회로…정년연장 더 이상 미룰 수 없는 과제”",
+   "link": "https://www.etnews.com/20261231000192",
+   "published": "2026-12-31T15:00:00.000Z",
+   "summary": "김영훈 고용노동부 장관이 인공지능(AI) 대전환을 일자리 기회로 만들겠다고 약속했다. 정년연장을 더는 미룰 수 없는 과제로 꼽고, 노동시장 격차를 줄이기 위해 5인 미만 사업장 근로기준법 적용도 단계적으로 추진한다. 김 장관은 2027년 신년사를 통해 “기술 발전이 새로운 기회가 되려면 그 혜택을 모두가 누릴 수 있어야 한다”며 “2027년은 국민이 '모두가 행복하게 일할 수 있는 나라'를 체감하는 해로 만들겠다”고 말했다. 우리 경제가 반도체"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[신년사] 배경훈 부총리 “AI에 국가 미래 달려…국민 체감 성과 내겠다”",
+   "link": "https://www.etnews.com/20261231000165",
+   "published": "2026-12-31T15:00:00.000Z",
+   "summary": "과학기술정보통신부가 2027년을 과학기술·인공지능(AI) 성과 창출의 해로 삼고 프론티어 AI 개발에도 본격 착수한다. 지난해 다진 AI 인프라와 연구 기반을 경제 성장동력과 국민 체감 성과로 잇겠다는 구상이다. 배경훈 부총리 겸 과기정통부 장관은 1일 신년사에서 “AI는 이제 하나의 기술을 넘어 산업 전반의 혁신을 이끌고 국가의 미래 경쟁력을 좌우하는 핵심 자산”이라며 “과학기술과 AI가 대한민국 경제의 새로운 성장동력이 되고, 국민의 일상에"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[신년사] 송미령 농식품부 장관 “농정 대전환 결실 맺겠다”",
+   "link": "https://www.etnews.com/20261231000088",
+   "published": "2026-12-31T15:00:00.000Z",
+   "summary": "송미령 농림축산식품부 장관이 2027년을 농정 대전환의 성과가 현장에서 체감되는 해로 만들겠다고 밝혔다. 인공지능(AI)을 활용한 농업 혁신에 속도를 내고 농어촌 기본소득 확대와 농협 2차 개혁 등 주요 정책 과제도 본격 추진한다. 송 장관은 1일 신년사에서 “정부 출범 3년 차인 올해는 '무엇을 바꿀 것인가', '어떻게 바꿀 것인가'에서 한발 더 나아가 '무엇이 달라졌는가', '얼마나 나아졌는가'에 답하는 한 해로 만들겠다”고 말했다. 올해"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[신년사]최대호 안양시장, '계왕개래'…도시 혁신과 미래산업에 역점",
+   "link": "https://www.etnews.com/20261231000241",
+   "published": "2026-12-31T14:52:21.000Z",
+   "summary": "최대호 경기 안양시장이 2027년을 민선 9기 비전 실현의 해로 삼고 도시 혁신과 미래산업 육성, 민생경제 활성화를 통해 안양의 새로운 성장 기반을 마련하겠다고 밝혔다. 최 시장은 31일 신년사에서 '지난 시간을 이어 새로운 미래를 연다'는 뜻의 '계왕개래(繼往開來)'를 신년 화두로 제시하며 “그동안 쌓아 온 시정의 경험과 성과를 바탕으로 안양의 더 큰 도약을 힘차게 열어가겠다”고 말했다. 2026년 주요 성과로는 인공지능(AI) 관련 공모사업"
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "2026’s biggest power play",
+   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+   "published": "2026-12-31T12:00:00.000Z",
+   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]"
+  },
+  {
+   "source": "와이어드 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+   "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+   "published": "2026-12-31T11:00:00.000Z",
+   "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out."
+  },
+  {
+   "source": "와이어드 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+   "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+   "published": "2026-12-31T10:30:00.000Z",
+   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient."
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "published": "2026-12-31T09:16:33.000Z",
+   "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 437 # Comments: 448"
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "California outlaws free AI tools that won't tag your pictures",
+   "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+   "published": "2026-12-31T08:00:01.000Z",
+   "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 177 # Comments: 96"
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "Nobody asked for this AI future",
+   "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+   "published": "2026-12-30T20:14:05.000Z",
+   "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 199 # Comments: 222"
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "SpaceX used Anthropic AI to train Grok",
+   "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "published": "2026-12-30T18:09:34.000Z",
+   "summary": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Points: 551 # Comments: 437"
   },
   {
    "source": "테크크런치 AI",
@@ -142,7 +262,7 @@
    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
    "link": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
    "published": "2026-12-30T02:47:06.000Z",
-   "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 105 # Comments: 124"
+   "summary": "Article URL: https://soullessmusic.com/articles/biggest-ai-artists-december-2026 Comments URL: https://news.ycombinator.com/item?id=51113632 Points: 116 # Comments: 132"
   },
   {
    "source": "바이라인네트워크",
@@ -193,186 +313,6 @@
    "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
    "published": "2026-12-29T20:15:00.000Z",
    "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "published": "2026-12-29T16:05:00.000Z",
-   "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "published": "2026-12-29T15:45:00.000Z",
-   "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "PlayStation has been training AI on your personal data for months",
-   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "published": "2026-12-29T13:57:14.000Z",
-   "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated "
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "published": "2026-12-29T13:00:00.000Z",
-   "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "A guide to Congress’ big plans for Big Tech",
-   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-   "published": "2026-12-29T13:00:00.000Z",
-   "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rat"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-   "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-   "published": "2026-12-29T11:37:46.000Z",
-   "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 718 # Comments: 421"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-   "link": "https://github.com/colombo-77/trapman",
-   "published": "2026-12-29T11:30:35.000Z",
-   "summary": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman. Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and st"
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Anthropic removes Claude feature that silently scanned your devices",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-   "published": "2026-12-29T11:11:29.000Z",
-   "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it per"
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Get Ready for AI in Your Brain",
-   "link": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-   "published": "2026-12-29T11:00:00.000Z",
-   "summary": "AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs."
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "The Worst Hacks of 2026",
-   "link": "https://www.wired.com/story/the-worst-hacks-of-2026/",
-   "published": "2026-12-29T10:00:00.000Z",
-   "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year."
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "앤트로픽 클로드, 이용자 PC 보안정보 수집 논란",
-   "link": "https://byline.network/2026/12/29-599/",
-   "published": "2026-12-29T06:46:21.000Z",
-   "summary": "인공지능(AI) 기업 앤트로픽이 클로드(Claude) 계정의 부정 이용을 탐지하는 과정에서 이용자 PC의 백신 작동 여부와 디스크 암호화 상태 등 보안 정보를 수집한 사실을 인정했다. 앤트로픽은 해당 시험을 중단하고 PC용 앱에서 관련 코드를 제거했다고 28일(현지시간) 밝혔다."
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "AI is making everything sound the same",
-   "link": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-   "published": "2026-12-29T05:47:47.000Z",
-   "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 155 # Comments: 82"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Every \"rogue AI\" incident was prompted to go rogue",
-   "link": "https://emeraldbook.org/news/dec-2526-2/",
-   "published": "2026-12-29T04:13:21.000Z",
-   "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 470 # Comments: 239"
-  },
-  {
-   "source": "바이라인네트워크",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "AI 에이전트 표준화 경쟁, 새로운 미들웨어의 탄생",
-   "link": "https://byline.network/2026/12/29-595/",
-   "published": "2026-12-29T04:12:16.000Z",
-   "summary": "2026년 화려했던 글로벌 AI 연구소 간 모델 성능 경쟁 이면에 또 다른 경쟁이 벌어졌다. 서로 다른 AI 모델과 에이전트, 데이터, 애플리케이션을 연결하는 기술의 표준화 경쟁이다. 앤트로픽과 구글이 각각 개발한 모델 컨텍스트 프로토콜(MCP)과 에이전트투에이전트(A2A) 프로토콜을 중심으로 개방형 AI 에이전트 기술 생태계가 본격적으로 모습을 드러냈다. AI 산업의 관심사가 모델을 개발하고 효율적으로 실행하는 것에서 AI를 실제 업무에 활용하고 운영하는 것으로 확대됐음을 보여준다. 과거 기업용 애플리케이션의 확산이 미들웨어 시장의 성장을 이끌었듯, AI 에이전트의"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "American companies must protect 'open-weight' AI from regulatory capture",
-   "link": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
-   "published": "2026-12-28T23:38:45.000Z",
-   "summary": "Article URL: https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/ Comments URL: https://news.ycombinator.com/item?id=51096430 Points: 100 # Comments: 2"
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-   "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-   "published": "2026-12-28T22:30:28.000Z",
-   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "Can a word-guessing game keep AI under control?",
-   "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "published": "2026-12-28T21:27:00.000Z",
-   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
-  },
-  {
-   "source": "테크크런치 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "published": "2026-12-28T20:33:01.000Z",
-   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
   }
  ]
 }
