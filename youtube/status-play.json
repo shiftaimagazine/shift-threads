@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T09:42:10+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2026-12-31T17:40:23+09:00",
+ "message": "12-31T17:40 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -38,6 +38,15 @@
    "status": "scheduled",
    "videoId": "6a496qbFjgU",
    "playlist": "게임 가계부",
+   "note": null
+  },
+  {
+   "key": "2027-01-01/1000",
+   "title": "💀 죽으면 나를 죽인 걸로 다시 태어나는 마크",
+   "at": "2027-01-01T10:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "TpRR4x-Gegs",
+   "playlist": "게임 물리 검증",
    "note": null
   }
  ]
