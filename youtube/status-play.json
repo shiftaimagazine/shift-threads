@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T17:40:23+09:00",
- "message": "12-31T17:40 PLAY 쇼츠 1편 예약",
+ "updated": "2027-01-01T00:48:52+09:00",
+ "message": "올릴 PLAY 쇼츠 없음",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -11,15 +11,6 @@
    "status": "scheduled",
    "videoId": "Y43s5hF4eAQ",
    "playlist": null,
-   "note": null
-  },
-  {
-   "key": "2026-12-29/1800",
-   "title": "🪂 마크에서 물만 있으면 384칸에서 떨어져도 멀쩡해요",
-   "at": "2026-12-29T18:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "kvdOPxen8JY",
-   "playlist": "게임 물리 검증",
    "note": null
   },
   {
