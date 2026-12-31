@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:24:03.241Z",
+ "updated": "2026-12-31T22:43:37.524Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 99,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "새해 목표는 한 줄 적었는데, 보고에 넣을 분기별 표가 비어 있다면 목표 한 줄과 작년 숫자를 적고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhoU756laEG",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2027-01-01-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2027-01-01-0738-howto/02.png"
@@ -537,18 +537,18 @@
   {
    "date": "2027-01-01",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2027-01-01T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
