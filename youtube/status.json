@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T22:09:06+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2027-01-02T00:58:22+09:00",
+ "message": "01-02T00:58 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -10,13 +10,13 @@
  "via": "youtube-api",
  "items": [
   {
-   "date": "2027-01-01",
-   "at": "2027-01-01T10:00:00+09:00",
+   "date": "2027-01-02",
+   "at": "2027-01-02T10:00:00+09:00",
    "slot": "10:00",
    "kind": "new",
-   "title": "구명보트에 자리가 하나 모자란다면? AI 넷의 선택 🚢",
+   "title": "새벽 2시, 전 애인한테 '자니?' 보냈다고 AI 넷한테 말하면 📱",
    "status": "scheduled",
-   "videoId": "hUk6TlzeTZg",
+   "videoId": "1i0OFzDhHW4",
    "note": null
   }
  ]
