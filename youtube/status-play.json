@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-01T09:58:47+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2027-01-01T17:57:00+09:00",
+ "message": "01-01T17:57 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -10,15 +10,6 @@
    "at": "2026-12-08T12:00:00+09:00",
    "status": "scheduled",
    "videoId": "Y43s5hF4eAQ",
-   "playlist": null,
-   "note": null
-  },
-  {
-   "key": "2026-12-30/1000",
-   "title": "🎲 10초마다 글자가 하나 뽑히고, 그 글자로 시작하는 블록이 세상에서 전부 사라짐",
-   "at": "2026-12-30T10:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "Ek5SJp1nGto",
    "playlist": null,
    "note": null
   },
@@ -38,6 +29,15 @@
    "status": "scheduled",
    "videoId": "TpRR4x-Gegs",
    "playlist": "게임 물리 검증",
+   "note": null
+  },
+  {
+   "key": "2027-01-02/1000",
+   "title": "로블록스 FPS에 핵을 만들었어요 😈",
+   "at": "2027-01-02T10:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "YGL_mwTlOPA",
+   "playlist": "게임 가계부",
    "note": null
   }
  ]
