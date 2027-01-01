@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:46:32.510Z",
+ "updated": "2027-01-01T19:05:42.967Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 100,
  "followersHistory": [
@@ -268,16 +268,9 @@
   "reels": []
  },
  "comments": {
-  "pending": 1,
-  "items": [
-   {
-    "user": "sueun__cho",
-    "text": "진짜최종도 일단 열어 봐야지",
-    "at": "2026-12-31T11:01:13+0000",
-    "post": "https://www.threads.com/@shift_ai_magazine/post/DhmLlmDgGzx"
-   }
-  ],
-  "updated": "2027-01-01T10:20:01.107Z"
+  "pending": 0,
+  "items": [],
+  "updated": "2027-01-01T19:05:42.924Z"
  },
  "replies": {
   "sent": [
