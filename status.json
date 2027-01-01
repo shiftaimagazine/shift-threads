@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:05:42.967Z",
+ "updated": "2027-01-01T22:43:16.530Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 100,
  "followersHistory": [
@@ -193,8 +193,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "부서 이름은 바뀌었는데, 엑셀에는 아직 옛 이름이 남아 있죠. 옛 이름과 새 이름을 짝지어 적고",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/Dhq5sBgibru",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2027-01-02-0738-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2027-01-02-0738-howto/02.png"
@@ -457,18 +457,18 @@
   {
    "date": "2027-01-02",
    "total": 2,
-   "ok": 0,
+   "ok": 1,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 2,
+   "scheduled": 1,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
     {
      "at": "2027-01-02T07:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     },
     {
