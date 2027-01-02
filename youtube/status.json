@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T23:44:48+09:00",
- "message": "올릴 쇼츠 없음",
+ "updated": "2027-01-03T02:01:47+09:00",
+ "message": "01-03T02:01 쇼츠 1편 예약",
  "limit": {
   "hit": false,
   "at": null,
@@ -10,13 +10,13 @@
  "via": "youtube-api",
  "items": [
   {
-   "date": "2027-01-02",
-   "at": "2027-01-02T10:00:00+09:00",
+   "date": "2027-01-03",
+   "at": "2027-01-03T10:00:00+09:00",
    "slot": "10:00",
    "kind": "new",
-   "title": "새벽 2시, 전 애인한테 '자니?' 보냈다고 AI 넷한테 말하면 📱",
+   "title": "나가기 싫어서 AI 넷한테 약속 취소 핑계 물어봤더니 😴",
    "status": "scheduled",
-   "videoId": "1i0OFzDhHW4",
+   "videoId": "mDAlqLLJN58",
    "note": null
   }
  ]
