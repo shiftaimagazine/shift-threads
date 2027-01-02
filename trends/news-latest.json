@@ -1,38 +1,128 @@
 {
- "updated": "2027-01-01T19:04:03.212Z",
- "kstDate": "2027-01-02",
+ "updated": "2027-01-02T17:33:48.341Z",
+ "kstDate": "2027-01-03",
  "windowHours": 48,
  "note": "글쓰기 작업용 뉴스 후보. 쓰기로 한 소식은 반드시 link 원문을 열어 숫자·날짜를 확인할 것. summary 는 피드 요약이라 사실 확인 근거로 쓰지 않음.",
  "items": [
-  {
-   "source": "Hugging Face",
-   "kind": "official",
-   "lang": "en",
-   "official": true,
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "link": "https://huggingface.co/blog/agentic-resource-discovery",
-   "published": "2026-12-31T00:00:00.000Z",
-   "summary": ""
-  },
   {
    "source": "AI타임스",
    "kind": "media",
    "lang": "ko",
    "official": false,
-   "title": "[AI 이슈트렌드] 트럼프 쿠바 공습 속 구글 해킹·힌튼 AI 체르노빌 경고 화제",
-   "link": "https://www.aitimes.com/news/articleView.html?idxno=219099",
-   "published": "2027-01-01T19:54:23.000Z",
-   "summary": "AI타임스와 이스트에이드의 12월 마지막 주(12월25~31일) 이슈 분석 결과, 미국의 쿠바 공습과 러시아의 나토 회원국 영공 침범 등 국제 이슈가 관심을 모았다. 구글과 토스, 네이버클라우드 등에서 발생한 보안 사고와 AI의 위험성에 대한 경고도 주목받았다.이번 주 검색량에서는 '트럼프 쿠바 군사행동(11.48%)'이 압도적인 비중으로 1위를 차지했다.도널드 트럼프 미국 대통령은 지난 28일 쿠바가 미국 본토에 직접적인 안보 위협이 된다며 군사시설을 공습했다고 밝혔다.미겔 디아스카넬 쿠바 대통령은 미국이 내세운 공습 명분은 거짓"
+   "title": "머스크 \"그록으로 경쟁 AI 개발 허용\"...증류는 금지",
+   "link": "https://www.aitimes.com/news/articleView.html?idxno=219121",
+   "published": "2027-01-02T19:51:31.000Z",
+   "summary": "일론 머스크 CEO의 스페이스X가 '그록'을 경쟁사의 AI 모델 개발에도 활용할 수 있도록 이용 약관을 개정하기로 했다. 앤트로픽의 AI 연구 기능 제한과 스페이스X의 경쟁사 모델 증류를 둘러싼 논란이 이어지는 가운데 나온 조치로, 그록 자체를 증류하는 것은 계속 금지한다.머스크는 31일(현지시간) X를 통해 \"중요한 것은 그록 5가 여러분의 AI와 초지능(SI) 연구를 돕는 능력을 의도적으로 제한하지 않았으며, 이 분야에서 세계 1위를 기록했다는 것\"이라고 밝혔다.이어 \"테슬라가 모든 특허를 개방하고 스페이스X가 직접적인 경쟁 관"
   },
   {
    "source": "긱뉴스",
    "kind": "community",
    "lang": "ko",
    "official": false,
-   "title": "Show GN: 유튜브 자막 번역 말투 8종 - 내 LLM으로 다시 번역하는 크롬 확장",
-   "link": "https://news.hada.io/topic?id=40152&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
-   "published": "2027-01-01T18:26:36.000Z",
-   "summary": "유튜브 영상에 이미 있는 자막(방송자가 올린 자막과 자동 생성 자막)을 내 OpenAI 호환 LLM으로 다시 번역해 영상 위에 띄워 주는 크롬 확장입니다. 크롬 웹 스토어에서 설치한 뒤 확장 패널에 본인 API 주소·모델·키를 입력하거나(또는 크레딧 라이선스 키) 유튜브 영상을 열면 바로 써 볼 수 있습니다. 제가 만든 확장입니다. ■ 만든 이유 유튜브 자동 번역은 뜻은 통하지만 문장이 딱딱하고 영상 분위기와 말투가 안 맞을 때가 있습니다. 이중 자막·번역 확장은 많지만 번역문의 말투를 직접 고르는 쪽은 드물어서, 그 부분부터 만들었습니다. …"
+   "title": "AI가 우리 삶을 어떻게 바꿀지는 아무도 모른다",
+   "link": "https://news.hada.io/topic?id=40196&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news",
+   "published": "2027-01-02T16:44:27.000Z",
+   "summary": "30년간 프로그래밍을 해 온 개발자를 밤잠 못 이루게 한 건 AI가 가져올 끔찍한 미래보다 어떤 미래에 대비해야 할지 모른다는 불확실성 이었음 개발자로 계속 일할 수 있다면 AI 활용법을 익히고, 직업이 사라질 게 확실하다면 지금부터 두 번째 직업을 준비할 수 있음 내연기관을 만든 사람도 말이 끌지 않아도 달리는 마차는 상상했겠지만, 그 덕에 한겨울 미네소타에서 바나나를 사 먹게 될 날까지 내다보기는 어려웠을 것 앞으로 수십 년간 AI가 사회를 어떻게 바꿀지 아무도 모른다는 깨달음 덕에, 머릿속에서 쉬지 않고 돌던 미래 …"
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "AI doesn't seem to have lifted productivity",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+   "published": "2027-01-02T16:32:42.000Z",
+   "summary": "Article URL: https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity Comments URL: https://news.ycombinator.com/item?id=51161766 Points: 115 # Comments: 150"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "美-이란 전쟁에 사이버 긴장 고조…핵심 인프라 비상경계",
+   "link": "https://www.etnews.com/20270102000045",
+   "published": "2027-01-02T14:45:23.000Z",
+   "summary": "미국과 이스라엘이 이란에 대한 군사작전을 재개하면서 사이버전 확산 우려가 커지고 있다. 이스라엘과 이란은 국가 핵심 기반시설을 보호하기 위해 사이버 비상대응에 나섰다. 2일(현지시간) 이스라엘 국가사이버국(INCD)은 이번 전쟁에서 과거보다 강도와 규모가 큰 사이버공격이 발생할 것으로 전망했다. 최근 수개월간 인공지능(AI)을 활용한 해킹 기술이 발전하면서 공격 속도가 빨라지고 새로운 유형의 공격까지 등장할 수 있다는 판단이다. INCD는 비상"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[ET시선]반도체 공급망 재정비의 시간",
+   "link": "https://www.etnews.com/20261230000332",
+   "published": "2027-01-02T06:00:00.000Z",
+   "summary": "인공지능(AI) 인프라 투자 확대로 반도체 수요가 급증했다. 내로라하는 반도체 기업들은 수요에 대응해 경쟁적으로 제조 공장(팹)을 건설하고 있다. 팹 투자 비용의 80~90%를 차지하는 반도체 장비 주문도 대거 몰렸다. 이 때문에 장비를 발주하고 반입하는 데 걸리는 시간(리드타임)이 계속 길어지고 있다. 일부 장비는 3년 뒤에야 받을 수 있다. 구매주문이 급증해서만은 아니다. 장비에 필요한 부품 회사들이 수요 폭증에 대비하지 못했다. 부품을 만"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[신년사] 오유경 식약처장 “AI로 의료제품 허가기간 단축…바이오 CDMO 수출 지원 본격화”",
+   "link": "https://www.etnews.com/20270102000032",
+   "published": "2027-01-02T03:41:01.000Z",
+   "summary": "오유경 식품의약품안전처장이 2027년 새해를 맞아 인공지능(AI)을 활용한 의료제품 허가·심사 혁신과 국내 바이오의약품 위탁개발생산(CDMO) 산업의 글로벌 경쟁력 강화에 나서겠다고 밝혔다. 오 처장은 1일 신년사에서 '빈틈없는 안심, 함께하는 안전, 막힘없는 성장'을 올해 식의약 정책의 3대 핵심 전략으로 제시했다. 오 처장은 지난해 식품부당행위긴급대응단 신설과 의료용 마약류 특별감시단 가동, 희귀난치질환자 대상 의약품 긴급도입 확대 등을 주"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "[신년사] 강청희 건보공단 이사장 “건강페이 도입 검토…AI 건강복지비서 준비”",
+   "link": "https://www.etnews.com/20270102000031",
+   "published": "2027-01-02T03:25:54.000Z",
+   "summary": "강청희 국민건강보험공단 이사장이 건강보험 도입 50주년을 맞아 건강복지 지원금 지급부터 결제까지 아우르는 '건강페이' 도입을 검토하겠다고 밝혔다. 강 이사장은 2027년 신년사에서 건강보험 재정 지속가능성 확보, 건강복지플랫폼 구축, 인공지능(AI) 대전환, 조직 혁신 등 네 가지 중점 과제를 제시했다. 강 이사장은 “고령화로 의료·요양·돌봄 수요가 빠르게 늘고 있다”면서 “의학 기술의 발전으로 의료비 지출 구조도 크게 달라지고 있다. 건강보험"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "엔비디아 주가 44% 빠졌는데 “그래도 사라”…월가의 배짱? “목표가 134달러→223달러”",
+   "link": "https://www.etnews.com/20270102000028",
+   "published": "2027-01-02T02:40:00.000Z",
+   "summary": "엔비디아 주가가 지난해 30% 가까이 하락하며 부진한 한 해를 보냈지만, 월가의 시선은 여전히 상승 가능성에 맞춰져 있다. AI 반도체 시장에서 확보한 경쟁 우위와 대규모 자사주 매입 여력, 자본 운용 방식의 개선이 주가 반등을 뒷받침할 것이라는 기대다. 1일 미국 경제매체 마켓워치에 따르면 금융정보업체 팩트셋이 집계한 엔비디아 담당 애널리스트 72명 가운데 56명(78%)이 매수 의견을 유지했다. 매도 의견은 2명에 불과했다. 평균 목표주가는"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "엔키화이트햇, 사이버방산·AI 보안관제 전담 조직 신설…日 법인도 설립",
+   "link": "https://www.etnews.com/20270102000026",
+   "published": "2027-01-02T02:04:17.000Z",
+   "summary": "엔키화이트햇이 사이버 방산과 인공지능(AI) 보안관제를 신성장동력으로 육성하기 위해 조직개편을 단행했다. 이달 일본 법인을 설립하고 중동 시장 공략에도 나선다. 엔키화이트햇은 1월 1일자로 조직을 개편하고 외부 전문가를 영입했다고 2일 밝혔다. 기존 시스템보안연구실은 사이버방산센터로 확대 개편했다. 센터는 안티드론 솔루션 '스카이가디언' 상용화를 전담한다. LIG넥스원 사이버전자전연구소장을 지낸 김태규 가천대 스마트보안학과 교수를 수석자문으로"
+  },
+  {
+   "source": "전자신문 SW·AI",
+   "kind": "media",
+   "lang": "ko",
+   "official": false,
+   "title": "곽노정 SK하이닉스 사장 “AI가 세상을 바꾸는 속도보다 변화 빨라야”",
+   "link": "https://www.etnews.com/20270102000025",
+   "published": "2027-01-02T02:02:42.000Z",
+   "summary": "곽노정 SK하이닉스 사장이 AI 시대 기술 주도권을 지키기 위해 변화와 실행의 속도를 높일 것을 주문했다. 기술과 제품의 본원적 경쟁력 강화를 중심으로 세계화와 사업 모델 고도화에 속도를 낸다는 구상이다. 곽 사장은 2일 신년사를 통해 “AI 산업의 발전 속에 메모리의 중요성은 더욱 커지고 있다”며 “기술 주도권을 둘러싼 경쟁은 한층 치열해지고 있으며, 시장의 변동성과 불확실성도 더욱 커지고 있어 철저한 대비가 필요하다”고 밝혔다. 올해 3대"
+  },
+  {
+   "source": "더버지 AI",
+   "kind": "media",
+   "lang": "en",
+   "official": false,
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "published": "2027-01-01T21:08:31.000Z",
+   "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]"
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
+   "title": "Detecting speech without AI in just 18 KiB of C",
+   "link": "https://arxiv.org/abs/2612.49265",
+   "published": "2027-01-01T20:54:03.000Z",
+   "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 286 # Comments: 53"
   },
   {
    "source": "테크크런치 AI",
@@ -59,10 +149,20 @@
    "kind": "community",
    "lang": "en",
    "official": false,
+   "title": "Crusader Kings III and AI Use",
+   "link": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+   "published": "2027-01-01T16:24:32.000Z",
+   "summary": "Article URL: https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/ Comments URL: https://news.ycombinator.com/item?id=51148392 Points: 122 # Comments: 164"
+  },
+  {
+   "source": "해커뉴스 (AI, 100점↑)",
+   "kind": "community",
+   "lang": "en",
+   "official": false,
    "title": "The frustrations of Show HN in the AI age",
    "link": "https://timjansen.id/p/feed/post/21",
    "published": "2027-01-01T15:42:20.000Z",
-   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 167 # Comments: 117"
+   "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 448 # Comments: 256"
   },
   {
    "source": "해커뉴스 (AI, 100점↑)",
@@ -72,37 +172,17 @@
    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
    "link": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
    "published": "2027-01-01T15:04:49.000Z",
-   "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 336 # Comments: 264"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "[신년사]최현덕 남양주시장, 'AI 경제 대전환'…100만 자족도시 도약",
-   "link": "https://www.etnews.com/20270101000112",
-   "published": "2027-01-01T13:39:24.000Z",
-   "summary": "최현덕 경기 남양주시장이 1일 2027년을 '인공지능(AI) 경제 대전환의 원년'으로 삼고 글로벌 AI 허브 유치와 경제자유구역 지정, 광역교통망 확충을 통해 100만 자족도시 조성에 속도를 내겠다고 밝혔다. 최 시장은 이날 신년사에서 “2026년이 시민주권으로 출발한 해였다면, 2027년은 AI로 자족도시 남양주의 미래를 여는 해가 될 것”이라며 “이제는 선언을 넘어 실천으로 증명할 때”라고 말했다. 지난해 주요 성과로는 수도권광역급행철도(G"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "[신년사]박승원 광명시장, '경제 성장 삼각축' 구축…AI기본사회 선도",
-   "link": "https://www.etnews.com/20270101000111",
-   "published": "2027-01-01T13:32:51.000Z",
-   "summary": "경기 광명시가 2027년 정미년(丁未年) 새해를 맞아 첨단산업과 광역교통망을 기반으로 자족형 경제도시 조성과 인공지능(AI) 기본사회 실현에 시정 역량을 집중한다. 박승원 시장은 1일 신년사에서 “인공지능 시대에도 광명시정의 중심은 사람”이라며 “기술의 발전이 인간의 가능성을 더욱 확장하고 도시의 성장이 시민에게 더 많은 기회와 더 나은 삶을 보장하는 힘이 돼야 한다”고 밝혔다. 광명시흥 테크노밸리와 광명시흥 3기 신도시, KTX광명역세권을 지"
+   "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 471 # Comments: 440"
   },
   {
    "source": "해커뉴스 (AI, 100점↑)",
    "kind": "community",
    "lang": "en",
    "official": false,
-   "title": "Ask HN: What career will you switch to when AI replaces developers?",
-   "link": "https://news.ycombinator.com/item?id=51146328",
-   "published": "2027-01-01T13:04:49.000Z",
-   "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 128 # Comments: 271"
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "link": "https://news.ycombinator.com/item?id=51147014",
+   "published": "2027-01-01T14:12:19.000Z",
+   "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functi"
   },
   {
    "source": "더버지 AI",
@@ -125,26 +205,6 @@
    "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains."
   },
   {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "테슬라, 휴머노이드 로봇 '옵티머스' 3세대 공개",
-   "link": "https://www.etnews.com/20270101000106",
-   "published": "2027-01-01T11:18:29.000Z",
-   "summary": "테슬라가 31일(현지시간) 소셜미디어 엑스(X)를 통해 휴머노이드 로봇 '옵티머스 3세대'를 공개했다. 2023년 12월 2세대 공개 이후 3년 만에 선보인 모델이다. 테슬라는 이날 2분 39초 기술 시연 영상을 게재하며 “원격 조종이 없는 자율 작동이며 오로지 카메라와 인공지능(AI)에 기반해 움직인다”고 밝혔다. 영상에서 가장 눈길을 끈 장면은 옵티머스 두 대가 축구를 하는 모습이다. 공을 드리블하고 수비하며 슛까지 시도하는 등 이전보다 정"
-  },
-  {
-   "source": "전자신문 SW·AI",
-   "kind": "media",
-   "lang": "ko",
-   "official": false,
-   "title": "[신년사]박관열 광주시장 “광주가 제공하는 것은 물, 얻어야 할 것은 미래”",
-   "link": "https://www.etnews.com/20270101000096",
-   "published": "2027-01-01T08:46:23.000Z",
-   "summary": "경기 광주시가 2027년 '정미년'을 맞아 용인 반도체 산업단지와의 상생협력을 기반으로 주택 3만호 규모의 인공지능(AI) 스마트도시 조성과 첨단산업 육성, 광역교통망 확충에 시정 역량을 집중한다. 박관열 시장은 1일 신년사에서 “광주가 제공하는 것은 물이지만, 광주가 얻어야 하는 것은 미래”라며 “광주의 물길이 기업과 일자리를 불러오는 새로운 성장의 길이 되도록 하겠다”고 밝혔다. 올해 5대 시정 목표로는 △바로 통하는 직통 도시 △시민이 행"
-  },
-  {
    "source": "해커뉴스 (AI, 100점↑)",
    "kind": "community",
    "lang": "en",
@@ -152,7 +212,7 @@
    "title": "AI isn't out of control. Its CEOs are",
    "link": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
    "published": "2027-01-01T01:20:18.000Z",
-   "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 187 # Comments: 46"
+   "summary": "Article URL: https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are Comments URL: https://news.ycombinator.com/item?id=51141318 Points: 196 # Comments: 49"
   },
   {
    "source": "해커뉴스 (AI, 100점↑)",
@@ -162,7 +222,7 @@
    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
    "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
    "published": "2026-12-31T22:05:10.000Z",
-   "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 208 # Comments: 169"
+   "summary": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL: https://news.ycombinator.com/item?id=51139415 Points: 216 # Comments: 183"
   },
   {
    "source": "테크크런치 AI",
@@ -182,7 +242,7 @@
    "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
    "link": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
    "published": "2026-12-31T19:27:22.000Z",
-   "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 102 # Comments: 36"
+   "summary": "Article URL: https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent Comments URL: https://news.ycombinator.com/item?id=51137617 Points: 105 # Comments: 37"
   },
   {
    "source": "테크크런치 AI",
@@ -193,66 +253,6 @@
    "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
    "published": "2026-12-31T18:30:00.000Z",
    "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations."
-  },
-  {
-   "source": "더버지 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "2026’s biggest power play",
-   "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-   "published": "2026-12-31T12:00:00.000Z",
-   "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more […]"
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
-   "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
-   "published": "2026-12-31T11:00:00.000Z",
-   "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out."
-  },
-  {
-   "source": "와이어드 AI",
-   "kind": "media",
-   "lang": "en",
-   "official": false,
-   "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
-   "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
-   "published": "2026-12-31T10:30:00.000Z",
-   "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient."
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-   "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-   "published": "2026-12-31T09:16:33.000Z",
-   "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 527 # Comments: 543"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "California outlaws free AI tools that won't tag your pictures",
-   "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-   "published": "2026-12-31T08:00:01.000Z",
-   "summary": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 194 # Comments: 102"
-  },
-  {
-   "source": "해커뉴스 (AI, 100점↑)",
-   "kind": "community",
-   "lang": "en",
-   "official": false,
-   "title": "Nobody asked for this AI future",
-   "link": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-   "published": "2026-12-30T20:14:05.000Z",
-   "summary": "Article URL: https://www.natesilver.net/p/nobody-asked-for-this-ai-future Comments URL: https://news.ycombinator.com/item?id=51123733 Points: 201 # Comments: 227"
   }
  ]
 }
