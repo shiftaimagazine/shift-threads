@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:43:21.445Z",
+ "updated": "2027-01-02T03:29:36.491Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 101,
  "followersHistory": [
@@ -505,15 +505,6 @@
    "at": "2026-12-27T02:43:49+0000"
   },
   {
-   "hook": "연말 휴가 전날, 부재중 자동 회신 문구 쓰다 퇴근이 늦어지시나요?",
-   "views": 473,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "link": "https://www.threads.com/@shift_ai_magazine/post/DhZTqm3EZ6l",
-   "at": "2026-12-26T02:43:51+0000"
-  },
-  {
    "hook": "법인카드 내역 100줄, 계정과목 하나씩 고르는 중이라면",
    "views": 420,
    "likes": 1,
@@ -539,6 +530,15 @@
    "reposts": 0,
    "link": "https://www.threads.com/@shift_ai_magazine/post/DheB0OkiQLY",
    "at": "2026-12-27T22:44:05+0000"
+  },
+  {
+   "hook": "남은 연차, 아직 달력 넘기면서 세고 있다면",
+   "views": 247,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "link": "https://www.threads.com/@shift_ai_magazine/post/DhbdBZZgbPy",
+   "at": "2026-12-26T22:44:05+0000"
   }
  ]
 }
