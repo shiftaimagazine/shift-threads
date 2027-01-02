@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:35:50.334Z",
+ "updated": "2027-01-02T02:43:21.445Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 101,
  "followersHistory": [
@@ -229,8 +229,8 @@
     "format": "howto",
     "type": "carousel",
     "hook": "엑셀 비고란에 길게 적힌 메모, 결국 아무도 안 읽게 되죠. 번호 열과 비고 열만 복사해서 붙이면",
-    "status": "scheduled",
-    "link": null,
+    "status": "ok",
+    "link": "https://www.threads.com/@shift_ai_magazine/post/DhrVKYoDV2F",
     "cards": [
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2027-01-02-1138-howto/01.png",
      "https://raw.githubusercontent.com/shiftaimagazine/shift-threads/main/media/2027-01-02-1138-howto/02.png"
@@ -457,11 +457,11 @@
   {
    "date": "2027-01-02",
    "total": 2,
-   "ok": 1,
+   "ok": 2,
    "failed": 0,
    "expired": 0,
    "waiting": 0,
-   "scheduled": 1,
+   "scheduled": 0,
    "needCards": 2,
    "cardsReady": 2,
    "times": [
@@ -474,7 +474,7 @@
     {
      "at": "2027-01-02T11:38:00+09:00",
      "format": "howto",
-     "status": "scheduled",
+     "status": "ok",
      "cards": 2
     }
    ],
