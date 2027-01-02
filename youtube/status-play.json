@@ -1,6 +1,6 @@
 {
- "updated": "2027-01-02T09:57:03+09:00",
- "message": "올릴 PLAY 쇼츠 없음",
+ "updated": "2027-01-02T17:35:15+09:00",
+ "message": "01-02T17:35 PLAY 쇼츠 1편 예약",
  "via": "youtube-api",
  "channel": "UCjZ398yiclS8zPeJ-kbEWYg",
  "items": [
@@ -11,15 +11,6 @@
    "status": "scheduled",
    "videoId": "Y43s5hF4eAQ",
    "playlist": null,
-   "note": null
-  },
-  {
-   "key": "2026-12-31/1000",
-   "title": "🎆 단추 한 번 누를 때마다 폭죽이 2배",
-   "at": "2026-12-31T10:00:00+09:00",
-   "status": "scheduled",
-   "videoId": "6a496qbFjgU",
-   "playlist": "게임 가계부",
    "note": null
   },
   {
@@ -38,6 +29,15 @@
    "status": "scheduled",
    "videoId": "YGL_mwTlOPA",
    "playlist": "게임 가계부",
+   "note": null
+  },
+  {
+   "key": "2027-01-03/1000",
+   "title": "🐱 크리퍼는 고양이만 보면 도망가잖아요. 그럼 고양이 한 마리로 1,000마리도 막을 수 있을까?",
+   "at": "2027-01-03T10:00:00+09:00",
+   "status": "scheduled",
+   "videoId": "qgkusewzTNs",
+   "playlist": null,
    "note": null
   }
  ]
