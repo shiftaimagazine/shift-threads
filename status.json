@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T17:24:57.364Z",
+ "updated": "2027-01-02T17:34:56.379Z",
  "repo": "shiftaimagazine/shift-threads",
  "followers": 101,
  "followersHistory": [
@@ -268,9 +268,16 @@
   "reels": []
  },
  "comments": {
-  "pending": 0,
-  "items": [],
-  "updated": "2027-01-02T09:39:21.192Z"
+  "pending": 1,
+  "items": [
+   {
+    "user": "nemohead_ai",
+    "text": "비고란 메모 한 줄 요약, 실무에서 바로 써먹겠어요! 개인정보 지우고 올리라는 주의까지 꼼꼼해요. 저도 AI 소식 전하는데 맞팔하고 같이 성장해요 🙌",
+    "at": "2027-01-02T11:12:37+0000",
+    "post": "https://www.threads.com/@shift_ai_magazine/post/DhrVKYoDV2F"
+   }
+  ],
+  "updated": "2027-01-02T17:34:56.329Z"
  },
  "replies": {
   "sent": [
